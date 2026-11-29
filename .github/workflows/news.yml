@@ -1,0 +1,27 @@
+# Copyright (C) 2026 Phillip M. Sullivan. All rights reserved. Part of Tacheo (proprietary).
+# Caver News for the phone app's landing page: tools/news/build_news.py every 3 hours, news.json committed when the stories change.
+# This repository is public, so GitHub's Linux machines cost nothing here.
+name: news
+on:
+  schedule: [{ cron: "17 */3 * * *" }]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: { group: news, cancel-in-progress: false }
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: build news.json
+        run: python3 -I tools/news/build_news.py news.json
+      - name: commit if changed
+        run: |
+          git config user.name "tacheo-news"; git config user.email "tacheo-news@users.noreply.github.com"
+          git add news.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Caver News: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q && git push

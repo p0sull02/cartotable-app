@@ -1,0 +1,1 @@
+{"android": {"versionName": "1.16", "versionCode": 21, "url": "https://github.com/p0sull02/cartotable-app/raw/main/Topside.apk", "notes": "1.16: connects to units whose firmware changed its Bluetooth services (1.17.19 and newer) - the phone's old copy of them is thrown away at each connection. 1.15: the fast Bluetooth update for firmware 1.17.19 and newer."}}
