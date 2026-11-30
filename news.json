@@ -1,20 +1,28 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-11-30T02:43:31Z",
+ "updated": "2026-11-30T13:38:34Z",
  "items": [
+  {
+   "title": "Petition · Stop a data center being built near Mammoth Cave National Park - United States",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVlcxNWp2THN6MHBBVkJPMHRkMFFBMThVRzktZUpWTmpTdU41Z1B2YzNpRW9XeHpxYnBmcS0yd3VLR3ZXYUpySi1uSDNZXzhfd0ZsNEprWk5mUkd4YlNRbnM4TnNqN3NXMnhPV0NicGVLaXJfcFFEampDZmdIczVSR21FN1ZaUWVZU2ZYSUc3Y2I?oc=5",
+   "source": "Change.org",
+   "when": "2026-11-30T11:17:30Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Tank Cave rescue divers barred from comment, says ABC",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0VmNENYalRiUXVCZi13V0RMTjJVelQwM2FSZDRHZHlNUFlka0hPNkRFWmp0YWhRYXBSNHQ3T1ZlWnUxWmFVWTk3ZGFpQ2JsZTdEOUI1N3dVeHNZUGlaQ081LUIzUmdYNVNzeWUtU19VOXlJVzZOVDEyblRpM3NoYURCR01SMVBBN3BkaC1JX1E0OTRJTVZQSHhLUUJhTnVl?oc=5",
+   "source": "Divernet",
+   "when": "2026-11-30T09:41:18Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "Cave Divers Body Bars Members From Speaking to Media",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTVzRTlUbG1lOWxhZGROemV5S2lTMXFkMkgzclp6WS1FMnotcjdiY3BEYl9CZjFFYmQtTkx0VXJoODFBa0pKOFFhTkJSVV9CY3l2YS1YSVRQck05UkRMS1NYTkJWQ2Y1LWZNQmEzQW14X3RLWDlYZ3lUNnFPeFp5bDhDdFNoMEx2QmNDeGoxTWRmcVRiRW9UWU5KN00?oc=5",
    "source": "Wisevoter",
    "when": "2026-11-28T22:05:15Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Divers barred from speaking about rescue from notorious cave",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWjlMc2pvVXFGSG5LQmdJZnlUR3hoQU82Qjh1OTRiYVpueGNKTVdoTEhaZUlLcUxwTEloQ1FyNXhFT1A1cDVjY1pYU21sNjl3SWhaSm9JVVpkTkFDazRnaC04SHZmT3hsbTR3SkZPeHNlNVU1TXo0Rm5rcG01Q3VHRldpQ19SVDZacTh4MUIzVGE0TWJYb3VvNWZXSTQ5aHhNTVhlQWo3OE9tN080V2xuYUxQbw?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "when": "2026-11-28T20:30:29Z",
    "nss": false,
    "image": ""
   },
@@ -63,14 +71,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS09QaWxFcUZwcWxnVFRYNkR0NWlSekhGOUdCQWNha3B5YW84XzJhVzZHOVlENHlvc1BwSXFyZjJXNXc3X2tVWlNCS2N1NFE2TlZTNnNGTHBPcVdEbjhUb19vRU5WbnNQaERXNDR0T19rN3ZINzJMdUJYYktoODJxM2w5N1ZlUmdNU2hKYndUMVJLZWJnQ0ZlZmludw?oc=5",
    "source": "Cambodianess",
    "when": "2026-11-24T08:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Why can karst areas have caves without dramatic surface landforms?",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXpnOHJldEFNTzVZQkE2d1hNeVFFaTUxaHVsRjZmTTNOaGpRVWFITW1IRjgtbTRyVno2cTFBNEJTR1c4UEdDQk1jRmxYY184SlFVeE1GVkF1a0tGal9OMDZYWjJOdGsyT0EtZjVCUVhKY2xqQktwVjlyY0ozUnJnU3FxV2VYNVdQLV9SZmt4UlprSlAzSE8wdFZkd1A1ZkFZaFE?oc=5",
-   "source": "Britannica",
-   "when": "2026-11-24T00:59:04Z",
    "nss": false,
    "image": ""
   },
