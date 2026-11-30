@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-11-29T19:55:00Z",
+ "updated": "2026-11-30T02:43:31Z",
  "items": [
   {
    "title": "Cave Divers Body Bars Members From Speaking to Media",
@@ -15,6 +15,14 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWjlMc2pvVXFGSG5LQmdJZnlUR3hoQU82Qjh1OTRiYVpueGNKTVdoTEhaZUlLcUxwTEloQ1FyNXhFT1A1cDVjY1pYU21sNjl3SWhaSm9JVVpkTkFDazRnaC04SHZmT3hsbTR3SkZPeHNlNVU1TXo0Rm5rcG01Q3VHRldpQ19SVDZacTh4MUIzVGE0TWJYb3VvNWZXSTQ5aHhNTVhlQWo3OE9tN080V2xuYUxQbw?oc=5",
    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "when": "2026-11-28T20:30:29Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Tasmanian Cavers Mark 80 Years of Underground Discovery",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1FmeXVwYkVIU0NiMTdBbEwtdkFZd2xja3JTcEhCTU5Iem1senhQTkFGcEpHQWxQTlNrYjZWZm5OYUtWemlVR2tkUGtpbm1GMnN6Sy0tZGRiR2ROYTk1dy1DOEh0bE5zbkduZGhJeXU5OW1KT1BmRTlpZVRrSWJ4NHlRWQ?oc=5",
+   "source": "Oz Arab Media",
+   "when": "2026-11-28T15:03:17Z",
    "nss": false,
    "image": ""
   },
@@ -63,14 +71,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXpnOHJldEFNTzVZQkE2d1hNeVFFaTUxaHVsRjZmTTNOaGpRVWFITW1IRjgtbTRyVno2cTFBNEJTR1c4UEdDQk1jRmxYY184SlFVeE1GVkF1a0tGal9OMDZYWjJOdGsyT0EtZjVCUVhKY2xqQktwVjlyY0ozUnJnU3FxV2VYNVdQLV9SZmt4UlprSlAzSE8wdFZkd1A1ZkFZaFE?oc=5",
    "source": "Britannica",
    "when": "2026-11-24T00:59:04Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "47th annual Cave Sing brings holiday tradition back to Mammoth Cave",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekZramFNWEZOSUpnUWE2bE9QblJELWdYbzJpWnl2OGhRZGxKdDBDci15dS1yQm9uRzI1b3ByOGUtbTZrQzktQmRIRWh2eTZJNzhYU1RDN3VNQzJxZ3RjWDByRFpPdFZCdlBkX0FjQThUWVRlQmtQYnlWektNblFjamNscUd6SnZTLTVJdEhVZGg0WmdrNmtmMXRjZ2ZTVVlVZDRDT29IRE4?oc=5",
-   "source": "WCLU Radio",
-   "when": "2026-11-23T16:39:22Z",
    "nss": false,
    "image": ""
   },
