@@ -1,20 +1,36 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-11-30T13:38:34Z",
+ "updated": "2026-12-01T05:47:30Z",
  "items": [
-  {
-   "title": "Petition · Stop a data center being built near Mammoth Cave National Park - United States",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVlcxNWp2THN6MHBBVkJPMHRkMFFBMThVRzktZUpWTmpTdU41Z1B2YzNpRW9XeHpxYnBmcS0yd3VLR3ZXYUpySi1uSDNZXzhfd0ZsNEprWk5mUkd4YlNRbnM4TnNqN3NXMnhPV0NicGVLaXJfcFFEampDZmdIczVSR21FN1ZaUWVZU2ZYSUc3Y2I?oc=5",
-   "source": "Change.org",
-   "when": "2026-11-30T11:17:30Z",
-   "nss": false,
-   "image": ""
-  },
   {
    "title": "Tank Cave rescue divers barred from comment, says ABC",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0VmNENYalRiUXVCZi13V0RMTjJVelQwM2FSZDRHZHlNUFlka0hPNkRFWmp0YWhRYXBSNHQ3T1ZlWnUxWmFVWTk3ZGFpQ2JsZTdEOUI1N3dVeHNZUGlaQ081LUIzUmdYNVNzeWUtU19VOXlJVzZOVDEyblRpM3NoYURCR01SMVBBN3BkaC1JX1E0OTRJTVZQSHhLUUJhTnVl?oc=5",
    "source": "Divernet",
-   "when": "2026-11-30T09:41:18Z",
+   "when": "2026-11-30T21:17:50Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Meet the Slimy Salamanders: 2026 USA Cave Animal of the Year",
+   "link": "https://caves.org/caves/meet-the-slimy-salamanders-2026-usa-cave-animal-of-the-year/",
+   "source": "NSS",
+   "when": "2026-11-30T20:50:38Z",
+   "nss": true,
+   "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
+  },
+  {
+   "title": "I faced the Bali bombings and the Thai cave rescue. Nothing prepared me for what came after",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16R2RTVzlZZXY3S2s3Z3BuaTNnR05VS25BVW5nWEN2ME10TUJyZUpUQVpUYUlfQlhrX0MwYU8yNUoxUVV3NWVkT0c1VHIxcnBoWUljQkNrbDhzMEhOVy05MEE0MWYzTmwzQTM4eFVsMFlHdw?oc=5",
+   "source": "Now To Love",
+   "when": "2026-11-30T19:30:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "10 Ancient Caves Around the World That Leave You in Awe",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xX2o4U2NmM2QyS0lJem1Zcm9JS2xmcDJvMHdHajFHMlgzaDNTaG93dE5OemlzQmtxdlpuRVZWaS1kWmlyOUlNZVVRVkZGUnFxZEljamduMmdTR1pQb0JMRWlCQQ?oc=5",
+   "source": "ListeList",
+   "when": "2026-11-29T22:53:29Z",
    "nss": false,
    "image": ""
   },
@@ -67,14 +83,6 @@
    "image": ""
   },
   {
-   "title": "Int'l Expeditions in China Unlock Secrets of Asia's Longest Cave",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS09QaWxFcUZwcWxnVFRYNkR0NWlSekhGOUdCQWNha3B5YW84XzJhVzZHOVlENHlvc1BwSXFyZjJXNXc3X2tVWlNCS2N1NFE2TlZTNnNGTHBPcVdEbjhUb19vRU5WbnNQaERXNDR0T19rN3ZINzJMdUJYYktoODJxM2w5N1ZlUmdNU2hKYndUMVJLZWJnQ0ZlZmludw?oc=5",
-   "source": "Cambodianess",
-   "when": "2026-11-24T08:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "What Makes Hot Caves Hot?",
    "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
    "source": "Bat Conservation International",
@@ -121,14 +129,6 @@
    "when": "2026-01-10T19:23:54Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/1992/11/Charlie-Roberson-and-Andy-Pitkin-after-an-8-hour-exploration-dive-upstream-January-2021.jpg"
-  },
-  {
-   "title": "2025 Earth Science Week | NSS-AGI Partnership",
-   "link": "https://caves.org/caves/2025-earth-science-week-nss-agi-partnership/",
-   "source": "NSS",
-   "when": "2025-11-08T20:06:25Z",
-   "nss": true,
-   "image": "https://caves.org/wp-content/uploads/2025/11/Lava-Tubes-and-Geothermal-Energy-Potential_Fin-JPG-1024x686.jpg"
   }
  ]
 }
