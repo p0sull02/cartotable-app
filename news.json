@@ -1,7 +1,15 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-04T14:50:23Z",
+ "updated": "2026-12-04T22:30:08Z",
  "items": [
+  {
+   "title": "Thai cave rescue draws attention to country's 'stateless' children",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0h2ZEx0ZHZPMHFxOVBqdUZlQkxVc2Q3a3Y2NklLZXpic3VUdjFta0I4aGRFMWJfQTRHV0lpNE03RHkxY1VSLXhmZzA3MEp0SFVkU1BhUFpTVzRhWlJqU3ZfVVFyNnoyUGRYOXd3SC15WDQzVHM2dkhDUEhaSWM5ZHJCOXJIZnV2a1A1MFBOZkd4akRPbC1fel95TExGZ2MzOEdZSw?oc=5",
+   "source": "Yeni Şafak English",
+   "when": "2026-12-04T11:16:27Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "A 13-year-old discovered Tennessee’s Lost Sea in 1905; cave divers have mapped parts of the underground lake but still have not found its end | Hindustan Times",
    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQWU5jSEZ6SlcwREdnOTl6akZMb0YwZ01IV1lPUE9GSUotcDROQkIyMExkWGsxNXJtdEJidkFMVVNlSjdqVFF4dnZPUzkyR0JlZXUtTl9Mc2EwWHVWWUt4YTRuSkZzYnhDeGI4b3puX1dOdmh5UURRY1RWUXl2bXhJQmRXRmhaSXFGSnJ5N1BJS3I4LWxGby13cDhkNi00Z1QyUTdLOUliZGZsa1h5cS1RbjVtSk5WdWlranBLcVBaQy1sS1JQRVdQeTYtazFuNXhyMTlaZERnUklCNmktYlBhMjBnTVZxOVRFampiNG12b1ZTMm1HM3FBWTdJLTZLR0tJR0p6eXNlSE5kN2tlRWN5ZlBoMTFwdzhOLTZyVUtJQTV3UkUyQW02TGhydTdEd2I2NWNrX1pB0gG7AkFVX3lxTE91V3RNTFVYNGNBNy1UWDdXMFR0MnNSTDN2U2hBUkQ1VllpQ05HdmVsTWdXZEtMeko0X3VSMXdrb2JCUlBhMDhJQmRwSHlJbFhBLU1RMjBsYUh2eGN2ZjUzRWI3eFdIMGNiaW96djg0dG1jb195TkVzSHF2aTJEeVpRR0tYTXZhRldreUFaTWx2YXNMS0FROUpFOWpNelM2SzJXUTQ1dW50eEx4M2VFUGxsc2ZKWWhDOXJJaGl4UmFiYnd0Znc0cHBOdzI1WklWNHRnR3pBa0lxVkZIazN4U1JXek1BZUtFVkFEZUpCREVQd2I3YXZyTVJpUTl1X3VLM0hyVGpEc3A5S25HZDIzUGtKdEEtWnlMWEFYbU90YXRISXZTYkt6NnVibU1ueXNQWWNBUnBWWmk3MTNvcw?oc=5",
@@ -23,6 +31,30 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3FiVlh0S3hHQlpEZGxtNUoxNHI5UXdqVzM3M1pkU1A0cC1CMkpUblVmQkhnd0hYZmxjRV91MFc1Q3N5LTV2ZW1WUk55SVhRVUFJS0RJenFsVnFQeHRKNUh5aXJQTUtWVXR3ZFhkUDd0b3pLTFJLVTc5cF9uSDVHTDY0aG9vdG9fakV3bFRFeEx6bFNPaXdSek9lNzNHdHR3MlR5NWktZEhqblFjbmVyaWdCWQ?oc=5",
    "source": "DIVE Magazine",
    "when": "2026-12-03T16:22:56Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Cave Casualties Codes (December 2026) — Free Coins, Items & Rerolls",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ScjZmTEVxQ1BmUEw0N1QxZWE4VnhiRVY2SHRDdm13Y2p6OUpsdXhBNTJmUUtLb1R3VzY0aFFmWThpaF9SaXZZZE5ydWdtOG14TElBNzIteDVCQVZDNjBEMEVPT1BlUQ?oc=5",
+   "source": "Pro Game Guides",
+   "when": "2026-12-03T10:22:25Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "5 miners rescued from Laos cave, 2 still missing",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjFqVThCRF9zSzBxQnM2RzM0R3BiTG10a3lYZWNHdGU3Qk9iTnNJdEtic2dvLVlRQ19tUzVaOUtSZmY2Ti1qbkxKTlphQzE4dUVRWUNKb2stazNUOXlLdzFTY2QzRFg5ZXpoWll0aWdmejZCZUdISjJLQTZMYjZ2ajU0SmItNE9zXzlkX0c1SG9wYWhxNXhVNmpqUkFSbklUQkZ5TnVDb3FFV3owd0pJdXZlMNIBuAFBVV95cUxQVGJxLWMwQ21Eb1E5SUVQdS1vbmlDUEg5LV82Wk42eEhVZnprNlRXNWRQNjdEUGVGd0NNWUhEZm5vcHRRMWtncFpyRExUazYtWG5PSWd6SWwzVmFSTDlNWVdMQUdIeFN4ODJ6Wjl3cEUwR3ZNRXdfaVdPOW8tQ3JJZ3FvSzVCU25hWlBGdjI4MDFpcnlHUnhWcG5USHNaN3k4eXR1UUxvekIyQ0c1OVQzSFUycU55THhf?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "when": "2026-12-03T04:05:32Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Cave City police to conduct traffic safety checkpoints through Dec. 31",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcktxd0RyclR6OW1XbUlCNVR1NXZSTDlJODMxREVqdkU3amk5YjE2YUdKT0FtQUY4V2lFUmdzalNaZVlSSzhoVmtUT2lEcnVmZHVJcnNqdHN1NWpBcjVWT2hqQThzWm9PeGt3UHY3c1VXSTZHcEw0Y0xIRi1GdG1VYlhyRkxuM2d5TEltU3VDLXhuQUtNWEE?oc=5",
+   "source": "WNKY",
+   "when": "2026-12-02T23:38:39Z",
    "nss": false,
    "image": ""
   },
@@ -59,46 +91,6 @@
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
   },
   {
-   "title": "I faced the Bali bombings and the Thai cave rescue. Nothing prepared me for what came after",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16R2RTVzlZZXY3S2s3Z3BuaTNnR05VS25BVW5nWEN2ME10TUJyZUpUQVpUYUlfQlhrX0MwYU8yNUoxUVV3NWVkT0c1VHIxcnBoWUljQkNrbDhzMEhOVy05MEE0MWYzTmwzQTM4eFVsMFlHdw?oc=5",
-   "source": "Now To Love",
-   "when": "2026-11-30T19:30:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Int'l Expeditions in China Unlock Secrets of Asia's Longest Cave",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS09QaWxFcUZwcWxnVFRYNkR0NWlSekhGOUdCQWNha3B5YW84XzJhVzZHOVlENHlvc1BwSXFyZjJXNXc3X2tVWlNCS2N1NFE2TlZTNnNGTHBPcVdEbjhUb19vRU5WbnNQaERXNDR0T19rN3ZINzJMdUJYYktoODJxM2w5N1ZlUmdNU2hKYndUMVJLZWJnQ0ZlZmludw?oc=5",
-   "source": "Cambodianess",
-   "when": "2026-11-24T08:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "47th annual Cave Sing brings holiday tradition back to Mammoth Cave",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekZramFNWEZOSUpnUWE2bE9QblJELWdYbzJpWnl2OGhRZGxKdDBDci15dS1yQm9uRzI1b3ByOGUtbTZrQzktQmRIRWh2eTZJNzhYU1RDN3VNQzJxZ3RjWDByRFpPdFZCdlBkX0FjQThUWVRlQmtQYnlWektNblFjamNscUd6SnZTLTVJdEhVZGg0WmdrNmtmMXRjZ2ZTVVlVZDRDT29IRE4?oc=5",
-   "source": "WCLU Radio",
-   "when": "2026-11-23T16:39:22Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Mammoth Cave National Park to expand bicycle, horseback riding access",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzVXZEJFQXg3OEtPV3V4SFhIRC1IdFpzVUdzZ0xuTHFfUTRMb1NwUkYxbGFiRXVlSXo3aEd6aGdHd0VQX25FbWdyMnFieWNlREF6UVZHeHo0T1FDSEdyUlRyR0lrX28xNkw2ZkVNVjQyS0RsbDNBSUM1MGRoT0VCUXhPUjU3d0tmY2ZVeTBhelJxZGRzY1BJa1htYmRfeWs?oc=5",
-   "source": "WBKO",
-   "when": "2026-11-21T23:42:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Mammoth Cave boundary bill advances in House committee",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnFmUDRRakJYNVZTa1gtU21TWlN1WkxHRE56UzRWeVA0MDQ2aW9sOTdhTGNVbGZVMFNuTG94MExLdUFFX0lzSUd3Vm1mUlgyYzA4aEZvWWtYdHF4U01oZkNTbkVQcS1QNmFWZC0ta2l3MTFsSC00NWRNSVJKNWRIOWh1NUdqZko3SElVVWJIWllCN0x1RUNn?oc=5",
-   "source": "WCLU Radio",
-   "when": "2026-11-19T19:43:20Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "What Makes Hot Caves Hot?",
    "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
    "source": "Bat Conservation International",
@@ -121,6 +113,14 @@
    "when": "2026-10-07T17:33:34Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/10/IMG_7865-scaled.jpeg"
+  },
+  {
+   "title": "Pre-Use Inspection of Resin Bonded Anchors guidance",
+   "link": "https://british-caving.org.uk/pre-use-inspection-of-resin-bonded-anchors-guidance/",
+   "source": "British Caving Association",
+   "when": "2026-10-05T15:47:32Z",
+   "nss": false,
+   "image": "https://british-caving.org.uk/wp-content/uploads/2026/10/Screenshot-2026-10-05-163905.png"
   },
   {
    "title": "Help Protect Mill Creek Sink Nature Preserve!",
