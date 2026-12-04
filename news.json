@@ -1,12 +1,52 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-03T02:14:20Z",
+ "updated": "2026-12-04T04:15:40Z",
  "items": [
+  {
+   "title": "The Longest Caves Open To The Public In America",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmU3SWNNYU9RXzJ0ck5tcGtrTXRLLVhtWElKMjhpVkxxLW5XSEE0TXZLd1UxM1FiTGt1ak1BcE1pTEN1UTc1MmhQc1NsYXh6MnppenRqeUNUV1pzR3NSazVQN3IyQlRQYnMwdVh2SHdhYUtXM1lRSjA2NUt3Qnc1ZnVuSXlFZHUxZlBOd19kWQ?oc=5",
+   "source": "WorldAtlas",
+   "when": "2026-12-03T19:00:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Finnish rescuers honoured in Helsinki for Maldives cave tragedy search",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3FiVlh0S3hHQlpEZGxtNUoxNHI5UXdqVzM3M1pkU1A0cC1CMkpUblVmQkhnd0hYZmxjRV91MFc1Q3N5LTV2ZW1WUk55SVhRVUFJS0RJenFsVnFQeHRKNUh5aXJQTUtWVXR3ZFhkUDd0b3pLTFJLVTc5cF9uSDVHTDY0aG9vdG9fakV3bFRFeEx6bFNPaXdSek9lNzNHdHR3MlR5NWktZEhqblFjbmVyaWdCWQ?oc=5",
+   "source": "DIVE Magazine",
+   "when": "2026-12-03T16:22:56Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Cave Casualties Codes (December 2026) — Free Coins, Items & Rerolls",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ScjZmTEVxQ1BmUEw0N1QxZWE4VnhiRVY2SHRDdm13Y2p6OUpsdXhBNTJmUUtLb1R3VzY0aFFmWThpaF9SaXZZZE5ydWdtOG14TElBNzIteDVCQVZDNjBEMEVPT1BlUQ?oc=5",
+   "source": "Pro Game Guides",
+   "when": "2026-12-03T10:22:25Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Cave City police to conduct traffic safety checkpoints through Dec. 31",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcktxd0RyclR6OW1XbUlCNVR1NXZSTDlJODMxREVqdkU3amk5YjE2YUdKT0FtQUY4V2lFUmdzalNaZVlSSzhoVmtUT2lEcnVmZHVJcnNqdHN1NWpBcjVWT2hqQThzWm9PeGt3UHY3c1VXSTZHcEw0Y0xIRi1GdG1VYlhyRkxuM2d5TEltU3VDLXhuQUtNWEE?oc=5",
+   "source": "WNKY",
+   "when": "2026-12-02T23:38:39Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "Volunteers repair damaged formations at Carlsbad Caverns",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2NLX3VYUEZPSkZWc3VKazNIN3Rmc3NyazlJV05SY1BxRjNELWlpb1ZzRnV1MmVHZktMZ2FKdVpvOXdWMVgwUW01ek14ano0MmM3cTNZXy0xalNySEd0QlM0VFF5dXJVaDE5bVZBRVUzRVJBc1poWmhZSDJvdjVkcTJiZ0xhVFk?oc=5",
    "source": "KOAT",
    "when": "2026-12-02T12:36:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "5 miners rescued from Laos cave, 2 still missing",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjFqVThCRF9zSzBxQnM2RzM0R3BiTG10a3lYZWNHdGU3Qk9iTnNJdEtic2dvLVlRQ19tUzVaOUtSZmY2Ti1qbkxKTlphQzE4dUVRWUNKb2stazNUOXlLdzFTY2QzRFg5ZXpoWll0aWdmejZCZUdISjJLQTZMYjZ2ajU0SmItNE9zXzlkX0c1SG9wYWhxNXhVNmpqUkFSbklUQkZ5TnVDb3FFV3owd0pJdXZlMNIBuAFBVV95cUxQVGJxLWMwQ21Eb1E5SUVQdS1vbmlDUEg5LV82Wk42eEhVZnprNlRXNWRQNjdEUGVGd0NNWUhEZm5vcHRRMWtncFpyRExUazYtWG5PSWd6SWwzVmFSTDlNWVdMQUdIeFN4ODJ6Wjl3cEUwR3ZNRXdfaVdPOW8tQ3JJZ3FvSzVCU25hWlBGdjI4MDFpcnlHUnhWcG5USHNaN3k4eXR1UUxvekIyQ0c1OVQzSFUycU55THhf?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "when": "2026-12-02T05:53:57Z",
    "nss": false,
    "image": ""
   },
@@ -27,14 +67,6 @@
    "image": ""
   },
   {
-   "title": "5 miners rescued from Laos cave, 2 still missing",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjFqVThCRF9zSzBxQnM2RzM0R3BiTG10a3lYZWNHdGU3Qk9iTnNJdEtic2dvLVlRQ19tUzVaOUtSZmY2Ti1qbkxKTlphQzE4dUVRWUNKb2stazNUOXlLdzFTY2QzRFg5ZXpoWll0aWdmejZCZUdISjJLQTZMYjZ2ajU0SmItNE9zXzlkX0c1SG9wYWhxNXhVNmpqUkFSbklUQkZ5TnVDb3FFV3owd0pJdXZlMNIBuAFBVV95cUxQVGJxLWMwQ21Eb1E5SUVQdS1vbmlDUEg5LV82Wk42eEhVZnprNlRXNWRQNjdEUGVGd0NNWUhEZm5vcHRRMWtncFpyRExUazYtWG5PSWd6SWwzVmFSTDlNWVdMQUdIeFN4ODJ6Wjl3cEUwR3ZNRXdfaVdPOW8tQ3JJZ3FvSzVCU25hWlBGdjI4MDFpcnlHUnhWcG5USHNaN3k4eXR1UUxvekIyQ0c1OVQzSFUycU55THhf?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "when": "2026-12-01T04:14:43Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "Meet the Slimy Salamanders: 2026 USA Cave Animal of the Year",
    "link": "https://caves.org/caves/meet-the-slimy-salamanders-2026-usa-cave-animal-of-the-year/",
    "source": "NSS",
@@ -51,42 +83,10 @@
    "image": ""
   },
   {
-   "title": "Cave Divers Body Bars Members From Speaking to Media",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTVzRTlUbG1lOWxhZGROemV5S2lTMXFkMkgzclp6WS1FMnotcjdiY3BEYl9CZjFFYmQtTkx0VXJoODFBa0pKOFFhTkJSVV9CY3l2YS1YSVRQck05UkRMS1NYTkJWQ2Y1LWZNQmEzQW14X3RLWDlYZ3lUNnFPeFp5bDhDdFNoMEx2QmNDeGoxTWRmcVRiRW9UWU5KN00?oc=5",
-   "source": "Wisevoter",
-   "when": "2026-11-28T22:05:15Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Tasmanian Cavers Mark 80 Years of Underground Discovery",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1FmeXVwYkVIU0NiMTdBbEwtdkFZd2xja3JTcEhCTU5Iem1senhQTkFGcEpHQWxQTlNrYjZWZm5OYUtWemlVR2tkUGtpbm1GMnN6Sy0tZGRiR2ROYTk1dy1DOEh0bE5zbkduZGhJeXU5OW1KT1BmRTlpZVRrSWJ4NHlRWQ?oc=5",
-   "source": "Oz Arab Media",
-   "when": "2026-11-28T15:03:17Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Tasmania's cave explorers still finding new worlds underground",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlhibkppZmNxYk1tb1lTbFBQT3NjYXJpQ1ZocVpXTUJib2JCR2JBUnBINDVtUFFLUkZoWngxdUliMEwteHRMQ2tHWXNBazZIQnpjb09sLVBuaGtEOE9xZjkxS24wUXJWV2NkcTctRGxfdVZzdXNkYWZRLU9VTkRlZU5SeWhqTjBGY2RRaTl0bzdkS3ZYQnJxeTNvTWYyQQ?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "when": "2026-11-27T21:58:56Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Father Dies After Five-Hour Glued Cave Rescue at Child’s Birthday; Venue Fined £67,500",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXlUYTc1NVdVZGVNLXNaZUFxSmpFdDJpcFRQSHBXZWQzOVluNWItcEJDWTBraHRRTUdkVExvV3NSQzNMc3oxRnF4R0Qwa0xrd2IxN3A5eXpIb3prc2FBNDFpUXFrUFZ2S3FBQVd5TFV5bUhIQzlwTlIwQXBuVFFscjh5UndJSXZVLVR0SFVUX3lCT2VkM0xvcFlGLUFJb25wZFgzVzIzVFlkWW8zRjBsUlZtRXpmZFRWaVpjMA?oc=5",
-   "source": "The Daily Dazzling Dawn",
-   "when": "2026-11-27T11:10:54Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Int'l Expeditions in China Unlock Secrets of Asia's Longest Cave",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS09QaWxFcUZwcWxnVFRYNkR0NWlSekhGOUdCQWNha3B5YW84XzJhVzZHOVlENHlvc1BwSXFyZjJXNXc3X2tVWlNCS2N1NFE2TlZTNnNGTHBPcVdEbjhUb19vRU5WbnNQaERXNDR0T19rN3ZINzJMdUJYYktoODJxM2w5N1ZlUmdNU2hKYndUMVJLZWJnQ0ZlZmludw?oc=5",
-   "source": "Cambodianess",
-   "when": "2026-11-24T08:00:00Z",
+   "title": "Geographic distribution of karst terrain",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcUVNa2NLUGw1amsyM3JSYXpqSmZ2aW9aVnFxWnNFOGUtMExMLW9QUmxxdG01VXZNb3dxczFsMS1RYmNUX2phZmx4VHFoZWQtU2Y0UF9vZUJhOHY5NnZjS0pRNUtBamh2V2V5N0t3SjdRSDlsSElGWU9CZ2EzZXVtcGhJbExsOUE?oc=5",
+   "source": "Britannica",
+   "when": "2026-11-29T08:00:00Z",
    "nss": false,
    "image": ""
   },
