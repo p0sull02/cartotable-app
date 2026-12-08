@@ -1,15 +1,7 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-07T22:51:39Z",
+ "updated": "2026-12-08T10:55:12Z",
  "items": [
-  {
-   "title": "A 16-year-old cowhand is credited with being the first person to enter Carlsbad Caverns in 1898",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFo2RnJrZnU0R0xpTVRzeTFnUXdCa0FvblNDblRTREhqeVVtY2dma3RRN3hyMnhfeXFpN1VGa2hTajlQcWI3bnMyekU0RzlwbGxmbElvcFJJTWluTFBZRjZ1b1V2aUlUZWkxRVpzdWc0RGNoU1pwZVFRSU9Ccng2aHNKR1otNHdCYXpxS1Z6NFd5VEZlWGFKNVFsWVNhYW03?oc=5",
-   "source": "Earth.com",
-   "when": "2026-12-07T21:32:00Z",
-   "nss": false,
-   "image": ""
-  },
   {
    "title": "5 miners rescued from Laos cave, 2 still missing",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjFqVThCRF9zSzBxQnM2RzM0R3BiTG10a3lYZWNHdGU3Qk9iTnNJdEtic2dvLVlRQ19tUzVaOUtSZmY2Ti1qbkxKTlphQzE4dUVRWUNKb2stazNUOXlLdzFTY2QzRFg5ZXpoWll0aWdmejZCZUdISjJLQTZMYjZ2ajU0SmItNE9zXzlkX0c1SG9wYWhxNXhVNmpqUkFSbklUQkZ5TnVDb3FFV3owd0pJdXZlMNIBuAFBVV95cUxQVGJxLWMwQ21Eb1E5SUVQdS1vbmlDUEg5LV82Wk42eEhVZnprNlRXNWRQNjdEUGVGd0NNWUhEZm5vcHRRMWtncFpyRExUazYtWG5PSWd6SWwzVmFSTDlNWVdMQUdIeFN4ODJ6Wjl3cEUwR3ZNRXdfaVdPOW8tQ3JJZ3FvSzVCU25hWlBGdjI4MDFpcnlHUnhWcG5USHNaN3k4eXR1UUxvekIyQ0c1OVQzSFUycU55THhf?oc=5",
@@ -23,22 +15,6 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeXRaNVRUNWxmclp3cVZ4MlNwMkduMDBkeWJWdmZSM0lyUVlveWtsdVpxOFdBazBOR0RUdWFFNzM2a1dCWEdvZEdIYTh1dzQxQm4yYzVOVmwya05oWUpoZVVfY3NMbkJQYzF0OV9lNEpKemthUE01MVNJRzFid19fT216alVfVHlPRHJma2pLUmFfaUJVeWc?oc=5",
    "source": "Sneaker Freaker",
    "when": "2026-12-07T02:42:35Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "A doctor moved tuberculosis patients deep inside a Kentucky cave—what happened next is haunting",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUmx0UHprZjVvckVIUUUtcG9wRnBTYU16ZkhBclc4dGJpa3BwcWhSbENjRDlDSUdfS1FQWkRISjV1akNuTV9HZXlmM041VEVLdmxIOXFNdkJXRHlpQXFiZTV4M1BaWkxQMEtDMXNlZXdvZlRGX2gweTc3OVVoUDVuQl83Vl82bUtNekhoMF9nUm9KeTdUeVBqUGtZeVJnemxMRkd6djZFR25TdHgzVDNtMExzeUtDcVRvT2xzQTA1MVVBRC05eHBwUjhKdTEtaHhibE5nUDNCSnNDT0h3bi1yQnRYeVHSAeQBQVVfeXFMT1JsdFB6a2Y1b3JFSFFFLXBvcEZwU2FNemZIQXJXOHRiaWtwcHFoUmxDY0Q5Q0lHX0tRUFpESEo1dWpDbk1fR2V5ZjNONVRFS3ZsSDlxTXZCV0R5aUFxYmU1eDNQWlpMUDBLQzFzZWV3b2ZURl9oMHk3NzlVaFA1bkJfN1ZfNm1LTXpIaDBfZ1JvSnk3VHlQalBrWXlSZ3psTEZHenY2RUduU3R4M1QzbTBMc3lLQ3FUb09sc0EwNTFVQUQtOXhwcFI4SnUxLWh4YmxOZ1AzQkpzQ09Id24tckJ0WHlR?oc=5",
-   "source": "Diario AS",
-   "when": "2026-12-06T13:45:38Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Carlsbad Caverns has another problem carried in by visitors. Volunteers remove it with tweezers",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHpxU3dLMnBkSUZIYW1fZER5Q2wtdTNTeWdGRDE3REJzdFNTMVMyUE0xNDBndUFDNlphUW5vNGZ5elRteTU5TkhKVGVGd1hLMXZ5TTVRWmVSOGZLLW84a1FwMWxlUUFBRUxORVBZQ2o0XzlmS0pLT1dlR1hxelYwVlp6SjYyYm9CdHlwNjFEVllvNVh6STRaNl9oTnJiWVZMSVhYSEFPT1E5SU9ZdjF3MTBCaXJ1dFZabGtGQQ?oc=5",
-   "source": "Upworthy",
-   "when": "2026-12-05T20:53:07Z",
    "nss": false,
    "image": ""
   },
@@ -75,10 +51,34 @@
    "image": ""
   },
   {
+   "title": "Finnish rescuers honoured in Helsinki for Maldives cave tragedy search",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3FiVlh0S3hHQlpEZGxtNUoxNHI5UXdqVzM3M1pkU1A0cC1CMkpUblVmQkhnd0hYZmxjRV91MFc1Q3N5LTV2ZW1WUk55SVhRVUFJS0RJenFsVnFQeHRKNUh5aXJQTUtWVXR3ZFhkUDd0b3pLTFJLVTc5cF9uSDVHTDY0aG9vdG9fakV3bFRFeEx6bFNPaXdSek9lNzNHdHR3MlR5NWktZEhqblFjbmVyaWdCWQ?oc=5",
+   "source": "DIVE Magazine",
+   "when": "2026-12-03T16:22:56Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Colin Farrell plans Thai cave rescue in the trailer for 'Thirteen Lives'",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1pwbGpZOGRKNE10UmlpRzBXV3JHbWZ5YTJuV2ZtUHFaX0pwaFppY1dvSUp3bGd2Y1I3bVZQXzRvRnNGMXdRZnNxdF9xNmloeXd5MXNhaGY4MERId0hpLVJSN1dvb1JqNUNYcEp6Unpzcmt5cmctNHphdjhVblV3X1ZaYnFWeG5Iamw0V2htRzY?oc=5",
+   "source": "Entertainment.ie",
+   "when": "2026-12-03T10:29:40Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "Issue 313: behind the cover",
    "link": "https://www.descentmagazine.co.uk/issue-313-behind-the-cover/",
    "source": "Descent",
    "when": "2026-12-01T08:59:57Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Tank Cave rescue divers barred from comment, says ABC",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0VmNENYalRiUXVCZi13V0RMTjJVelQwM2FSZDRHZHlNUFlka0hPNkRFWmp0YWhRYXBSNHQ3T1ZlWnUxWmFVWTk3ZGFpQ2JsZTdEOUI1N3dVeHNZUGlaQ081LUIzUmdYNVNzeWUtU19VOXlJVzZOVDEyblRpM3NoYURCR01SMVBBN3BkaC1JX1E0OTRJTVZQSHhLUUJhTnVl?oc=5",
+   "source": "Divernet",
+   "when": "2026-11-30T21:17:50Z",
    "nss": false,
    "image": ""
   },
