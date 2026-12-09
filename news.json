@@ -1,7 +1,15 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-08T23:32:04Z",
+ "updated": "2026-12-09T11:20:17Z",
  "items": [
+  {
+   "title": "National Park Service Finalizes Rule Opening 37 Miles of Trails to Bicycles in Mammoth Cave National Park",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yNHE4eW1uWkJiYW1uZW04Z1BNVTJyT3JtVjV5S3pkZVdtSGttNjU5ckxFSFdKT3FMMDZfNnp2UEl5SEZ2dlpFWEFLRGRCODhQWjE3ZUpPSHctdlJMSlYwRUJ4dlN6bFdmQ0FCNHBEWVBoZTB1c1pYYkhNUV9EcWM?oc=5",
+   "source": "PeopleForBikes",
+   "when": "2026-12-09T03:15:50Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "What Lives In The Dark Of Mammoth Cave",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXVqT1NCVjJWNlNYNGdEWVlZdkRRUlh1MV9HWlp0akZvR3NQTW5yT1Z2LUxPeGxHNXVjbFVaUGhIbDRtU0xoT3F3RVUtdWZSLXZuMDBUUF9wdV9HRElDN1k2d3lxSU5jX01GRmZLVTIxMExGTGt5VS1vQ25WNnVVSWpPeXhOTnBhYTBybzdR?oc=5",
@@ -35,18 +43,18 @@
    "image": ""
   },
   {
-   "title": "A doctor moved tuberculosis patients deep inside a Kentucky cave—what happened next is haunting",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUmx0UHprZjVvckVIUUUtcG9wRnBTYU16ZkhBclc4dGJpa3BwcWhSbENjRDlDSUdfS1FQWkRISjV1akNuTV9HZXlmM041VEVLdmxIOXFNdkJXRHlpQXFiZTV4M1BaWkxQMEtDMXNlZXdvZlRGX2gweTc3OVVoUDVuQl83Vl82bUtNekhoMF9nUm9KeTdUeVBqUGtZeVJnemxMRkd6djZFR25TdHgzVDNtMExzeUtDcVRvT2xzQTA1MVVBRC05eHBwUjhKdTEtaHhibE5nUDNCSnNDT0h3bi1yQnRYeVHSAeQBQVVfeXFMT1JsdFB6a2Y1b3JFSFFFLXBvcEZwU2FNemZIQXJXOHRiaWtwcHFoUmxDY0Q5Q0lHX0tRUFpESEo1dWpDbk1fR2V5ZjNONVRFS3ZsSDlxTXZCV0R5aUFxYmU1eDNQWlpMUDBLQzFzZWV3b2ZURl9oMHk3NzlVaFA1bkJfN1ZfNm1LTXpIaDBfZ1JvSnk3VHlQalBrWXlSZ3psTEZHenY2RUduU3R4M1QzbTBMc3lLQ3FUb09sc0EwNTFVQUQtOXhwcFI4SnUxLWh4YmxOZ1AzQkpzQ09Id24tckJ0WHlR?oc=5",
-   "source": "Diario AS",
-   "when": "2026-12-06T13:45:38Z",
+   "title": "A Freak Accident Trapped Them Inside an Underwater Cave. Scientists Finally Uncovered Their Fatal Mistake.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORzh3VU1zYng4SUFJanF5cGhmY3NFYWFhYklkbzRxOHdEN3Z4VU9sU0J5U2lCY21STDNaei1iRHF0ci1tVG9temFmSGoxZUZ2c1owMi1GNmd1el91eENnOXBHc3pvdy1ULVpBa20zRjRYQ1RwY3Foc0doTjFaaFpqcnJkWlJ6MTVhbF8wRVFmMjZiQUJXQnlCbnA4d1NqNU52bEE?oc=5",
+   "source": "Popular Mechanics",
+   "when": "2026-12-06T16:40:00Z",
    "nss": false,
    "image": ""
   },
   {
-   "title": "5 miners rescued from Laos cave, 2 still missing",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjFqVThCRF9zSzBxQnM2RzM0R3BiTG10a3lYZWNHdGU3Qk9iTnNJdEtic2dvLVlRQ19tUzVaOUtSZmY2Ti1qbkxKTlphQzE4dUVRWUNKb2stazNUOXlLdzFTY2QzRFg5ZXpoWll0aWdmejZCZUdISjJLQTZMYjZ2ajU0SmItNE9zXzlkX0c1SG9wYWhxNXhVNmpqUkFSbklUQkZ5TnVDb3FFV3owd0pJdXZlMNIBuAFBVV95cUxQVGJxLWMwQ21Eb1E5SUVQdS1vbmlDUEg5LV82Wk42eEhVZnprNlRXNWRQNjdEUGVGd0NNWUhEZm5vcHRRMWtncFpyRExUazYtWG5PSWd6SWwzVmFSTDlNWVdMQUdIeFN4ODJ6Wjl3cEUwR3ZNRXdfaVdPOW8tQ3JJZ3FvSzVCU25hWlBGdjI4MDFpcnlHUnhWcG5USHNaN3k4eXR1UUxvekIyQ0c1OVQzSFUycU55THhf?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "when": "2026-12-06T11:37:27Z",
+   "title": "A doctor moved tuberculosis patients deep inside a Kentucky cave—what happened next is haunting",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUmx0UHprZjVvckVIUUUtcG9wRnBTYU16ZkhBclc4dGJpa3BwcWhSbENjRDlDSUdfS1FQWkRISjV1akNuTV9HZXlmM041VEVLdmxIOXFNdkJXRHlpQXFiZTV4M1BaWkxQMEtDMXNlZXdvZlRGX2gweTc3OVVoUDVuQl83Vl82bUtNekhoMF9nUm9KeTdUeVBqUGtZeVJnemxMRkd6djZFR25TdHgzVDNtMExzeUtDcVRvT2xzQTA1MVVBRC05eHBwUjhKdTEtaHhibE5nUDNCSnNDT0h3bi1yQnRYeVHSAeQBQVVfeXFMT1JsdFB6a2Y1b3JFSFFFLXBvcEZwU2FNemZIQXJXOHRiaWtwcHFoUmxDY0Q5Q0lHX0tRUFpESEo1dWpDbk1fR2V5ZjNONVRFS3ZsSDlxTXZCV0R5aUFxYmU1eDNQWlpMUDBLQzFzZWV3b2ZURl9oMHk3NzlVaFA1bkJfN1ZfNm1LTXpIaDBfZ1JvSnk3VHlQalBrWXlSZ3psTEZHenY2RUduU3R4M1QzbTBMc3lLQ3FUb09sc0EwNTFVQUQtOXhwcFI4SnUxLWh4YmxOZ1AzQkpzQ09Id24tckJ0WHlR?oc=5",
+   "source": "Diario AS",
+   "when": "2026-12-06T13:45:38Z",
    "nss": false,
    "image": ""
   },
@@ -63,14 +71,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ScjZmTEVxQ1BmUEw0N1QxZWE4VnhiRVY2SHRDdm13Y2p6OUpsdXhBNTJmUUtLb1R3VzY0aFFmWThpaF9SaXZZZE5ydWdtOG14TElBNzIteDVCQVZDNjBEMEVPT1BlUQ?oc=5",
    "source": "Pro Game Guides",
    "when": "2026-12-05T16:41:10Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Claire goes into labor alone in the cave. Rescuers search for another path down.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRmwwanhteVY2eEZPME1QQ1J0aHU0SjQzMWJyckJSLUhETWF6THg0eU5tdkdWWnFwbHN3aEtxTENQWC14a3o4WVczOVZZNDFRcTBVUEE3ZVpQTkdmcC1fMHhHUEFxcGItS3JqYUdHWHpxZzRfcUlDN3dUcDJIa0I4X29kWTN0bjk5TWhGY2lPQzBRdEpGZElyUXNyQXBUU3pkWnJmOG96d29zX3lMTlVHZUdxMTRJd2Jub0lVZWdVREpMdXhEWjUxLXNNU2JKcVkzVjkzVjNUX05tTTJiS0hj?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-05T16:13:10Z",
    "nss": false,
    "image": ""
   },
