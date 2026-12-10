@@ -1,12 +1,12 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-10T02:59:46Z",
+ "updated": "2026-12-10T18:08:36Z",
  "items": [
   {
-   "title": "Press Release: Brett Guthrie Announces House Passage of Mammoth Cave National Park Expansion Bill",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTFowVjNDajBMajFGT2hqRUN1VlI3a1dEN0RlYlRJOFdpYkFpSjdrM18wLXRpLXVLTnJKT1lKU0JRNjhxQ05aQV9zTFdGekJWWmNIbXZxckJxYnlfZ00xOTdXYjVVWnJVOFZMVzY3V29FZ2RvcG1qc0M2WmhlX0pxQWdPUkp2VTdiV1J2U1UxT2Rjb01SNW5FWExfSjNVbllxTUdqamJyTXY1TFhpX3dLbDZvTlNOTm4yV3hYdlEzSGpvdHJHdjJPaGN2QWI?oc=5",
-   "source": "Quiver Quantitative",
-   "when": "2026-12-10T02:20:00Z",
+   "title": "House passes bill to expand Mammoth Cave National Park",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQUhiMjBPd2N1dzNKMENaeXVEZ3NkM0ExMWtlLVJCTFc5cFRCRDU1R1FjSVNzOWlWeWFRWjI2VE1zNVdMbzFlUkdwMEttc214MlVaaHNBY0hIZjlLeGcyOXEwcHpmZ2JCRjdQVzNvcUhXNXFpcUpHa0J5OFVQOXBzd3VYend4MXMxU3psMDF4OUR0Z3drMU93?oc=5",
+   "source": "WCLU Radio",
+   "when": "2026-12-10T17:30:05Z",
    "nss": false,
    "image": ""
   },
@@ -21,7 +21,7 @@
   {
    "title": "Mammoth Cave’s Green River Ferry Stops After Water Rises",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJEcjFhdnV6ZkJmc1JGZnc2N2FpUm9rMkRNcHpqTFpuSTNXYlZBdC1DbWdXeWd6MmpuYjlLS1ZHTWF5VF9XaU4xZVhmMG0wU192bXBmWTZiSXBaOUNRMU0yOURBc3NaX0o4SFAxZWp0akgzUjVOZzVHU003Nk1ZeExYTzNmbGZQTzEyMC1sWFI?oc=5",
-   "source": "deeparrival.com",
+   "source": "https://deeparrival.com/",
    "when": "2026-12-09T18:17:17Z",
    "nss": false,
    "image": ""
@@ -35,10 +35,10 @@
    "image": "https://caves.org/wp-content/uploads/2026/12/NSS-Investment-Review-Department-featured.jpg"
   },
   {
-   "title": "National Park Service Finalizes Rule Opening 37 Miles of Trails to Bicycles in Mammoth Cave National Park",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yNHE4eW1uWkJiYW1uZW04Z1BNVTJyT3JtVjV5S3pkZVdtSGttNjU5ckxFSFdKT3FMMDZfNnp2UEl5SEZ2dlpFWEFLRGRCODhQWjE3ZUpPSHctdlJMSlYwRUJ4dlN6bFdmQ0FCNHBEWVBoZTB1c1pYYkhNUV9EcWM?oc=5",
-   "source": "PeopleForBikes",
-   "when": "2026-12-09T03:15:50Z",
+   "title": "Amish Bakers Turn Out Sourdough Bread And Fried Pies At This Rambling Kentucky Country Store Near Mammoth Cave",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbjVBaVdEN2F2dXk2dHJtUjliblJiNzl0YnZ4cXhXTjRORWl0a2VDS0hCMlJFeXhIcmJudlRhLWVHQS1BZkRSd3hCV1NJWXNhTldfQk1fMWdIOFh6ZWtJWDhyRWVfaldQaEZVQkxEdEQ2OGQyanlkdk1kaWVUbWNHQ0pxTklEVEpIRzN6NGxYcmc3MUVzNzVablVoRUJRMy1UaVJack1QUVJZQ25uSXdRV0I2RWRXYkk4b3ZSd0ZVZmJycGpoaG13ZlJXQ1hsYU85cnBsb0RsTmp0aTlzc0RiMEN0eUI4czNjM1hF?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "when": "2026-12-08T18:17:11Z",
    "nss": false,
    "image": ""
   },
@@ -46,15 +46,7 @@
    "title": "A 16-year-old cowhand is credited with being the first person to enter Carlsbad Caverns in 1898",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRmNTUnRwSWNTR1lUOUp3ZTRQbDA5R3RiV1gxcktodFRGWmlZSVRoem8yeUtqUE1vOUlhOFhua1R1WGRiekN4MXJ1VzVaNEVCNk1BYWp0MDJNaWlwWmdVZ0ZidzVQelBSdW1RUUpkam1tT09pa29wal9WcFVvbHJHLUdKdjZIVktiRU9nMzE1Z0JYei1rSU5pTUNSOU9jSDdFYmpFd1lQZFpaRktXSHJ5S0xCdERGMVlUYngxbzRhTHVyY2VZaUItNjJueS1NeEctR1pFTzNSUHVRMGJKWThNUURSb2hweTFJ?oc=5",
    "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-08T20:27:05Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Amish Bakers Turn Out Sourdough Bread And Fried Pies At This Rambling Kentucky Country Store Near Mammoth Cave",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbjVBaVdEN2F2dXk2dHJtUjliblJiNzl0YnZ4cXhXTjRORWl0a2VDS0hCMlJFeXhIcmJudlRhLWVHQS1BZkRSd3hCV1NJWXNhTldfQk1fMWdIOFh6ZWtJWDhyRWVfaldQaEZVQkxEdEQ2OGQyanlkdk1kaWVUbWNHQ0pxTklEVEpIRzN6NGxYcmc3MUVzNzVablVoRUJRMy1UaVJack1QUVJZQ25uSXdRV0I2RWRXYkk4b3ZSd0ZVZmJycGpoaG13ZlJXQ1hsYU85cnBsb0RsTmp0aTlzc0RiMEN0eUI4czNjM1hF?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-08T18:17:11Z",
+   "when": "2026-12-08T00:46:18Z",
    "nss": false,
    "image": ""
   },
@@ -76,9 +68,17 @@
   },
   {
    "title": "Carlsbad Caverns has another problem carried in by visitors. Volunteers remove it with tweezers",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnZYd2FJaDFobDBMQllIT093eDJWSmNTUkY1eHhNTk51Z2tiTGJTMzFoWlJ4bHBmQ0hXb1RfWlpiSHZhblpKRXRtcjhiWms2U0FUMWRnMWJjZjRMYmd3Z3RuSXdHdjFVZ3BfcVFtdHZtejZQUnFLTWJuVG8xeXNSZUprT2FzR2ZZN2x6OVRQU2t2WWt1MEIzbllCZmNwdEVlYXlKSy1SempLcl9nc3c?oc=5",
-   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHpxU3dLMnBkSUZIYW1fZER5Q2wtdTNTeWdGRDE3REJzdFNTMVMyUE0xNDBndUFDNlphUW5vNGZ5elRteTU5TkhKVGVGd1hLMXZ5TTVRWmVSOGZLLW84a1FwMWxlUUFBRUxORVBZQ2o0XzlmS0pLT1dlR1hxelYwVlp6SjYyYm9CdHlwNjFEVllvNVh6STRaNl9oTnJiWVZMSVhYSEFPT1E5SU9ZdjF3MTBCaXJ1dFZabGtGQQ?oc=5",
+   "source": "Upworthy",
    "when": "2026-12-05T20:53:07Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Cave Casualties Codes (December 2026) [CYBER!] — Free Coins, Items & Rerolls",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ScjZmTEVxQ1BmUEw0N1QxZWE4VnhiRVY2SHRDdm13Y2p6OUpsdXhBNTJmUUtLb1R3VzY0aFFmWThpaF9SaXZZZE5ydWdtOG14TElBNzIteDVCQVZDNjBEMEVPT1BlUQ?oc=5",
+   "source": "Pro Game Guides",
+   "when": "2026-12-05T16:41:10Z",
    "nss": false,
    "image": ""
   },
