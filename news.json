@@ -1,7 +1,47 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-12T02:31:49Z",
+ "updated": "2026-12-12T18:10:38Z",
  "items": [
+  {
+   "title": "Troops Arrest Notorious Kidnapper Hiding in Cave, Rescue 98 Abducted Civilians",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1aENvcWF2dElfSVR0ZkM3Tzhka3BRRE5EdW5neVV1MlBQUE1YRDhWa2pRdHdBMlpnUjJ6QzUxdXRRaW9pRDFEMmFLSDNEdnpsUm9PNUdET3BxX2dYWXgtMGhpaWJhQ0IzdFJB?oc=5",
+   "source": "PRNigeria News",
+   "when": "2026-12-12T15:41:47Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Carlsbad Caverns National Park closes on 25 December",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2RJOTFERzF1VFpDc1R2d19TamFBckdaY3pDTk9vcVpnalF2eklHdHpGQmtaSjhtN1NkNWNBd1VIaVoyblhZQWxMcEZHOFlnRHdzTVByZEEwTjJpUDFIWVkxM0JZbXNMejBSczdpU0FnT3dpOXJ2ZUV0TWJzSkh5ZzFrb2ZLdmh4UGhZZVFJdDhJMzdQRTRhUlFjWnNtdE4ybnRkUmc5Z1pxaTZH?oc=5",
+   "source": "ad-hoc-news.de",
+   "when": "2026-12-12T13:27:03Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "MAMMOTH CAVE BOUNDRY ADJUSTMENT ACT Archives",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVcUpoX1ZLY0hzamY1RUhTX2JjWDBqMXdNTXFzbUpwdXphZng4aUc0VERKVjhYcjBsU1VlRFQtSXJ2M1VnNzZnN3dld0FpT2R3UnN4bmppdXNBczNCcmRiNUdsRFVwSzhsc3dONWF3?oc=5",
+   "source": "WNKY",
+   "when": "2026-12-12T06:30:59Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Mammoth Cave National Park could soon expand",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmZwVERLRFd4alpXMTd4UWtoVWdZRGV4R1lmLWZ6aGFfbHNVdzdoa09nNHpYcThqajYwcjVNS0VadHBhbHU4dWVwWWhyUzV1b0VFdHhQamJZN3RST0VraWZ4UUlrMGRUTlZreTdUd243cUx1RHpDOWlrb1Q2bGRBbUtDeThVQ3l6UjM1OUthaVEyQlFSSnFibUdBVdIBoAFBVV95cUxNNFNWaTlLdnllTGUzdmZoejV3SkJmOTl2aFgyZTdFSGJ2enRjQVpUUGFmcWRhb2U1WUdvTlpBbGlmeF8yU1pBV2NZbVZ2bWoycHM5RURIRGZGN2xnNDRyUmhlUVJXYjJuUHprWkQ2THZDMVVwMEtDWVFjRXk5QlR1ZERUZUtqQmg5X0ZvOHZ6cUZSWERIS1llODloaUg1NTh2?oc=5",
+   "source": "Eyewitness News (WEHT/WTVW)",
+   "when": "2026-12-12T01:16:08Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Mammoth Cave plans Geminids meteor viewing for Dec. 13",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUpielYwQkVVYmlWQ2IzWnRjaVZzSTRadEROem9OV1RBZlByYko5WEMtdTRwQ0NVWmdXcGNCdEgta1V1Q3FheU91b1p1RG1sbHBxNTR3dlJvaHZvZEpHNURPN1Z6QXg2Qi1pOFpLTXhBYlJVU1RQSWRlSnFrdld6MGhZYkhvZHozQTlkRTZldmlXWTNYVGc?oc=5",
+   "source": "WCLU Radio",
+   "when": "2026-12-11T18:01:12Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "Italian Government Honors Finnish Cave Divers",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15QktBRFNadV9qeXB4RVJwdWVYY0xCYVJtczR1bkxRS0JJdUdqYkMtdjBsSmhZbjc4MHdKLVlleXZUUUV6eExmaHBTWmxBalhDVVBwTXRISTFNenMzTjhaTF9lRVhKcl9USnNUOGlrem1WVUlVZVVEalBMREhydw?oc=5",
@@ -19,6 +59,22 @@
    "image": "https://caves.org/wp-content/uploads/2026/12/IRA-Giving-NSS-featured.jpg"
   },
   {
+   "title": "This Mammoth Cave trail drops you into a sinkhole where a river just vanishes",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVlYbm1lcmVFT21vRDlUbU1uS0ZiWDhfRFlZQ1lMRGt3OVhCNkRDRzNYVjkxUFhTRVdtSURicjZqM00zaDhTdlNKNzRFXzJpQnhBd3dXT09vbTZjSm9ZWFZrWjNsM0hnUlJaZ215RjJndV9QVzJEbUxtRUVUdE1FbUNDUWZnTmFrbnlJU3lyUlZrSUZhWVFYTkFYb3NucldaT1ozMVk2U1NhUkwwU0VXdjdB?oc=5",
+   "source": "Yahoo",
+   "when": "2026-12-09T20:20:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Mammoth Cave’s Green River Ferry Stops After Water Rises",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJEcjFhdnV6ZkJmc1JGZnc2N2FpUm9rMkRNcHpqTFpuSTNXYlZBdC1DbWdXeWd6MmpuYjlLS1ZHTWF5VF9XaU4xZVhmMG0wU192bXBmWTZiSXBaOUNRMU0yOURBc3NaX0o4SFAxZWp0akgzUjVOZzVHU003Nk1ZeExYTzNmbGZQTzEyMC1sWFI?oc=5",
+   "source": "https://deeparrival.com/",
+   "when": "2026-12-09T18:17:17Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "Introducing the NSS Investment Review Department",
    "link": "https://caves.org/caves/introducing-the-nss-investment-review-department/",
    "source": "NSS",
@@ -27,58 +83,18 @@
    "image": "https://caves.org/wp-content/uploads/2026/12/NSS-Investment-Review-Department-featured-v2.jpg"
   },
   {
-   "title": "A Freak Accident Trapped Them Inside an Underwater Cave. Scientists Finally Uncovered Their Fatal Mistake.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORzh3VU1zYng4SUFJanF5cGhmY3NFYWFhYklkbzRxOHdEN3Z4VU9sU0J5U2lCY21STDNaei1iRHF0ci1tVG9temFmSGoxZUZ2c1owMi1GNmd1el91eENnOXBHc3pvdy1ULVpBa20zRjRYQ1RwY3Foc0doTjFaaFpqcnJkWlJ6MTVhbF8wRVFmMjZiQUJXQnlCbnA4d1NqNU52bEE?oc=5",
-   "source": "Popular Mechanics",
-   "when": "2026-12-06T16:40:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Claire goes into labor alone in the cave. Rescuers search for another path down.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRmwwanhteVY2eEZPME1QQ1J0aHU0SjQzMWJyckJSLUhETWF6THg0eU5tdkdWWnFwbHN3aEtxTENQWC14a3o4WVczOVZZNDFRcTBVUEE3ZVpQTkdmcC1fMHhHUEFxcGItS3JqYUdHWHpxZzRfcUlDN3dUcDJIa0I4X29kWTN0bjk5TWhGY2lPQzBRdEpGZElyUXNyQXBUU3pkWnJmOG96d29zX3lMTlVHZUdxMTRJd2Jub0lVZWdVREpMdXhEWjUxLXNNU2JKcVkzVjkzVjNUX05tTTJiS0hj?oc=5",
+   "title": "Amish Bakers Turn Out Sourdough Bread And Fried Pies At This Rambling Kentucky Country Store Near Mammoth Cave",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbjVBaVdEN2F2dXk2dHJtUjliblJiNzl0YnZ4cXhXTjRORWl0a2VDS0hCMlJFeXhIcmJudlRhLWVHQS1BZkRSd3hCV1NJWXNhTldfQk1fMWdIOFh6ZWtJWDhyRWVfaldQaEZVQkxEdEQ2OGQyanlkdk1kaWVUbWNHQ0pxTklEVEpIRzN6NGxYcmc3MUVzNzVablVoRUJRMy1UaVJack1QUVJZQ25uSXdRV0I2RWRXYkk4b3ZSd0ZVZmJycGpoaG13ZlJXQ1hsYU85cnBsb0RsTmp0aTlzc0RiMEN0eUI4czNjM1hF?oc=5",
    "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-05T16:13:10Z",
+   "when": "2026-12-08T18:17:11Z",
    "nss": false,
    "image": ""
   },
   {
-   "title": "END. x Salomon ACS Pro, oceanic reflections and a nod to cave diving",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX29STVJpQ1Brd1JBRlNsazZpeWs3NW5TeUJaQktlcXVZTkdaaDJaYnAxVHNudEdOMi1LdkNtWnYtS21HdGdCbmxwWGtxVzNoaW5hTG9WUzFoMVgzcDI2QmR6elc4c0JrbXJpRzYzeDFLMkQ2ajR1dkJnVF9yOVBDOE51SVZjN2xrTlpDOWRuQzRoaktJRHBJ?oc=5",
-   "source": "selecta bisso",
-   "when": "2026-12-05T00:36:12Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "A 13-year-old discovered Tennessee’s Lost Sea in 1905; cave divers have mapped parts of the underground lake but still have not found its end | Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQWU5jSEZ6SlcwREdnOTl6akZMb0YwZ01IV1lPUE9GSUotcDROQkIyMExkWGsxNXJtdEJidkFMVVNlSjdqVFF4dnZPUzkyR0JlZXUtTl9Mc2EwWHVWWUt4YTRuSkZzYnhDeGI4b3puX1dOdmh5UURRY1RWUXl2bXhJQmRXRmhaSXFGSnJ5N1BJS3I4LWxGby13cDhkNi00Z1QyUTdLOUliZGZsa1h5cS1RbjVtSk5WdWlranBLcVBaQy1sS1JQRVdQeTYtazFuNXhyMTlaZERnUklCNmktYlBhMjBnTVZxOVRFampiNG12b1ZTMm1HM3FBWTdJLTZLR0tJR0p6eXNlSE5kN2tlRWN5ZlBoMTFwdzhOLTZyVUtJQTV3UkUyQW02TGhydTdEd2I2NWNrX1pB0gG7AkFVX3lxTE91V3RNTFVYNGNBNy1UWDdXMFR0MnNSTDN2U2hBUkQ1VllpQ05HdmVsTWdXZEtMeko0X3VSMXdrb2JCUlBhMDhJQmRwSHlJbFhBLU1RMjBsYUh2eGN2ZjUzRWI3eFdIMGNiaW96djg0dG1jb195TkVzSHF2aTJEeVpRR0tYTXZhRldreUFaTWx2YXNMS0FROUpFOWpNelM2SzJXUTQ1dW50eEx4M2VFUGxsc2ZKWWhDOXJJaGl4UmFiYnd0Znc0cHBOdzI1WklWNHRnR3pBa0lxVkZIazN4U1JXek1BZUtFVkFEZUpCREVQd2I3YXZyTVJpUTl1X3VLM0hyVGpEc3A5S25HZDIzUGtKdEEtWnlMWEFYbU90YXRISXZTYkt6NnVibU1ueXNQWWNBUnBWWmk3MTNvcw?oc=5",
-   "source": "Hindustan Times",
-   "when": "2026-12-04T05:11:27Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Finnish rescuers honoured in Helsinki for Maldives cave tragedy search",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3FiVlh0S3hHQlpEZGxtNUoxNHI5UXdqVzM3M1pkU1A0cC1CMkpUblVmQkhnd0hYZmxjRV91MFc1Q3N5LTV2ZW1WUk55SVhRVUFJS0RJenFsVnFQeHRKNUh5aXJQTUtWVXR3ZFhkUDd0b3pLTFJLVTc5cF9uSDVHTDY0aG9vdG9fakV3bFRFeEx6bFNPaXdSek9lNzNHdHR3MlR5NWktZEhqblFjbmVyaWdCWQ?oc=5",
-   "source": "DIVE Magazine",
-   "when": "2026-12-03T16:22:56Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Colin Farrell plans Thai cave rescue in the trailer for 'Thirteen Lives'",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1pwbGpZOGRKNE10UmlpRzBXV3JHbWZ5YTJuV2ZtUHFaX0pwaFppY1dvSUp3bGd2Y1I3bVZQXzRvRnNGMXdRZnNxdF9xNmloeXd5MXNhaGY4MERId0hpLVJSN1dvb1JqNUNYcEp6Unpzcmt5cmctNHphdjhVblV3X1ZaYnFWeG5Iamw0V2htRzY?oc=5",
-   "source": "Entertainment.ie",
-   "when": "2026-12-03T10:29:40Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Aussie divers praised for cave rescue",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVdMZjNQVmNCcHdXbGNOMXR0SkticjFxUDFOQlVZSjhxUzRJd1ZCczNHZWNHTFJVX0c3MTdUQWJZRFhkX095dXJ0U0lPaWYyY0NSVDFxMXlUbzVPYVBEdVpJaWdfTXJ5X1diU0J5X1ZuellZWmpwU05PdXNONHlLcThzM1doX2RsX0hPUWdwSmlVTHVha0lqV2xabFdyOHBJYkJEd2xKdkY?oc=5",
-   "source": "Nine.com.au",
-   "when": "2026-12-01T23:21:35Z",
+   "title": "A 16-year-old cowhand is credited with being the first person to enter Carlsbad Caverns in 1898",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRmNTUnRwSWNTR1lUOUp3ZTRQbDA5R3RiV1gxcktodFRGWmlZSVRoem8yeUtqUE1vOUlhOFhua1R1WGRiekN4MXJ1VzVaNEVCNk1BYWp0MDJNaWlwWmdVZ0ZidzVQelBSdW1RUUpkam1tT09pa29wal9WcFVvbHJHLUdKdjZIVktiRU9nMzE1Z0JYei1rSU5pTUNSOU9jSDdFYmpFd1lQZFpaRktXSHJ5S0xCdERGMVlUYngxbzRhTHVyY2VZaUItNjJueS1NeEctR1pFTzNSUHVRMGJKWThNUURSb2hweTFJ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "when": "2026-12-08T00:46:18Z",
    "nss": false,
    "image": ""
   },
@@ -97,22 +113,6 @@
    "when": "2026-11-30T20:50:38Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
-  },
-  {
-   "title": "What Makes Hot Caves Hot?",
-   "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
-   "source": "Bat Conservation International",
-   "when": "2026-11-18T20:39:07Z",
-   "nss": false,
-   "image": "https://www.batcon.org/wp-content/uploads/2026/11/Tonatia-bidens-new-gate-JB_Nmacrourus_Prubiginosus_Jacare_GOJennifer-Barros-1-150x150.jpg"
-  },
-  {
-   "title": "18-year-old student caver with hypothermia rescued",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmFiVlRZc3VQRGdLaDBEMVVuRmx5M1ZpRFdBOC1PUFNTWWw0akV3UFlSZmJzWlUxdFV1NzVOYnlpbmZudVBGSjNvRkhtbThDcjkwUWJkamhwRUZZNkF5N2JKVjFZc005eUp2SE9POElQb0tMVnRGQUtZa3o5VnhWejJmcHNWcUE5U0JqLUtkc0hXNVplUFZNODdYLXU4ZU9SVDZ5bkpCeDU?oc=5",
-   "source": "Westmorland Gazette",
-   "when": "2026-11-16T08:00:00Z",
-   "nss": false,
-   "image": ""
   },
   {
    "title": "Fluorescent Glow Reveals Hidden Glaze on Chauvet Cave’s Ancient Art",
