@@ -1,7 +1,15 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-12T18:10:38Z",
+ "updated": "2026-12-13T07:33:36Z",
  "items": [
+  {
+   "title": "U.S. House unanimously passes bill to expand Mammoth Cave National Park",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa1RjUExQYmo4Wi1EV1VhcUFFemVTR2pXWWlsbUNFdHNZUmhJNTkwMFRDcmhBdXd5dnFlbmdtUE0yc3c3WmpGYy1RaE5ZSGdLZDRJRm1mZmljZWVMQ0xQMWRoaVIyczcxaW9EbVhFVE9NLUdsZG1YaVFLVlNIenR3dlR5Q3doZzN6clNZWDRhXzJ0QzQ?oc=5",
+   "source": "WLKY",
+   "when": "2026-12-12T18:40:00Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "Troops Arrest Notorious Kidnapper Hiding in Cave, Rescue 98 Abducted Civilians",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1aENvcWF2dElfSVR0ZkM3Tzhka3BRRE5EdW5neVV1MlBQUE1YRDhWa2pRdHdBMlpnUjJ6QzUxdXRRaW9pRDFEMmFLSDNEdnpsUm9PNUdET3BxX2dYWXgtMGhpaWJhQ0IzdFJB?oc=5",
@@ -23,14 +31,6 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVcUpoX1ZLY0hzamY1RUhTX2JjWDBqMXdNTXFzbUpwdXphZng4aUc0VERKVjhYcjBsU1VlRFQtSXJ2M1VnNzZnN3dld0FpT2R3UnN4bmppdXNBczNCcmRiNUdsRFVwSzhsc3dONWF3?oc=5",
    "source": "WNKY",
    "when": "2026-12-12T06:30:59Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Mammoth Cave National Park could soon expand",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmZwVERLRFd4alpXMTd4UWtoVWdZRGV4R1lmLWZ6aGFfbHNVdzdoa09nNHpYcThqajYwcjVNS0VadHBhbHU4dWVwWWhyUzV1b0VFdHhQamJZN3RST0VraWZ4UUlrMGRUTlZreTdUd243cUx1RHpDOWlrb1Q2bGRBbUtDeThVQ3l6UjM1OUthaVEyQlFSSnFibUdBVdIBoAFBVV95cUxNNFNWaTlLdnllTGUzdmZoejV3SkJmOTl2aFgyZTdFSGJ2enRjQVpUUGFmcWRhb2U1WUdvTlpBbGlmeF8yU1pBV2NZbVZ2bWoycHM5RURIRGZGN2xnNDRyUmhlUVJXYjJuUHprWkQ2THZDMVVwMEtDWVFjRXk5QlR1ZERUZUtqQmg5X0ZvOHZ6cUZSWERIS1llODloaUg1NTh2?oc=5",
-   "source": "Eyewitness News (WEHT/WTVW)",
-   "when": "2026-12-12T01:16:08Z",
    "nss": false,
    "image": ""
   },
@@ -91,14 +91,6 @@
    "image": ""
   },
   {
-   "title": "A 16-year-old cowhand is credited with being the first person to enter Carlsbad Caverns in 1898",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRmNTUnRwSWNTR1lUOUp3ZTRQbDA5R3RiV1gxcktodFRGWmlZSVRoem8yeUtqUE1vOUlhOFhua1R1WGRiekN4MXJ1VzVaNEVCNk1BYWp0MDJNaWlwWmdVZ0ZidzVQelBSdW1RUUpkam1tT09pa29wal9WcFVvbHJHLUdKdjZIVktiRU9nMzE1Z0JYei1rSU5pTUNSOU9jSDdFYmpFd1lQZFpaRktXSHJ5S0xCdERGMVlUYngxbzRhTHVyY2VZaUItNjJueS1NeEctR1pFTzNSUHVRMGJKWThNUURSb2hweTFJ?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-08T00:46:18Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "Issue 313: behind the cover",
    "link": "https://www.descentmagazine.co.uk/issue-313-behind-the-cover/",
    "source": "Descent",
@@ -113,6 +105,14 @@
    "when": "2026-11-30T20:50:38Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
+  },
+  {
+   "title": "What Makes Hot Caves Hot?",
+   "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
+   "source": "Bat Conservation International",
+   "when": "2026-11-18T20:39:07Z",
+   "nss": false,
+   "image": "https://www.batcon.org/wp-content/uploads/2026/11/Tonatia-bidens-new-gate-JB_Nmacrourus_Prubiginosus_Jacare_GOJennifer-Barros-1-150x150.jpg"
   },
   {
    "title": "Fluorescent Glow Reveals Hidden Glaze on Chauvet Cave’s Ancient Art",
