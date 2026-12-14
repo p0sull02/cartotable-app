@@ -1,55 +1,7 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-13T07:33:36Z",
+ "updated": "2026-12-14T00:54:10Z",
  "items": [
-  {
-   "title": "U.S. House unanimously passes bill to expand Mammoth Cave National Park",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa1RjUExQYmo4Wi1EV1VhcUFFemVTR2pXWWlsbUNFdHNZUmhJNTkwMFRDcmhBdXd5dnFlbmdtUE0yc3c3WmpGYy1RaE5ZSGdLZDRJRm1mZmljZWVMQ0xQMWRoaVIyczcxaW9EbVhFVE9NLUdsZG1YaVFLVlNIenR3dlR5Q3doZzN6clNZWDRhXzJ0QzQ?oc=5",
-   "source": "WLKY",
-   "when": "2026-12-12T18:40:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Troops Arrest Notorious Kidnapper Hiding in Cave, Rescue 98 Abducted Civilians",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1aENvcWF2dElfSVR0ZkM3Tzhka3BRRE5EdW5neVV1MlBQUE1YRDhWa2pRdHdBMlpnUjJ6QzUxdXRRaW9pRDFEMmFLSDNEdnpsUm9PNUdET3BxX2dYWXgtMGhpaWJhQ0IzdFJB?oc=5",
-   "source": "PRNigeria News",
-   "when": "2026-12-12T15:41:47Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Carlsbad Caverns National Park closes on 25 December",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2RJOTFERzF1VFpDc1R2d19TamFBckdaY3pDTk9vcVpnalF2eklHdHpGQmtaSjhtN1NkNWNBd1VIaVoyblhZQWxMcEZHOFlnRHdzTVByZEEwTjJpUDFIWVkxM0JZbXNMejBSczdpU0FnT3dpOXJ2ZUV0TWJzSkh5ZzFrb2ZLdmh4UGhZZVFJdDhJMzdQRTRhUlFjWnNtdE4ybnRkUmc5Z1pxaTZH?oc=5",
-   "source": "ad-hoc-news.de",
-   "when": "2026-12-12T13:27:03Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "MAMMOTH CAVE BOUNDRY ADJUSTMENT ACT Archives",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVcUpoX1ZLY0hzamY1RUhTX2JjWDBqMXdNTXFzbUpwdXphZng4aUc0VERKVjhYcjBsU1VlRFQtSXJ2M1VnNzZnN3dld0FpT2R3UnN4bmppdXNBczNCcmRiNUdsRFVwSzhsc3dONWF3?oc=5",
-   "source": "WNKY",
-   "when": "2026-12-12T06:30:59Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Mammoth Cave plans Geminids meteor viewing for Dec. 13",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUpielYwQkVVYmlWQ2IzWnRjaVZzSTRadEROem9OV1RBZlByYko5WEMtdTRwQ0NVWmdXcGNCdEgta1V1Q3FheU91b1p1RG1sbHBxNTR3dlJvaHZvZEpHNURPN1Z6QXg2Qi1pOFpLTXhBYlJVU1RQSWRlSnFrdld6MGhZYkhvZHozQTlkRTZldmlXWTNYVGc?oc=5",
-   "source": "WCLU Radio",
-   "when": "2026-12-11T18:01:12Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Italian Government Honors Finnish Cave Divers",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15QktBRFNadV9qeXB4RVJwdWVYY0xCYVJtczR1bkxRS0JJdUdqYkMtdjBsSmhZbjc4MHdKLVlleXZUUUV6eExmaHBTWmxBalhDVVBwTXRISTFNenMzTjhaTF9lRVhKcl9USnNUOGlrem1WVUlVZVVEalBMREhydw?oc=5",
-   "source": "DeeperBlue.com",
-   "when": "2026-12-11T06:00:00Z",
-   "nss": false,
-   "image": ""
-  },
   {
    "title": "Giving to the NSS Through Your IRA",
    "link": "https://caves.org/caves/giving-to-the-nss-through-your-ira/",
@@ -59,36 +11,12 @@
    "image": "https://caves.org/wp-content/uploads/2026/12/IRA-Giving-NSS-featured.jpg"
   },
   {
-   "title": "This Mammoth Cave trail drops you into a sinkhole where a river just vanishes",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVlYbm1lcmVFT21vRDlUbU1uS0ZiWDhfRFlZQ1lMRGt3OVhCNkRDRzNYVjkxUFhTRVdtSURicjZqM00zaDhTdlNKNzRFXzJpQnhBd3dXT09vbTZjSm9ZWFZrWjNsM0hnUlJaZ215RjJndV9QVzJEbUxtRUVUdE1FbUNDUWZnTmFrbnlJU3lyUlZrSUZhWVFYTkFYb3NucldaT1ozMVk2U1NhUkwwU0VXdjdB?oc=5",
-   "source": "Yahoo",
-   "when": "2026-12-09T20:20:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Mammoth Cave’s Green River Ferry Stops After Water Rises",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJEcjFhdnV6ZkJmc1JGZnc2N2FpUm9rMkRNcHpqTFpuSTNXYlZBdC1DbWdXeWd6MmpuYjlLS1ZHTWF5VF9XaU4xZVhmMG0wU192bXBmWTZiSXBaOUNRMU0yOURBc3NaX0o4SFAxZWp0akgzUjVOZzVHU003Nk1ZeExYTzNmbGZQTzEyMC1sWFI?oc=5",
-   "source": "https://deeparrival.com/",
-   "when": "2026-12-09T18:17:17Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "Introducing the NSS Investment Review Department",
    "link": "https://caves.org/caves/introducing-the-nss-investment-review-department/",
    "source": "NSS",
    "when": "2026-12-09T14:37:49Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/12/NSS-Investment-Review-Department-featured-v2.jpg"
-  },
-  {
-   "title": "Amish Bakers Turn Out Sourdough Bread And Fried Pies At This Rambling Kentucky Country Store Near Mammoth Cave",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbjVBaVdEN2F2dXk2dHJtUjliblJiNzl0YnZ4cXhXTjRORWl0a2VDS0hCMlJFeXhIcmJudlRhLWVHQS1BZkRSd3hCV1NJWXNhTldfQk1fMWdIOFh6ZWtJWDhyRWVfaldQaEZVQkxEdEQ2OGQyanlkdk1kaWVUbWNHQ0pxTklEVEpIRzN6NGxYcmc3MUVzNzVablVoRUJRMy1UaVJack1QUVJZQ25uSXdRV0I2RWRXYkk4b3ZSd0ZVZmJycGpoaG13ZlJXQ1hsYU85cnBsb0RsTmp0aTlzc0RiMEN0eUI4czNjM1hF?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-08T18:17:11Z",
-   "nss": false,
-   "image": ""
   },
   {
    "title": "Issue 313: behind the cover",
@@ -105,14 +33,6 @@
    "when": "2026-11-30T20:50:38Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
-  },
-  {
-   "title": "What Makes Hot Caves Hot?",
-   "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
-   "source": "Bat Conservation International",
-   "when": "2026-11-18T20:39:07Z",
-   "nss": false,
-   "image": "https://www.batcon.org/wp-content/uploads/2026/11/Tonatia-bidens-new-gate-JB_Nmacrourus_Prubiginosus_Jacare_GOJennifer-Barros-1-150x150.jpg"
   },
   {
    "title": "Fluorescent Glow Reveals Hidden Glaze on Chauvet Cave’s Ancient Art",
