@@ -1,20 +1,36 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-14T19:12:37Z",
+ "updated": "2026-12-15T15:25:25Z",
  "items": [
   {
-   "title": "Humanoid robots shown helping trapped miners in cave 'rescue' video — as UBTech's Walker S3 demos its life-saving potential",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRVg0d29Ebl83WS03b3huWk9ob0ZzejluMl91TmNtZmZaWGZCbkhDeVVYaUdTbGVqQlF2bmtib2FoRFV5bjVpMG13cXRfRkJiS29vTXpOR1Q4bnhaUG5pUmhFclY3NmRpeE53bjVjekVVMXYtSEtWR3VtMV9LOVpsMFZvckFHNXN0ekRQbDFVX240bE11T0tJa1VoTm8tclZGM3pSX0QtdnNjZ2JTcjhPRkdDM0RRd1ZNN3RST1JVd3VoclFPdHFwbHRVSG41VHhaTkU5UFpRcHBtdXhpcFNBY2dTWGJiZkhxak9lNDN2WldlTDg3VFdDQUo3SXFBTXVOSWR6VHRR?oc=5",
-   "source": "TechRadar",
-   "when": "2026-12-14T18:00:18Z",
+   "title": "Scientists Uncover Late-Night Bat \"Raves\" in a Margaret River Cave",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkk1UXZtS2QyMmlURUZibHNBVy1sdE9Gek82SExjTjNiWDFvSkNIb0U5RXZhSElSYXE3Yl9rTGdlU0pPSGVMNlM1TGVTcW5NcUl4SUQ4TUpOLUpNbmQtWHdPam82Sk5BMExuSXlPNzdWTElsZHY5VWFHMjFpTEJoaGZmY2tfaU9FTjZfUDNBa21SQVJNcFM4ZWdZa0lacmI3WDBvanFXQnVrbFpNanBiRG1hc3pBWHBwVTZr?oc=5",
+   "source": "Nature World News",
+   "when": "2026-12-15T12:56:11Z",
    "nss": false,
    "image": ""
   },
   {
-   "title": "Bats hold mysterious late-night 'raves' in Mammoth Cave",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kc3g4OHl4VzV2T1lBRjBLRnlnY2V5RFd6U2hZdF9aRjZ5MkxGSnc0eFAwQkdveGhVVE44Qk5YQVF1Qm5ZYl8ydXlnNHVlcTdOTGhDTEdvcE5XMFR5STJlSnJQTDVibDUyZG42Z2VQRllZWGR0NzJHLXlR?oc=5",
-   "source": "Phys.org",
-   "when": "2026-12-14T17:40:02Z",
+   "title": "UBTECH’s Walker S3 humanoids team up with humans in mock cave rescue",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjVyaEZXOVdzYzRaUTN2V21pa0ZoMm1BVkZfampsR0VCMldQNXJEM01uTXhwa05VLWVEa0VwaTBadHFWTnNHQkk2S01hQjc0WFZKcDRqZFVYYnJsclhBbnN5cEdRa1UzVGppbXRHQlBiNzRmWFpoUThwMzRUelBVcjFUWEZnSjR4a3Q4bGlsa29uWkNi?oc=5",
+   "source": "Interesting Engineering",
+   "when": "2026-12-15T10:44:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Body Of Diver Recovered From Eagle’s Nest Cave System",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXo5ekpOOGszbkh3VzIwWGVZNnhRVUxMQ0FrM0xocHNJazItcWlUV0FNQXVYZXRxbkFWRENOTEtTZDVaRTZ6YmpBM2JhUjVCNmpVR1lsd3hORVlLcHRKUHExTGx5ck5KeEZERnRoVDRWXzlzVkszTk5HMFJvdjBNaWNTdzhqRUU?oc=5",
+   "source": "DeeperBlue.com",
+   "when": "2026-12-15T06:00:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "In 2018, Elon Musk called a British cave rescuer a 'pedo guy' after a Thai cave rescue row; a year later,",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNcVRkOHhIRGFZa2FKMURpRDNnTk44V2hycUUycWtQTjlhYUhTdEZMMmR6eTdTbEN0VkpKZDFsMnZCM3BORHljN01ESFo2U2VPYkRXZHZTM1BjMTBka0xkem9nNW4zYjJmRmxLTG9xamlkQ0dzZ0h5T0NGVzZFWFN3TTJabFZsRnZNdURZanlKaWVqa2dveTdra2xfdUVFVzlmWXpPLVdSbkFZcW03OThDR0JDM3NPSXlhc0QydG9XdjRWZDRra2Y4VXFjOFJUM0E1eDFXVVVOdHh3WWNkb013TEN3Q3JpQ2F2ZEw1bnhiTEpVeWl4U1JrcFcydTZxR3dOdVVQT2ljbXJ1MDJYd3hHM2RNaUFvUUE0ckxWLTBaWV9rY25KeGU0N1dQbFlNTGp6Njg4TExTS1pYVjAtV052aHBma1c3d1JWZ1VvZVVXV2xEcDdYZUFyZ2RvaGJXYUxieGJlanNTQ0sxdjJp0gHyAkFVX3lxTFBBczd2UFRTMDBaclVUd01qZzhSUkdwakFyNk1Kb09INUNIOW1ZQkFJSWxIUnkteFhlVFZMV3dvUUY4LTBuM0p5Y3hTSDdBcDdfMDNFLVNwLVY5WTlMc3RpMUlOSXUyblVrSG1rb3VpbXRsREduZW5kdm5IX1pEdmNYUW42TW9ObDktTVBUVm9PSXhVdHRmNm4wR1NobGNaQkJXQkhHQWYxUW9ZdWxBYmFZbUtHNTNDOFY4QTZYMGxRTmZuTzd1SHBOVEtlZzlid09aMnJLeS11TDg2NEdya0x2YmZHRi1FZ1d6OXJwWUZkeTlWYm9yTFl1ZV80cmw3RFp4WjRvNFJuMTlWWG1kcnJMRHFDbFJZbmNJZi1hT18xNmNlN294RkhaR05PRHl5SDFUS3MtYjlDYmV5Zkd1Uk41VjRoWEtRemd6YVI0V2YxS0R2NHJtWnh0a2h4SHE4S2hMM3JiSEVfY0pXb0s5ZVZnR1E?oc=5",
+   "source": "The Times of India",
+   "when": "2026-12-15T02:53:00Z",
    "nss": false,
    "image": ""
   },
@@ -23,22 +39,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0FRWThVenBReUZmVkZ3OGN0d0xrVU9OZFlSZERvRFZ1NXN2X25oMDdtZGVCeTM0NENON1lGM2RmUTE0U2RkNjJxSy0yd2ozUy1BSjhsTm1KU0xmWHFSdDFnbmg3V3BlX1NWUUk0ZnhFSUdOSm9EanBJNkpiYjJuSzFJaGdLSnBoRmRyRDI4cERwVzQ0My0tUldwZnRxOTNTR1Q5RGdhbWlySHFP?oc=5",
    "source": "Upworthy",
    "when": "2026-12-14T17:17:55Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Greece’s Underwater Caves: A Journey into the Unseen",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcFJDYWFvcjVfSWtDTG5ENUhsRGNOSnZIbFNqQl9pNkpjZjB0Y3VFRk5aejYyNnFXdmtBc0tMRUlTcloyU2h3N3BSd2ROeENoSVBhRDlLTlV5b1VVTXh4QmNDakZFdjBmTUU1bzNYVW02dXlVUVBJNm5VQ3FSYjZCckhEd0hYV0gzd3c?oc=5",
-   "source": "tovima.com",
-   "when": "2026-12-14T16:07:30Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Dunnellon Diver, 51, Found Dead at About 200 Feet in Hernando County's Eagle's Nest Cave",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSENsb2Y2UGhRMDFoaExCeFdsdktLVl84NXpmSG5IaWNnSXc3RV9GeFk5XzQ3ZmlPMml0bGZudl9QaHBPa0RibHhBbzBPdFhLdS1UUEtuVFBPbFg2T29qZXFYdW8yWG94SUY1azZuN0p3ZUZybE5iMlNNZVBCR1pfbnNtajdLel95anlmeHNtTUJxdU8zMl80WFlVVGlvNFlzVkhpN3pZZU5Ec2JoMDZYc3lHWTRTcms?oc=5",
-   "source": "Hoodline",
-   "when": "2026-12-14T12:50:15Z",
    "nss": false,
    "image": ""
   },
@@ -59,10 +59,10 @@
    "image": ""
   },
   {
-   "title": "In 2018, Elon Musk called a British cave rescuer a 'pedo guy' after a Thai cave rescue row; a year later,",
-   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNcVRkOHhIRGFZa2FKMURpRDNnTk44V2hycUUycWtQTjlhYUhTdEZMMmR6eTdTbEN0VkpKZDFsMnZCM3BORHljN01ESFo2U2VPYkRXZHZTM1BjMTBka0xkem9nNW4zYjJmRmxLTG9xamlkQ0dzZ0h5T0NGVzZFWFN3TTJabFZsRnZNdURZanlKaWVqa2dveTdra2xfdUVFVzlmWXpPLVdSbkFZcW03OThDR0JDM3NPSXlhc0QydG9XdjRWZDRra2Y4VXFjOFJUM0E1eDFXVVVOdHh3WWNkb013TEN3Q3JpQ2F2ZEw1bnhiTEpVeWl4U1JrcFcydTZxR3dOdVVQT2ljbXJ1MDJYd3hHM2RNaUFvUUE0ckxWLTBaWV9rY25KeGU0N1dQbFlNTGp6Njg4TExTS1pYVjAtV052aHBma1c3d1JWZ1VvZVVXV2xEcDdYZUFyZ2RvaGJXYUxieGJlanNTQ0sxdjJp0gHyAkFVX3lxTFBBczd2UFRTMDBaclVUd01qZzhSUkdwakFyNk1Kb09INUNIOW1ZQkFJSWxIUnkteFhlVFZMV3dvUUY4LTBuM0p5Y3hTSDdBcDdfMDNFLVNwLVY5WTlMc3RpMUlOSXUyblVrSG1rb3VpbXRsREduZW5kdm5IX1pEdmNYUW42TW9ObDktTVBUVm9PSXhVdHRmNm4wR1NobGNaQkJXQkhHQWYxUW9ZdWxBYmFZbUtHNTNDOFY4QTZYMGxRTmZuTzd1SHBOVEtlZzlid09aMnJLeS11TDg2NEdya0x2YmZHRi1FZ1d6OXJwWUZkeTlWYm9yTFl1ZV80cmw3RFp4WjRvNFJuMTlWWG1kcnJMRHFDbFJZbmNJZi1hT18xNmNlN294RkhaR05PRHl5SDFUS3MtYjlDYmV5Zkd1Uk41VjRoWEtRemd6YVI0V2YxS0R2NHJtWnh0a2h4SHE4S2hMM3JiSEVfY0pXb0s5ZVZnR1E?oc=5",
-   "source": "The Times of India",
-   "when": "2026-12-13T22:00:00Z",
+   "title": "Bats gather late at night in Mammoth Cave, Western Australia",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PaDFCVHFpa0dpYWZ2YmVBTkJHOHdDUDJTa2hzdnkwUkFUMndLT19hRHhVZUpLU2tlUjdLRDhXTHh2UF9OaWVsRWxVTDRCdXJ3eGxtM2JSX0lSVXBsblE?oc=5",
+   "source": "UrduPoint",
+   "when": "2026-12-14T04:20:06Z",
    "nss": false,
    "image": ""
   },
