@@ -1,20 +1,20 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-17T01:47:01Z",
+ "updated": "2026-12-17T17:55:03Z",
  "items": [
+  {
+   "title": "Bill allowing expansion of Mammoth Cave National Park gains approval",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRFFhVEdFOGFocHhEa1pBU0syVjQ5QzJ0LUdQbEZIVVB2ZW9TMmZpOFgxNG54cHIxMXI5X29CNlU5dy1jTUNuUng1RmpNWnNZdXphUndPanVNSm5wNVVib3dXUGY5SEV0NEFnQXItZjRmSjNLMmtjcXhLeHhxTGE4d2tTUFNaMVhiQ21KYTN1Q3gxN1kzdk00dF9OMHZPN0FtWGc1ekZ3UUI1YWl3eWF3MUFvaHdrNVNNWWllbWxGNE84X2ZFNk1LS3NOZ0FHNXBPbnItMXZ1ejRlWE9DSWQ5dnJSZ3JUOE9t?oc=5",
+   "source": "Kentucky Today",
+   "when": "2026-12-17T14:32:00Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "Tryon fifth graders take their reading underground at Linville Caverns",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDduUjZuVjVjNmgwVU5nY0QyVmhERXpJcHg1cDRDM1phV2d2TXZjN3U5RTNqTENWdVdKMDdyN2MyZnVmRndUVmJvTkZ0TGhNUXVNYkdFZG42QTh0cC1WNjhva19pTHNfcnJMcEdZSDJGbUNrSS05b2swLXZvOHJBNzFXRTQxVkdWRHBkTnpVXzU5blNjbUM1cVEzM2JJejlBZkN0UkIyWGdPVlpHZTZBVXBOOA?oc=5",
    "source": "The Tryon Daily Bulletin",
    "when": "2026-12-16T18:28:14Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Big Changes Could Be Coming to Kentucky's Mammoth Cave",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLb0wtcmJGSFdEMGFLVDZDRW9HbnJodDJkYmdrN0RzYVZjZDUydXNWeFZhbTlaWmxFRTA3ZjNTNW9LOUstbUtVTEFyZTRCOW5LTFpzWFFMc0s4SENMdmRPY0NSNU0xYUQ1aUZveXlULXVfMXZuOFhzS3hubkk?oc=5",
-   "source": "WOMI Owensboro",
-   "when": "2026-12-16T18:16:10Z",
    "nss": false,
    "image": ""
   },
