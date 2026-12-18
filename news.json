@@ -1,12 +1,20 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-18T05:21:08Z",
+ "updated": "2026-12-18T12:43:29Z",
  "items": [
   {
-   "title": "New bill to expand Mammoth Cave National Park headed to President’s desk",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWtWSGd4alR5T2N5aXFJbm96cVJ3U256Q3YwSV9RWEpWTmRiLWxmSGRpNUtKZlFZREpmRjB2LXRXcC1OUXM4N044a2xBTlB6d05xNWVkSXp4S3hOakUwMWtiYkRPRXE1OWFSeG9Db2tqYjZIRVNmX2dMbDdoald3S1V0QS1GanhSVWY2MnhxTlBYM29IUzBxUmZsMThzTUZxUEFDa0hESGw3QWNm0gGyAUFVX3lxTE10QUp1SGNiOXlza04zanFRQ1h4clNqVlZ5N2tQNW5wbE95UWlzQVNmRU1FMVI2T1VjMkxXMEhlUXkwOVVjejVqVlFibE1uTUVVWmQxX3pzVTJnLTJIZ0o1U2FmMGRNanJBd2FkUzF4RE4yUkRZalhaS0htZkx6bGV1Nlc2TUtEZlRVNDBxSXJRSXJVbkIyaE9hYWJXMk5TNG50Z1Y0YWZIUlBQR0lCbURxQ0E?oc=5",
-   "source": "FOX 56 News",
-   "when": "2026-12-18T03:20:44Z",
+   "title": "Bill to expand Kentucky’s Mammoth Cave National Park passes through Congress",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV01kbE5tZWx2Wl82c19HNTVKbUo2Tk0zXzNXY0VMcFVfb29pZ29XbWRFMmZ2S3N1UGdhNDk0UDgzMlVOUEM2alcxV2dqTkNmMkRXb21oUms4YWJpSktOZ0MxXzVIZldQaTN5WnItekxqSjhma1FtZ2FadDlWUGRfVnUxSzkyOXZXeVB3OF9lZnYwTFZMTjVoLThCaWpFNkp2U05LMThZZ3ZzNm53R2fSAcIBQVVfeXFMT0xIMjRXMXA5emNLT1YwajZTSGZsZDIwNnROb0pOemc4Skk4T3pxZ1VQQlFzcVhncVRmVmxRdUN0WGNvRVY5b2ZwWFQ1Qk9ZZnhtQm1zZXd0SFgxeTB0Q1lJTUxjVmwtUTV4RlFwME9DRFVqYlVxdmNOd3l5dUhSUEFpNy1UTWZXMTIzbTY1Umg4M2VESnNFaFkya3JLUElvc1lXc01tOWo4TXRqY2RaX0J2eFp4QmpYc3ppTTVucW5CMnc?oc=5",
+   "source": "WDRB",
+   "when": "2026-12-18T11:18:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "McConnell, Guthrie Mammoth Cave bill heads to Trump’s desk",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3REaGZpay14dHhXN2ctV0phMDJISkhCdnFWeU9BeTJmN2JDTjdXa2xueXpoOWlrM3ExMmRndERveE5DeXBFM3BIeVplX1Ftd2w5bGtwRnZfX05TY2hKY3FQTUY4OVRZVU9aQy1ZRVRXbjA1VHR2blM0Y3p4bTRLdjdqVkZjU1JwMlpuQWE5QQ?oc=5",
+   "source": "WBKO",
+   "when": "2026-12-17T19:34:00Z",
    "nss": false,
    "image": ""
   },
@@ -57,14 +65,6 @@
    "when": "2026-12-15T15:34:46Z",
    "nss": false,
    "image": "https://british-caving.org.uk/wp-content/uploads/2026/12/Cave-photo-with-logo-sm-1.png"
-  },
-  {
-   "title": "Cave Casualties Codes (December 2026) — Free Coins, Items & Rerolls",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ScjZmTEVxQ1BmUEw0N1QxZWE4VnhiRVY2SHRDdm13Y2p6OUpsdXhBNTJmUUtLb1R3VzY0aFFmWThpaF9SaXZZZE5ydWdtOG14TElBNzIteDVCQVZDNjBEMEVPT1BlUQ?oc=5",
-   "source": "Pro Game Guides",
-   "when": "2026-12-15T09:26:19Z",
-   "nss": false,
-   "image": ""
   },
   {
    "title": "Body Of Diver Recovered From Eagle’s Nest Cave System",
