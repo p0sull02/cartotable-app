@@ -1,20 +1,12 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-18T19:45:03Z",
+ "updated": "2026-12-19T00:29:21Z",
  "items": [
   {
-   "title": "Congress clears bill to let Mammoth Cave National Park acquire 551 acres",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnJSdDhtQUc4aXQ2LUZKUkhIdkoxV2lnUlRhTkNSNHVfR1E2OUZ2VGFTWHFnUlBJWm80R3RKV2VidEtjTUI1Si1SNkFXZnhrU0RPekpmTEFNSUNUalhySjlxVWZCdk5zVHM4MklQUld2TndzT3I2TDF5NTNGWW1RWGdmTWg2NW1xeVJ1U3BEU0NudnhKMkdDcncwQ1ZweER1RnlYMzVDVVQyYkE2U1Nn?oc=5",
-   "source": "WCLU Radio",
-   "when": "2026-12-18T18:40:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "McConnell, Guthrie Mammoth Cave bill heads to Trump’s desk",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3REaGZpay14dHhXN2ctV0phMDJISkhCdnFWeU9BeTJmN2JDTjdXa2xueXpoOWlrM3ExMmRndERveE5DeXBFM3BIeVplX1Ftd2w5bGtwRnZfX05TY2hKY3FQTUY4OVRZVU9aQy1ZRVRXbjA1VHR2blM0Y3p4bTRLdjdqVkZjU1JwMlpuQWE5QQ?oc=5",
-   "source": "WBKO",
-   "when": "2026-12-17T19:34:00Z",
+   "title": "New bill to expand Mammoth Cave National Park headed to President’s desk",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUFNzNFNmaTBReEJtLXB0c2tUV0doMGlPdjVBSzZaZm5pdVN5Q3FQaFFXaGN4d0w5X1pXeVpsZFNxLXJ0MWV6TWc1VS1KT3FodjBJamNScnhpblNkd1lVOFNUSXlEZlU2ZEk2MHVQMlljb3RpRmdONTZDSzV2TXF0WUxfY1I1dEd2NmhPQjJjRS1qSUtfRXVHeExHQWo4WGxKLTQxZ2tzcUlCSG8tNUE?oc=5",
+   "source": "FOX 56 News",
+   "when": "2026-12-18T21:56:39Z",
    "nss": false,
    "image": ""
   },
@@ -121,6 +113,14 @@
    "when": "2026-11-30T20:50:38Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
+  },
+  {
+   "title": "What Makes Hot Caves Hot?",
+   "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
+   "source": "Bat Conservation International",
+   "when": "2026-11-18T20:39:07Z",
+   "nss": false,
+   "image": "https://www.batcon.org/wp-content/uploads/2026/11/Tonatia-bidens-new-gate-JB_Nmacrourus_Prubiginosus_Jacare_GOJennifer-Barros-1-150x150.jpg"
   },
   {
    "title": "Fluorescent Glow Reveals Hidden Glaze on Chauvet Cave’s Ancient Art",
