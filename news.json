@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-19T09:11:45Z",
+ "updated": "2026-12-19T14:58:49Z",
  "items": [
   {
    "title": "New bill to expand Mammoth Cave National Park headed to President’s desk",
@@ -23,6 +23,14 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnFBN3Bod1hyaGRmdDBkNXpTTDZVczI4VE52STNNWk9HNHgyT3VJbGluZ3B4LXFVMXZLVG1aWUxZZVFqYzhBd0NjOGV0cVJTdFk0NXdqU040SEhjWGlzNk9xdUc0T010REhOSXdsR2tMTGZzN2NfYjN2ZURzcHFnNUk5ZmhHa055UWlJRktXNmxIaXhkbmxTWlJ3SWhoNW1ScTFlTmJReHFLTnB0ZUxROC1FeklSVU0?oc=5",
    "source": "Gadget Review",
    "when": "2026-12-16T15:56:37Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Surprise Bat Raves in Australian Cave Reveal Hidden Night Life of Bats That Gather in Clusters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3FiWld5bFJtMWFCMENPNEFtWmVaMFJyUnVIME12Zm9CajlfT3RQQXZhZ1FHbXQ3S2JXcTg5RUhkNDVPVDdMYU02MGlTbmhtN2UycmtHRFBvOEVRYTFoNGNvaXdBMlFHYkRWVklocFhvY0s0TlhmNUowSkVOZGpsNVRVRlFmSndGUXJSLVkyaldNVWtDWXdiakRzTk9IVlZFb2VkaUJHeGk0V3ppb3FPQ3Y4YUdXMVFSbDJIX1RwOHhhejVHUXpObVFGd1BUUQ?oc=5",
+   "source": "Discover Magazine",
+   "when": "2026-12-15T23:02:45Z",
    "nss": false,
    "image": ""
   },
@@ -63,14 +71,6 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXo5ekpOOGszbkh3VzIwWGVZNnhRVUxMQ0FrM0xocHNJazItcWlUV0FNQXVYZXRxbkFWRENOTEtTZDVaRTZ6YmpBM2JhUjVCNmpVR1lsd3hORVlLcHRKUHExTGx5ck5KeEZERnRoVDRWXzlzVkszTk5HMFJvdjBNaWNTdzhqRUU?oc=5",
    "source": "DeeperBlue.com",
    "when": "2026-12-15T06:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Bats hold mysterious late-night 'raves' in Mammoth Cave",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kc3g4OHl4VzV2T1lBRjBLRnlnY2V5RFd6U2hZdF9aRjZ5MkxGSnc0eFAwQkdveGhVVE44Qk5YQVF1Qm5ZYl8ydXlnNHVlcTdOTGhDTEdvcE5XMFR5STJlSnJQTDVibDUyZG42Z2VQRllZWGR0NzJHLXlR?oc=5",
-   "source": "Phys.org",
-   "when": "2026-12-14T17:40:02Z",
    "nss": false,
    "image": ""
   },
