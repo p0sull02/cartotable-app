@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-19T00:29:21Z",
+ "updated": "2026-12-19T09:11:45Z",
  "items": [
   {
    "title": "New bill to expand Mammoth Cave National Park headed to President’s desk",
@@ -15,14 +15,6 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDduUjZuVjVjNmgwVU5nY0QyVmhERXpJcHg1cDRDM1phV2d2TXZjN3U5RTNqTENWdVdKMDdyN2MyZnVmRndUVmJvTkZ0TGhNUXVNYkdFZG42QTh0cC1WNjhva19pTHNfcnJMcEdZSDJGbUNrSS05b2swLXZvOHJBNzFXRTQxVkdWRHBkTnpVXzU5blNjbUM1cVEzM2JJejlBZkN0UkIyWGdPVlpHZTZBVXBOOA?oc=5",
    "source": "The Tryon Daily Bulletin",
    "when": "2026-12-16T18:28:14Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "UBTECH’s Walker S3 Humanoid Robots Undergo Cave Rescue Simulation as New Factory Launches in Liuzhou",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDBQVDNKbFdKazB5Wms1MjVvX1JPQmVxazh4ZTRoc2QxbWJyamVjRE9rQWVPaFRfMXozVnFCQmg4azVTVVAweHY5cVBRcTZfU3NDU09DR1NTbVNLT2E2MTVVNEd5UU85aWNhN0RjMEF0ZTBuOVRFMmVqUTh3eDZxRWJLRTIwWHBDXzR6Z3E0b3VNWlZOZmltV2k4NmgwdHU1blMzZlhPZnQ1aHhlWHRGaEo1ONIBuAFBVV95cUxPbG55bmhtUERMUjU2bXR5c2ZwN01hTE5XcnUyZV9jbkZjcDBkSHdLMVVOWFp6TDdfZlR0VkdGRFp1bFFVNGNULXBCSWFPcERxX0s0WGROMDlXTnN4N1ZCaktMcWVGRjJiRnNTekZUcm1UUGozeXFkckFSX2E3Vm5qQ1J5Q2VLSHlLSFIxNWcxR3lnTEh0amlHUjIySkNXbVJWX3JiUk82Mld4SHFsQ21JajZvcVhJd1Jf?oc=5",
-   "source": "Inkorr",
-   "when": "2026-12-16T17:44:55Z",
    "nss": false,
    "image": ""
   },
@@ -49,6 +41,14 @@
    "when": "2026-12-15T15:34:46Z",
    "nss": false,
    "image": "https://british-caving.org.uk/wp-content/uploads/2026/12/Cave-photo-with-logo-sm-1.png"
+  },
+  {
+   "title": "UBTECH’s Walker S3 humanoids team up with humans in mock cave rescue",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjVyaEZXOVdzYzRaUTN2V21pa0ZoMm1BVkZfampsR0VCMldQNXJEM01uTXhwa05VLWVEa0VwaTBadHFWTnNHQkk2S01hQjc0WFZKcDRqZFVYYnJsclhBbnN5cEdRa1UzVGppbXRHQlBiNzRmWFpoUThwMzRUelBVcjFUWEZnSjR4a3Q4bGlsa29uWkNi?oc=5",
+   "source": "Interesting Engineering",
+   "when": "2026-12-15T10:44:00Z",
+   "nss": false,
+   "image": ""
   },
   {
    "title": "Cave Casualties Codes (December 2026) — Free Coins, Items & Rerolls",
