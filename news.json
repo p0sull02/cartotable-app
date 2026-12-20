@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-19T23:52:16Z",
+ "updated": "2026-12-20T04:58:07Z",
  "items": [
   {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
@@ -9,6 +9,94 @@
    "when": "2026-12-19T23:42:41Z",
    "nss": false,
    "image": "https://cdn.sci.news/images/2026/12/image_15278f-La-Garma-Cave.jpg"
+  },
+  {
+   "title": "New bill to expand Mammoth Cave National Park headed to President’s desk",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUFNzNFNmaTBReEJtLXB0c2tUV0doMGlPdjVBSzZaZm5pdVN5Q3FQaFFXaGN4d0w5X1pXeVpsZFNxLXJ0MWV6TWc1VS1KT3FodjBJamNScnhpblNkd1lVOFNUSXlEZlU2ZEk2MHVQMlljb3RpRmdONTZDSzV2TXF0WUxfY1I1dEd2NmhPQjJjRS1qSUtfRXVHeExHQWo4WGxKLTQxZ2tzcUlCSG8tNUE?oc=5",
+   "source": "FOX 56 News",
+   "when": "2026-12-18T21:56:39Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Tryon fifth graders take their reading underground at Linville Caverns",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDduUjZuVjVjNmgwVU5nY0QyVmhERXpJcHg1cDRDM1phV2d2TXZjN3U5RTNqTENWdVdKMDdyN2MyZnVmRndUVmJvTkZ0TGhNUXVNYkdFZG42QTh0cC1WNjhva19pTHNfcnJMcEdZSDJGbUNrSS05b2swLXZvOHJBNzFXRTQxVkdWRHBkTnpVXzU5blNjbUM1cVEzM2JJejlBZkN0UkIyWGdPVlpHZTZBVXBOOA?oc=5",
+   "source": "The Tryon Daily Bulletin",
+   "when": "2026-12-16T18:28:14Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "China's 5.6-Foot Humanoid Robot Shows Off Cave Rescue Skills, Helping Miners Reach Safety",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnFBN3Bod1hyaGRmdDBkNXpTTDZVczI4VE52STNNWk9HNHgyT3VJbGluZ3B4LXFVMXZLVG1aWUxZZVFqYzhBd0NjOGV0cVJTdFk0NXdqU040SEhjWGlzNk9xdUc0T010REhOSXdsR2tMTGZzN2NfYjN2ZURzcHFnNUk5ZmhHa055UWlJRktXNmxIaXhkbmxTWlJ3SWhoNW1ScTFlTmJReHFLTnB0ZUxROC1FeklSVU0?oc=5",
+   "source": "Gadget Review",
+   "when": "2026-12-16T15:56:37Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "A Museum Is Already Planned at Thai Cave Where 12 Boys were Rescued",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nUmdPazQtTTI4Z3V1MVNyYWNqRHVjbVd1Z2F4akJzNE04c0pxTkVoUXQ2Qy1rOEdUX0ZjME1zN3pSVGZQRFFQeHY4Z1VVbWRZYi1YZVBvc3QyYlZRVDRj?oc=5",
+   "source": "Hyperallergic",
+   "when": "2026-12-16T08:00:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Surprise Bat Raves in Australian Cave Reveal Hidden Night Life of Bats That Gather in Clusters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3FiWld5bFJtMWFCMENPNEFtWmVaMFJyUnVIME12Zm9CajlfT3RQQXZhZ1FHbXQ3S2JXcTg5RUhkNDVPVDdMYU02MGlTbmhtN2UycmtHRFBvOEVRYTFoNGNvaXdBMlFHYkRWVklocFhvY0s0TlhmNUowSkVOZGpsNVRVRlFmSndGUXJSLVkyaldNVWtDWXdiakRzTk9IVlZFb2VkaUJHeGk0V3ppb3FPQ3Y4YUdXMVFSbDJIX1RwOHhhejVHUXpObVFGd1BUUQ?oc=5",
+   "source": "Discover Magazine",
+   "when": "2026-12-15T23:02:45Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "In 2018, Elon Musk called a British cave rescuer a 'pedo guy' after a Thai cave rescue row; a year later,",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNcVRkOHhIRGFZa2FKMURpRDNnTk44V2hycUUycWtQTjlhYUhTdEZMMmR6eTdTbEN0VkpKZDFsMnZCM3BORHljN01ESFo2U2VPYkRXZHZTM1BjMTBka0xkem9nNW4zYjJmRmxLTG9xamlkQ0dzZ0h5T0NGVzZFWFN3TTJabFZsRnZNdURZanlKaWVqa2dveTdra2xfdUVFVzlmWXpPLVdSbkFZcW03OThDR0JDM3NPSXlhc0QydG9XdjRWZDRra2Y4VXFjOFJUM0E1eDFXVVVOdHh3WWNkb013TEN3Q3JpQ2F2ZEw1bnhiTEpVeWl4U1JrcFcydTZxR3dOdVVQT2ljbXJ1MDJYd3hHM2RNaUFvUUE0ckxWLTBaWV9rY25KeGU0N1dQbFlNTGp6Njg4TExTS1pYVjAtV052aHBma1c3d1JWZ1VvZVVXV2xEcDdYZUFyZ2RvaGJXYUxieGJlanNTQ0sxdjJp0gHyAkFVX3lxTFBBczd2UFRTMDBaclVUd01qZzhSUkdwakFyNk1Kb09INUNIOW1ZQkFJSWxIUnkteFhlVFZMV3dvUUY4LTBuM0p5Y3hTSDdBcDdfMDNFLVNwLVY5WTlMc3RpMUlOSXUyblVrSG1rb3VpbXRsREduZW5kdm5IX1pEdmNYUW42TW9ObDktTVBUVm9PSXhVdHRmNm4wR1NobGNaQkJXQkhHQWYxUW9ZdWxBYmFZbUtHNTNDOFY4QTZYMGxRTmZuTzd1SHBOVEtlZzlid09aMnJLeS11TDg2NEdya0x2YmZHRi1FZ1d6OXJwWUZkeTlWYm9yTFl1ZV80cmw3RFp4WjRvNFJuMTlWWG1kcnJMRHFDbFJZbmNJZi1hT18xNmNlN294RkhaR05PRHl5SDFUS3MtYjlDYmV5Zkd1Uk41VjRoWEtRemd6YVI0V2YxS0R2NHJtWnh0a2h4SHE4S2hMM3JiSEVfY0pXb0s5ZVZnR1E?oc=5",
+   "source": "The Times of India",
+   "when": "2026-12-15T20:30:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Is the future of BCA Ltd?",
+   "link": "https://british-caving.org.uk/bca-looking-to-the-future/",
+   "source": "British Caving Association",
+   "when": "2026-12-15T15:34:46Z",
+   "nss": false,
+   "image": "https://british-caving.org.uk/wp-content/uploads/2026/12/Cave-photo-with-logo-sm-1.png"
+  },
+  {
+   "title": "UBTECH’s Walker S3 humanoids team up with humans in mock cave rescue",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjVyaEZXOVdzYzRaUTN2V21pa0ZoMm1BVkZfampsR0VCMldQNXJEM01uTXhwa05VLWVEa0VwaTBadHFWTnNHQkk2S01hQjc0WFZKcDRqZFVYYnJsclhBbnN5cEdRa1UzVGppbXRHQlBiNzRmWFpoUThwMzRUelBVcjFUWEZnSjR4a3Q4bGlsa29uWkNi?oc=5",
+   "source": "Interesting Engineering",
+   "when": "2026-12-15T10:44:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Cave Casualties Codes (December 2026) — Free Coins, Items & Rerolls",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ScjZmTEVxQ1BmUEw0N1QxZWE4VnhiRVY2SHRDdm13Y2p6OUpsdXhBNTJmUUtLb1R3VzY0aFFmWThpaF9SaXZZZE5ydWdtOG14TElBNzIteDVCQVZDNjBEMEVPT1BlUQ?oc=5",
+   "source": "Pro Game Guides",
+   "when": "2026-12-15T09:26:19Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Body Of Diver Recovered From Eagle’s Nest Cave System",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXo5ekpOOGszbkh3VzIwWGVZNnhRVUxMQ0FrM0xocHNJazItcWlUV0FNQXVYZXRxbkFWRENOTEtTZDVaRTZ6YmpBM2JhUjVCNmpVR1lsd3hORVlLcHRKUHExTGx5ck5KeEZERnRoVDRWXzlzVkszTk5HMFJvdjBNaWNTdzhqRUU?oc=5",
+   "source": "DeeperBlue.com",
+   "when": "2026-12-15T06:00:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Visitors left their names on Mammoth Cave’s ceiling. The park considers them history.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0FRWThVenBReUZmVkZ3OGN0d0xrVU9OZFlSZERvRFZ1NXN2X25oMDdtZGVCeTM0NENON1lGM2RmUTE0U2RkNjJxSy0yd2ozUy1BSjhsTm1KU0xmWHFSdDFnbmg3V3BlX1NWUUk0ZnhFSUdOSm9EanBJNkpiYjJuSzFJaGdLSnBoRmRyRDI4cERwVzQ0My0tUldwZnRxOTNTR1Q5RGdhbWlySHFP?oc=5",
+   "source": "Upworthy",
+   "when": "2026-12-14T17:17:55Z",
+   "nss": false,
+   "image": ""
   },
   {
    "title": "Giving to the NSS Through Your IRA",
@@ -25,6 +113,14 @@
    "when": "2026-12-09T14:37:49Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/12/NSS-Investment-Review-Department-featured-v2.jpg"
+  },
+  {
+   "title": "Issue 313: behind the cover",
+   "link": "https://www.descentmagazine.co.uk/issue-313-behind-the-cover/",
+   "source": "Descent",
+   "when": "2026-12-01T08:59:57Z",
+   "nss": false,
+   "image": ""
   },
   {
    "title": "Meet the Slimy Salamanders: 2026 USA Cave Animal of the Year",
