@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-20T17:21:28Z",
+ "updated": "2026-12-20T21:35:56Z",
  "items": [
   {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
@@ -9,6 +9,14 @@
    "when": "2026-12-19T23:42:41Z",
    "nss": false,
    "image": "https://cdn.sci.news/images/2026/12/image_15278f-La-Garma-Cave.jpg"
+  },
+  {
+   "title": "Laos cave operation locates 5 people, search group says, with 2 still missing",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajhJcTJkaTlyLWJFamFqX01IVU1ka3h5WmtrWHNETXkwcENFd1dubVlTa2ZUYWptdzdVYUlwUmF6OEVRQmhKbWJNZjVxdjV3dG9wejNzNTNKSUJtZVVpbVZ4RVdTN1dTamIwTUx4VkpMa3VSdU5iQWN3QmhORVZMNWN4cU5sRUlvaE1PSDNsYXpwX3dOQnRMUnJJREZZUW43Y0tzd9IBqgFBVV95cUxPdmxHZTJ5cmJDWkYwOXE0OHhJSEFRLVhFV3I2UE9UNXpnaV9EbWRYa2M2b0Utd2oxYnpKMTQtLUVmaXB2MXl5em4tczM4OEg4a2Y3R0JLMDNmbTBDUXZ4Z2ViWjBWRTJoOXJhbjNTTmRKNWtLLV9LZFZ1b3JNY0xGQUpKMGpXYkx2YnUzQlZ4ZEFSTTZZZGpVZ0VESGU0WHdPbFBmNExTeHN2UQ?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "when": "2026-12-19T16:13:03Z",
+   "nss": false,
+   "image": ""
   },
   {
    "title": "New bill to expand Mammoth Cave National Park headed to President’s desk",
@@ -79,14 +87,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0FRWThVenBReUZmVkZ3OGN0d0xrVU9OZFlSZERvRFZ1NXN2X25oMDdtZGVCeTM0NENON1lGM2RmUTE0U2RkNjJxSy0yd2ozUy1BSjhsTm1KU0xmWHFSdDFnbmg3V3BlX1NWUUk0ZnhFSUdOSm9EanBJNkpiYjJuSzFJaGdLSnBoRmRyRDI4cERwVzQ0My0tUldwZnRxOTNTR1Q5RGdhbWlySHFP?oc=5",
    "source": "Upworthy",
    "when": "2026-12-14T17:17:55Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "2 US divers lost in weekend incidents: body found in ‘deadliest’ cave",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZC1iLTU4RXhmQTRnaGtUNHBVRXQtNXhhOGZTYjZWNTNHaFFKaWZnV2xCcEVuRlF1NHB6OFEyWFoxT1QwNGUzV0lOcnp1Sk14TW1zQmJtQ3l1YUl3YzBXakwtazRpczRVMnFJT2NUV3VVMEdxRVl4T0lzbkRuMnFZQkhHQ2kwdVBSaDgtc3JCdHRRTERoUGFWb2UyWnBhc3FNdGZzemZ1eDkydmt5R1NsX09iTXd4Q3VTMHJF?oc=5",
-   "source": "Divernet",
-   "when": "2026-12-14T10:20:15Z",
    "nss": false,
    "image": ""
   },
