@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-20T12:13:57Z",
+ "updated": "2026-12-20T17:21:28Z",
  "items": [
   {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
@@ -31,14 +31,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnFBN3Bod1hyaGRmdDBkNXpTTDZVczI4VE52STNNWk9HNHgyT3VJbGluZ3B4LXFVMXZLVG1aWUxZZVFqYzhBd0NjOGV0cVJTdFk0NXdqU040SEhjWGlzNk9xdUc0T010REhOSXdsR2tMTGZzN2NfYjN2ZURzcHFnNUk5ZmhHa055UWlJRktXNmxIaXhkbmxTWlJ3SWhoNW1ScTFlTmJReHFLTnB0ZUxROC1FeklSVU0?oc=5",
    "source": "Gadget Review",
    "when": "2026-12-16T15:56:37Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "A Museum Is Already Planned at Thai Cave Where 12 Boys were Rescued",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nUmdPazQtTTI4Z3V1MVNyYWNqRHVjbVd1Z2F4akJzNE04c0pxTkVoUXQ2Qy1rOEdUX0ZjME1zN3pSVGZQRFFQeHY4Z1VVbWRZYi1YZVBvc3QyYlZRVDRj?oc=5",
-   "source": "Hyperallergic",
-   "when": "2026-12-16T08:00:00Z",
    "nss": false,
    "image": ""
   },
@@ -87,6 +79,14 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0FRWThVenBReUZmVkZ3OGN0d0xrVU9OZFlSZERvRFZ1NXN2X25oMDdtZGVCeTM0NENON1lGM2RmUTE0U2RkNjJxSy0yd2ozUy1BSjhsTm1KU0xmWHFSdDFnbmg3V3BlX1NWUUk0ZnhFSUdOSm9EanBJNkpiYjJuSzFJaGdLSnBoRmRyRDI4cERwVzQ0My0tUldwZnRxOTNTR1Q5RGdhbWlySHFP?oc=5",
    "source": "Upworthy",
    "when": "2026-12-14T17:17:55Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "2 US divers lost in weekend incidents: body found in ‘deadliest’ cave",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZC1iLTU4RXhmQTRnaGtUNHBVRXQtNXhhOGZTYjZWNTNHaFFKaWZnV2xCcEVuRlF1NHB6OFEyWFoxT1QwNGUzV0lOcnp1Sk14TW1zQmJtQ3l1YUl3YzBXakwtazRpczRVMnFJT2NUV3VVMEdxRVl4T0lzbkRuMnFZQkhHQ2kwdVBSaDgtc3JCdHRRTERoUGFWb2UyWnBhc3FNdGZzemZ1eDkydmt5R1NsX09iTXd4Q3VTMHJF?oc=5",
+   "source": "Divernet",
+   "when": "2026-12-14T10:20:15Z",
    "nss": false,
    "image": ""
   },
