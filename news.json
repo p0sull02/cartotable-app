@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-20T04:58:07Z",
+ "updated": "2026-12-20T12:13:57Z",
  "items": [
   {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
@@ -39,14 +39,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nUmdPazQtTTI4Z3V1MVNyYWNqRHVjbVd1Z2F4akJzNE04c0pxTkVoUXQ2Qy1rOEdUX0ZjME1zN3pSVGZQRFFQeHY4Z1VVbWRZYi1YZVBvc3QyYlZRVDRj?oc=5",
    "source": "Hyperallergic",
    "when": "2026-12-16T08:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Surprise Bat Raves in Australian Cave Reveal Hidden Night Life of Bats That Gather in Clusters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3FiWld5bFJtMWFCMENPNEFtWmVaMFJyUnVIME12Zm9CajlfT3RQQXZhZ1FHbXQ3S2JXcTg5RUhkNDVPVDdMYU02MGlTbmhtN2UycmtHRFBvOEVRYTFoNGNvaXdBMlFHYkRWVklocFhvY0s0TlhmNUowSkVOZGpsNVRVRlFmSndGUXJSLVkyaldNVWtDWXdiakRzTk9IVlZFb2VkaUJHeGk0V3ppb3FPQ3Y4YUdXMVFSbDJIX1RwOHhhejVHUXpObVFGd1BUUQ?oc=5",
-   "source": "Discover Magazine",
-   "when": "2026-12-15T23:02:45Z",
    "nss": false,
    "image": ""
   },
@@ -129,6 +121,14 @@
    "when": "2026-11-30T20:50:38Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
+  },
+  {
+   "title": "What Makes Hot Caves Hot?",
+   "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
+   "source": "Bat Conservation International",
+   "when": "2026-11-18T20:39:07Z",
+   "nss": false,
+   "image": "https://www.batcon.org/wp-content/uploads/2026/11/Tonatia-bidens-new-gate-JB_Nmacrourus_Prubiginosus_Jacare_GOJennifer-Barros-1-150x150.jpg"
   }
  ]
 }
