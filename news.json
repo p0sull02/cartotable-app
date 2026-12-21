@@ -1,12 +1,20 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-21T15:16:49Z",
+ "updated": "2026-12-21T22:39:33Z",
  "items": [
   {
    "title": "Proposed $15bn+ Mixed-use Development and Data Center near Mammoth Cave National Park Faces Pushback",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajFnWjNCMVRDSVZ3QnNEdUNlR1plYlNNR0VvcERvSGVSZzZsNmg4ZTh6QXRFV1lRQl9NVGVzdmx4QzhlTGNCT1Q2Ui1wYUZwQUNXN2d0OVFscnc5OGdZYTBPbm5wU0JfblZHZFF0U08xSUVCYkZKemYtRmVfY2pYWEVJLTlWM3BRczBnR2pRNExYSVJXTmJnbGx5bmJ6Wi02V0dYSXM5YXB6ekF6Z3I1d3BQT2JkdTd5c2RtakxPNUNfX1NRY2I1cDZIejVXYk9lQUE?oc=5",
    "source": "Construction Review",
    "when": "2026-12-21T12:16:06Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Thailand gave diplomatic immunity to Australian medical team in cave rescue",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQS1tNlVZTmFCX2ktTnZGb3dsOUNPU0oxbFF5Y09QU1Y5S2xIN2RPenZhLWFqaVg1VEVReEpxM0R6Zm1LazUzVlJwVEZFbWZjUkNmTXQzTFhHZnBDSVhPa0dpWnEzaW5JYVB3Sy1MMUdCVkRZbmNLSndjZm1xNHZqeWpXWEUteDhOZUFfb1FvZzlHUDZXSS10Zl9KdWhxb195UG0tWmVpT2pJVDlMWUJfYkl6YlU?oc=5",
+   "source": "Yeni Safak English",
+   "when": "2026-12-21T01:44:05Z",
    "nss": false,
    "image": ""
   },
@@ -51,6 +59,14 @@
    "image": ""
   },
   {
+   "title": "Surprise Bat Raves in Australian Cave Reveal Hidden Night Life of Bats That Gather in Clusters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3FiWld5bFJtMWFCMENPNEFtWmVaMFJyUnVIME12Zm9CajlfT3RQQXZhZ1FHbXQ3S2JXcTg5RUhkNDVPVDdMYU02MGlTbmhtN2UycmtHRFBvOEVRYTFoNGNvaXdBMlFHYkRWVklocFhvY0s0TlhmNUowSkVOZGpsNVRVRlFmSndGUXJSLVkyaldNVWtDWXdiakRzTk9IVlZFb2VkaUJHeGk0V3ppb3FPQ3Y4YUdXMVFSbDJIX1RwOHhhejVHUXpObVFGd1BUUQ?oc=5",
+   "source": "Discover Magazine",
+   "when": "2026-12-15T23:02:45Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "In 2018, Elon Musk called a British cave rescuer a 'pedo guy' after a Thai cave rescue row; a year later,",
    "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNcVRkOHhIRGFZa2FKMURpRDNnTk44V2hycUUycWtQTjlhYUhTdEZMMmR6eTdTbEN0VkpKZDFsMnZCM3BORHljN01ESFo2U2VPYkRXZHZTM1BjMTBka0xkem9nNW4zYjJmRmxLTG9xamlkQ0dzZ0h5T0NGVzZFWFN3TTJabFZsRnZNdURZanlKaWVqa2dveTdra2xfdUVFVzlmWXpPLVdSbkFZcW03OThDR0JDM3NPSXlhc0QydG9XdjRWZDRra2Y4VXFjOFJUM0E1eDFXVVVOdHh3WWNkb013TEN3Q3JpQ2F2ZEw1bnhiTEpVeWl4U1JrcFcydTZxR3dOdVVQT2ljbXJ1MDJYd3hHM2RNaUFvUUE0ckxWLTBaWV9rY25KeGU0N1dQbFlNTGp6Njg4TExTS1pYVjAtV052aHBma1c3d1JWZ1VvZVVXV2xEcDdYZUFyZ2RvaGJXYUxieGJlanNTQ0sxdjJp0gHyAkFVX3lxTFBBczd2UFRTMDBaclVUd01qZzhSUkdwakFyNk1Kb09INUNIOW1ZQkFJSWxIUnkteFhlVFZMV3dvUUY4LTBuM0p5Y3hTSDdBcDdfMDNFLVNwLVY5WTlMc3RpMUlOSXUyblVrSG1rb3VpbXRsREduZW5kdm5IX1pEdmNYUW42TW9ObDktTVBUVm9PSXhVdHRmNm4wR1NobGNaQkJXQkhHQWYxUW9ZdWxBYmFZbUtHNTNDOFY4QTZYMGxRTmZuTzd1SHBOVEtlZzlid09aMnJLeS11TDg2NEdya0x2YmZHRi1FZ1d6OXJwWUZkeTlWYm9yTFl1ZV80cmw3RFp4WjRvNFJuMTlWWG1kcnJMRHFDbFJZbmNJZi1hT18xNmNlN294RkhaR05PRHl5SDFUS3MtYjlDYmV5Zkd1Uk41VjRoWEtRemd6YVI0V2YxS0R2NHJtWnh0a2h4SHE4S2hMM3JiSEVfY0pXb0s5ZVZnR1E?oc=5",
    "source": "The Times of India",
@@ -71,22 +87,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjVyaEZXOVdzYzRaUTN2V21pa0ZoMm1BVkZfampsR0VCMldQNXJEM01uTXhwa05VLWVEa0VwaTBadHFWTnNHQkk2S01hQjc0WFZKcDRqZFVYYnJsclhBbnN5cEdRa1UzVGppbXRHQlBiNzRmWFpoUThwMzRUelBVcjFUWEZnSjR4a3Q4bGlsa29uWkNi?oc=5",
    "source": "Interesting Engineering",
    "when": "2026-12-15T10:44:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Body Of Diver Recovered From Eagle’s Nest Cave System",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXo5ekpOOGszbkh3VzIwWGVZNnhRVUxMQ0FrM0xocHNJazItcWlUV0FNQXVYZXRxbkFWRENOTEtTZDVaRTZ6YmpBM2JhUjVCNmpVR1lsd3hORVlLcHRKUHExTGx5ck5KeEZERnRoVDRWXzlzVkszTk5HMFJvdjBNaWNTdzhqRUU?oc=5",
-   "source": "DeeperBlue.com",
-   "when": "2026-12-15T06:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Visitors left their names on Mammoth Cave’s ceiling. The park considers them history.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObXA1b01EbkpVbHQwalB1NEhib3BvNGR6cXVHdGREZUhscmZ3RWRZUG9CLUo5ZzRLUXhCbVdicUtRTEpteHhjQ0lJbUFMbDFybHJ4NF9sSm5ISkFfU2FaR19zbmlsN2ZVYzhOQ0ZocHFZVDRFbHduMXNmV3Z0OURMX1d6NTQ3dlBPUlhGdHNOdGlzUQ?oc=5",
-   "source": "Yahoo",
-   "when": "2026-12-14T17:17:55Z",
    "nss": false,
    "image": ""
   },
