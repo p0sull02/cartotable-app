@@ -1,12 +1,28 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-21T22:39:33Z",
+ "updated": "2026-12-22T06:43:23Z",
  "items": [
   {
-   "title": "Proposed $15bn+ Mixed-use Development and Data Center near Mammoth Cave National Park Faces Pushback",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajFnWjNCMVRDSVZ3QnNEdUNlR1plYlNNR0VvcERvSGVSZzZsNmg4ZTh6QXRFV1lRQl9NVGVzdmx4QzhlTGNCT1Q2Ui1wYUZwQUNXN2d0OVFscnc5OGdZYTBPbm5wU0JfblZHZFF0U08xSUVCYkZKemYtRmVfY2pYWEVJLTlWM3BRczBnR2pRNExYSVJXTmJnbGx5bmJ6Wi02V0dYSXM5YXB6ekF6Z3I1d3BQT2JkdTd5c2RtakxPNUNfX1NRY2I1cDZIejVXYk9lQUE?oc=5",
+   "title": "Kentucky’s Mammoth Cave National Park Could Soon Expand by 551 Acres and Add Two Caves",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yNG8tS2pJZ0ZnN3NiZ091eDRzZnIzM3RlaGgzbUp6STZJdk5CbGx5enNMRXVMdmx1RmplTFpUeTJicTlZUzU4dFRWUEppVXpTS3VKMFhGblZ2eGlSYUROOWtDR0JaOFdtai1jWGo5UDg?oc=5",
+   "source": "WKDQ 99.5",
+   "when": "2026-12-21T23:10:53Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Faye Hinson Obituary (1932 - 2017) - Mammoth Cave, KY - Bowling Green Daily News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNS0tMUZ6SFBUaHRkNEc0ZGJxZmxhU2dKa2QzbjIzaXMwOS12Nzl4VUJSOTc0aTI4MFZEUW9WMmdHbHBOY044U0FfTmlsUUhlVzNJMmNuUHdzbGs5cmI0QkpYQy14a1VBOHRvYnFnTWFDZENaYzFoektCVGo5S3VQQWFEdzhhRjRzYjVVVWRscUZtUQ?oc=5",
+   "source": "Legacy | Obituary",
+   "when": "2026-12-21T15:29:39Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Mammoth Cave mixed-use development and data center Project Team and Factsheet",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSkdJWTlBdm1zbEV1aE1FNXU1YXBnaXdGT2tCUWp3MHBBOUstaGxnc0k2bUhkQWg4dUtDcmVCVE1BNTBrZGE3bkZoMExZQ2ZENkVESXY5QmptVDNtZVZ0M0s2TFpmN0ZlYWRBcmR3OVRfZDBnRjZSeFBydlNEX0huNjM5dHNYemtacHhfYWtfZDlBUkpFYTJfM0ZlNmlUNXc5cml4bE1QeGhydzNqVEpGWjlFMnR0OWdzakhlVDRzX2JnMlR3TGdOQndGZXFrSFpsWFZWcQ?oc=5",
    "source": "Construction Review",
-   "when": "2026-12-21T12:16:06Z",
+   "when": "2026-12-21T12:35:53Z",
    "nss": false,
    "image": ""
   },
@@ -27,26 +43,10 @@
    "image": "https://cdn.sci.news/images/2026/12/image_15278f-La-Garma-Cave.jpg"
   },
   {
-   "title": "Laos cave operation locates 5 people, search group says, with 2 still missing",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajhJcTJkaTlyLWJFamFqX01IVU1ka3h5WmtrWHNETXkwcENFd1dubVlTa2ZUYWptdzdVYUlwUmF6OEVRQmhKbWJNZjVxdjV3dG9wejNzNTNKSUJtZVVpbVZ4RVdTN1dTamIwTUx4VkpMa3VSdU5iQWN3QmhORVZMNWN4cU5sRUlvaE1PSDNsYXpwX3dOQnRMUnJJREZZUW43Y0tzd9IBqgFBVV95cUxPdmxHZTJ5cmJDWkYwOXE0OHhJSEFRLVhFV3I2UE9UNXpnaV9EbWRYa2M2b0Utd2oxYnpKMTQtLUVmaXB2MXl5em4tczM4OEg4a2Y3R0JLMDNmbTBDUXZ4Z2ViWjBWRTJoOXJhbjNTTmRKNWtLLV9LZFZ1b3JNY0xGQUpKMGpXYkx2YnUzQlZ4ZEFSTTZZZGpVZ0VESGU0WHdPbFBmNExTeHN2UQ?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "when": "2026-12-19T16:13:03Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Congress clears bill to let Mammoth Cave National Park acquire 551 acres",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHhLWElBSWh3WXY0SERmTEdfQ211ZzdQNHVJNXY5LXFzcnlWakZJYjNuOWRTczAwcmJUcU9fMTB2RXZBQWh2aEkzN3ByRHktcTBWc2tINlEzTmpmR29BeWFIR1JtTC1qWmxTRDNaVi02bVNDeURPR2pXWC1TWkVEWndXeUhRQnlvOFRiRmtEalIwbEFSTTlGeV9pWEoyWjZyb1ZYSG9zeEVqN01ka3c?oc=5",
-   "source": "Glasgow News 1",
-   "when": "2026-12-18T21:04:33Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "McConnell, Guthrie Mammoth Cave bill heads to Trump’s desk",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3REaGZpay14dHhXN2ctV0phMDJISkhCdnFWeU9BeTJmN2JDTjdXa2xueXpoOWlrM3ExMmRndERveE5DeXBFM3BIeVplX1Ftd2w5bGtwRnZfX05TY2hKY3FQTUY4OVRZVU9aQy1ZRVRXbjA1VHR2blM0Y3p4bTRLdjdqVkZjU1JwMlpuQWE5QQ?oc=5",
-   "source": "WBKO",
-   "when": "2026-12-17T19:34:00Z",
+   "title": "Bill allowing expansion of Mammoth Cave National Park gains approval, awaiting Trump’s approval",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS1pKVnJwX0NydkxWVFp5LTdVUWNIQkZzYTFFeFdpaGFfUFRzdENsMnBOLUN0cUFkNG5vSFNFQ2Z1UGVEQlNPSU9aVTZHMHhtNVE5bEpMRG5VelJ2dGlmeUZ0MlZMOVNnakJPVWI4ZVRaLS1EVlcwQklSNGpBeDk5bXVLYlVzTFRPS01LRWg3cjBsSnhOYTZQZW9ERGg1MmtMbVluTjVjem03OFZEX2F0OUo3cktIbWh0cG5TamYyak9kZTQ?oc=5",
+   "source": "Northern Kentucky Tribune",
+   "when": "2026-12-18T05:38:54Z",
    "nss": false,
    "image": ""
   },
@@ -55,14 +55,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnFBN3Bod1hyaGRmdDBkNXpTTDZVczI4VE52STNNWk9HNHgyT3VJbGluZ3B4LXFVMXZLVG1aWUxZZVFqYzhBd0NjOGV0cVJTdFk0NXdqU040SEhjWGlzNk9xdUc0T010REhOSXdsR2tMTGZzN2NfYjN2ZURzcHFnNUk5ZmhHa055UWlJRktXNmxIaXhkbmxTWlJ3SWhoNW1ScTFlTmJReHFLTnB0ZUxROC1FeklSVU0?oc=5",
    "source": "Gadget Review",
    "when": "2026-12-16T15:56:37Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Surprise Bat Raves in Australian Cave Reveal Hidden Night Life of Bats That Gather in Clusters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3FiWld5bFJtMWFCMENPNEFtWmVaMFJyUnVIME12Zm9CajlfT3RQQXZhZ1FHbXQ3S2JXcTg5RUhkNDVPVDdMYU02MGlTbmhtN2UycmtHRFBvOEVRYTFoNGNvaXdBMlFHYkRWVklocFhvY0s0TlhmNUowSkVOZGpsNVRVRlFmSndGUXJSLVkyaldNVWtDWXdiakRzTk9IVlZFb2VkaUJHeGk0V3ppb3FPQ3Y4YUdXMVFSbDJIX1RwOHhhejVHUXpObVFGd1BUUQ?oc=5",
-   "source": "Discover Magazine",
-   "when": "2026-12-15T23:02:45Z",
    "nss": false,
    "image": ""
   },
@@ -87,6 +79,14 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjVyaEZXOVdzYzRaUTN2V21pa0ZoMm1BVkZfampsR0VCMldQNXJEM01uTXhwa05VLWVEa0VwaTBadHFWTnNHQkk2S01hQjc0WFZKcDRqZFVYYnJsclhBbnN5cEdRa1UzVGppbXRHQlBiNzRmWFpoUThwMzRUelBVcjFUWEZnSjR4a3Q4bGlsa29uWkNi?oc=5",
    "source": "Interesting Engineering",
    "when": "2026-12-15T10:44:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Body Of Diver Recovered From Eagle’s Nest Cave System",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXo5ekpOOGszbkh3VzIwWGVZNnhRVUxMQ0FrM0xocHNJazItcWlUV0FNQXVYZXRxbkFWRENOTEtTZDVaRTZ6YmpBM2JhUjVCNmpVR1lsd3hORVlLcHRKUHExTGx5ck5KeEZERnRoVDRWXzlzVkszTk5HMFJvdjBNaWNTdzhqRUU?oc=5",
+   "source": "DeeperBlue.com",
+   "when": "2026-12-15T06:00:00Z",
    "nss": false,
    "image": ""
   },
