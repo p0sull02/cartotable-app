@@ -1,36 +1,20 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-22T16:44:39Z",
+ "updated": "2026-12-22T23:05:01Z",
  "items": [
+  {
+   "title": "Couple maps Tennessee’s caves for 30 years: ‘Like walking on the moon’",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRNlp5NFRmQWVaX0I4eVNNekh3alEtbnAwSURBbzJYZ1ZHVHF3VHJmell6NVRCV0VwVzV6dWk5ZG5FdHJOTDNmZHZHczljbURZVXdHOW1feHJpUGRxU2ZjdjNmOG1HQ0xEc3N1V3BWUDJhM3FGb2lBU9IBeEFVX3lxTFBRNlp5NFRmQWVaX0I4eVNNekh3alEtbnAwSURBbzJYZ1ZHVHF3VHJmell6NVRCV0VwVzV6dWk5ZG5FdHJOTDNmZHZHczljbURZVXdHOW1feHJpUGRxU2ZjdjNmOG1HQ0xEc3N1V3BWUDJhM3FGb2lBUw?oc=5",
+   "source": "NewsNation",
+   "when": "2026-12-22T11:36:48Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "His farewell ceremony was cut short by a 110-meter cave rescue",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40UVNHQXhIYVdTanYxdjBCaFd0Sm1PRWY5SU41b092Mk80cnpyR2NHMjNnc0U4TEU1QUMwdFZWRnhZbkZ1dVcwR1hnZUxhb1BycThHQ2VaM25Wd1FNR3E1ZkRwZVVWUFVYNTZjLTN0bWl5N3VtdG9hYUQzVnI?oc=5",
    "source": "Xinhua",
    "when": "2026-12-22T07:55:16Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Kentucky’s Mammoth Cave National Park Could Soon Expand by 551 Acres and Add Two Caves",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yNG8tS2pJZ0ZnN3NiZ091eDRzZnIzM3RlaGgzbUp6STZJdk5CbGx5enNMRXVMdmx1RmplTFpUeTJicTlZUzU4dFRWUEppVXpTS3VKMFhGblZ2eGlSYUROOWtDR0JaOFdtai1jWGo5UDg?oc=5",
-   "source": "WKDQ 99.5",
-   "when": "2026-12-21T23:10:53Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Faye Hinson Obituary (1932 - 2017) - Mammoth Cave, KY - Bowling Green Daily News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNS0tMUZ6SFBUaHRkNEc0ZGJxZmxhU2dKa2QzbjIzaXMwOS12Nzl4VUJSOTc0aTI4MFZEUW9WMmdHbHBOY044U0FfTmlsUUhlVzNJMmNuUHdzbGs5cmI0QkpYQy14a1VBOHRvYnFnTWFDZENaYzFoektCVGo5S3VQQWFEdzhhRjRzYjVVVWRscUZtUQ?oc=5",
-   "source": "Legacy | Obituary",
-   "when": "2026-12-21T15:29:39Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Mammoth Cave mixed-use development and data center Project Team and Factsheet",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSkdJWTlBdm1zbEV1aE1FNXU1YXBnaXdGT2tCUWp3MHBBOUstaGxnc0k2bUhkQWg4dUtDcmVCVE1BNTBrZGE3bkZoMExZQ2ZENkVESXY5QmptVDNtZVZ0M0s2TFpmN0ZlYWRBcmR3OVRfZDBnRjZSeFBydlNEX0huNjM5dHNYemtacHhfYWtfZDlBUkpFYTJfM0ZlNmlUNXc5cml4bE1QeGhydzNqVEpGWjlFMnR0OWdzakhlVDRzX2JnMlR3TGdOQndGZXFrSFpsWFZWcQ?oc=5",
-   "source": "Construction Review",
-   "when": "2026-12-21T12:35:53Z",
    "nss": false,
    "image": ""
   },
@@ -49,14 +33,6 @@
    "when": "2026-12-19T23:42:41Z",
    "nss": false,
    "image": "https://cdn.sci.news/images/2026/12/image_15278f-La-Garma-Cave.jpg"
-  },
-  {
-   "title": "Bill allowing expansion of Mammoth Cave National Park gains approval, awaiting Trump’s approval",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS1pKVnJwX0NydkxWVFp5LTdVUWNIQkZzYTFFeFdpaGFfUFRzdENsMnBOLUN0cUFkNG5vSFNFQ2Z1UGVEQlNPSU9aVTZHMHhtNVE5bEpMRG5VelJ2dGlmeUZ0MlZMOVNnakJPVWI4ZVRaLS1EVlcwQklSNGpBeDk5bXVLYlVzTFRPS01LRWg3cjBsSnhOYTZQZW9ERGg1MmtMbVluTjVjem03OFZEX2F0OUo3cktIbWh0cG5TamYyak9kZTQ?oc=5",
-   "source": "Northern Kentucky Tribune",
-   "when": "2026-12-18T05:38:54Z",
-   "nss": false,
-   "image": ""
   },
   {
    "title": "China's 5.6-Foot Humanoid Robot Shows Off Cave Rescue Skills, Helping Miners Reach Safety",
@@ -87,6 +63,30 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjVyaEZXOVdzYzRaUTN2V21pa0ZoMm1BVkZfampsR0VCMldQNXJEM01uTXhwa05VLWVEa0VwaTBadHFWTnNHQkk2S01hQjc0WFZKcDRqZFVYYnJsclhBbnN5cEdRa1UzVGppbXRHQlBiNzRmWFpoUThwMzRUelBVcjFUWEZnSjR4a3Q4bGlsa29uWkNi?oc=5",
    "source": "Interesting Engineering",
    "when": "2026-12-15T10:44:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Cave diver found dead at Eagle's Nest site in Hernando County: HCSO",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVFqbnEwTmhtQm5lMmZXeGpJbFYzS1ZyaUFDVlpHZE13aHFpNHI3c2xQOWJ1Q2RWblJHT3NKQjZxTmdNd2hMV2FpZllSNllhdG0tdlhTWFRtai1xY0gwYm1odU5YQnU5b3VnSHVwb213RHZHUkJhRnAxSEFPWmZ2WVBIY292RnY5aFE5REpEU0VmRDRrck5mVUVuMWFxMDNsbFRkaXM1bThMMEQ0OXZKQw?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "when": "2026-12-14T14:55:29Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "2 US divers lost in weekend incidents: body found in ‘deadliest’ cave",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZC1iLTU4RXhmQTRnaGtUNHBVRXQtNXhhOGZTYjZWNTNHaFFKaWZnV2xCcEVuRlF1NHB6OFEyWFoxT1QwNGUzV0lOcnp1Sk14TW1zQmJtQ3l1YUl3YzBXakwtazRpczRVMnFJT2NUV3VVMEdxRVl4T0lzbkRuMnFZQkhHQ2kwdVBSaDgtc3JCdHRRTERoUGFWb2UyWnBhc3FNdGZzemZ1eDkydmt5R1NsX09iTXd4Q3VTMHJF?oc=5",
+   "source": "Divernet",
+   "when": "2026-12-14T08:00:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Body of 51-year-old cave diver recovered from Eagle's Nest Sink",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSE5vR0hfY1pobEFnUHA0V1NyRjBuWldUN3hYVlNidEYxcmZLdmdwTm1kTnd3bTdyMGotZHBHMXBINDZTT3VuWUtJcDU0S3Y3alc3bXBGR0NlUEVXeW9VdUpJbTRDRktjSTZ3UW5qTkhvaFRtelEzQjk3NVBwNUtwMG1nakZzYlJmMkd6bVhEemYtUXRsaE5tTVpJNDdFckhYdFVidUlINWVESXBLbG12ZlhEUXE0OXRuVDlSV0lMUFVCaDJaNlpfc0pkMUFCenVRQURJbC1aTWVRRkxkNjlCV295V1FNdUdmSXNJ?oc=5",
+   "source": "wtsp.com",
+   "when": "2026-12-14T04:19:00Z",
    "nss": false,
    "image": ""
   },
