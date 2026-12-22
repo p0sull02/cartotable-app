@@ -1,7 +1,15 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-22T06:43:23Z",
+ "updated": "2026-12-22T16:44:39Z",
  "items": [
+  {
+   "title": "His farewell ceremony was cut short by a 110-meter cave rescue",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40UVNHQXhIYVdTanYxdjBCaFd0Sm1PRWY5SU41b092Mk80cnpyR2NHMjNnc0U4TEU1QUMwdFZWRnhZbkZ1dVcwR1hnZUxhb1BycThHQ2VaM25Wd1FNR3E1ZkRwZVVWUFVYNTZjLTN0bWl5N3VtdG9hYUQzVnI?oc=5",
+   "source": "Xinhua",
+   "when": "2026-12-22T07:55:16Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "Kentucky’s Mammoth Cave National Park Could Soon Expand by 551 Acres and Add Two Caves",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yNG8tS2pJZ0ZnN3NiZ091eDRzZnIzM3RlaGgzbUp6STZJdk5CbGx5enNMRXVMdmx1RmplTFpUeTJicTlZUzU4dFRWUEppVXpTS3VKMFhGblZ2eGlSYUROOWtDR0JaOFdtai1jWGo5UDg?oc=5",
@@ -79,14 +87,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjVyaEZXOVdzYzRaUTN2V21pa0ZoMm1BVkZfampsR0VCMldQNXJEM01uTXhwa05VLWVEa0VwaTBadHFWTnNHQkk2S01hQjc0WFZKcDRqZFVYYnJsclhBbnN5cEdRa1UzVGppbXRHQlBiNzRmWFpoUThwMzRUelBVcjFUWEZnSjR4a3Q4bGlsa29uWkNi?oc=5",
    "source": "Interesting Engineering",
    "when": "2026-12-15T10:44:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Body Of Diver Recovered From Eagle’s Nest Cave System",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXo5ekpOOGszbkh3VzIwWGVZNnhRVUxMQ0FrM0xocHNJazItcWlUV0FNQXVYZXRxbkFWRENOTEtTZDVaRTZ6YmpBM2JhUjVCNmpVR1lsd3hORVlLcHRKUHExTGx5ck5KeEZERnRoVDRWXzlzVkszTk5HMFJvdjBNaWNTdzhqRUU?oc=5",
-   "source": "DeeperBlue.com",
-   "when": "2026-12-15T06:00:00Z",
    "nss": false,
    "image": ""
   },
