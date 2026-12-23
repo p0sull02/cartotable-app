@@ -1,15 +1,7 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-23T05:59:03Z",
+ "updated": "2026-12-23T13:46:56Z",
  "items": [
-  {
-   "title": "Couple maps Tennessee’s caves for 30 years: ‘Like walking on the moon’",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRNlp5NFRmQWVaX0I4eVNNekh3alEtbnAwSURBbzJYZ1ZHVHF3VHJmell6NVRCV0VwVzV6dWk5ZG5FdHJOTDNmZHZHczljbURZVXdHOW1feHJpUGRxU2ZjdjNmOG1HQ0xEc3N1V3BWUDJhM3FGb2lBU9IBeEFVX3lxTFBRNlp5NFRmQWVaX0I4eVNNekh3alEtbnAwSURBbzJYZ1ZHVHF3VHJmell6NVRCV0VwVzV6dWk5ZG5FdHJOTDNmZHZHczljbURZVXdHOW1feHJpUGRxU2ZjdjNmOG1HQ0xEc3N1V3BWUDJhM3FGb2lBUw?oc=5",
-   "source": "NewsNation",
-   "when": "2026-12-22T11:36:48Z",
-   "nss": false,
-   "image": ""
-  },
   {
    "title": "His farewell ceremony was cut short by a 110-meter cave rescue",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40UVNHQXhIYVdTanYxdjBCaFd0Sm1PRWY5SU41b092Mk80cnpyR2NHMjNnc0U4TEU1QUMwdFZWRnhZbkZ1dVcwR1hnZUxhb1BycThHQ2VaM25Wd1FNR3E1ZkRwZVVWUFVYNTZjLTN0bWl5N3VtdG9hYUQzVnI?oc=5",
@@ -83,12 +75,20 @@
    "image": ""
   },
   {
-   "title": "Is the future of BCA Ltd?",
-   "link": "https://british-caving.org.uk/bca-looking-to-the-future/",
-   "source": "British Caving Association",
-   "when": "2026-12-15T15:34:46Z",
+   "title": "China's 5.6-Foot Humanoid Robot Shows Off Cave Rescue Skills, Helping Miners Reach Safety",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnFBN3Bod1hyaGRmdDBkNXpTTDZVczI4VE52STNNWk9HNHgyT3VJbGluZ3B4LXFVMXZLVG1aWUxZZVFqYzhBd0NjOGV0cVJTdFk0NXdqU040SEhjWGlzNk9xdUc0T010REhOSXdsR2tMTGZzN2NfYjN2ZURzcHFnNUk5ZmhHa055UWlJRktXNmxIaXhkbmxTWlJ3SWhoNW1ScTFlTmJReHFLTnB0ZUxROC1FeklSVU0?oc=5",
+   "source": "Gadget Review",
+   "when": "2026-12-16T15:56:37Z",
    "nss": false,
-   "image": "https://british-caving.org.uk/wp-content/uploads/2026/12/Cave-photo-with-logo-sm-1.png"
+   "image": ""
+  },
+  {
+   "title": "Surprise Bat Raves in Australian Cave Reveal Hidden Night Life of Bats That Gather in Clusters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3FiWld5bFJtMWFCMENPNEFtWmVaMFJyUnVIME12Zm9CajlfT3RQQXZhZ1FHbXQ3S2JXcTg5RUhkNDVPVDdMYU02MGlTbmhtN2UycmtHRFBvOEVRYTFoNGNvaXdBMlFHYkRWVklocFhvY0s0TlhmNUowSkVOZGpsNVRVRlFmSndGUXJSLVkyaldNVWtDWXdiakRzTk9IVlZFb2VkaUJHeGk0V3ppb3FPQ3Y4YUdXMVFSbDJIX1RwOHhhejVHUXpObVFGd1BUUQ?oc=5",
+   "source": "Discover Magazine",
+   "when": "2026-12-15T23:02:45Z",
+   "nss": false,
+   "image": ""
   },
   {
    "title": "Giving to the NSS Through Your IRA",
