@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-24T01:27:52Z",
+ "updated": "2026-12-24T10:20:36Z",
  "items": [
   {
    "title": "Thailand gave diplomatic immunity to Australian medical team in cave rescue",
@@ -43,14 +43,6 @@
    "image": ""
   },
   {
-   "title": "Laos cave operation locates 5 people, search group says, with 2 still missing",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajhJcTJkaTlyLWJFamFqX01IVU1ka3h5WmtrWHNETXkwcENFd1dubVlTa2ZUYWptdzdVYUlwUmF6OEVRQmhKbWJNZjVxdjV3dG9wejNzNTNKSUJtZVVpbVZ4RVdTN1dTamIwTUx4VkpMa3VSdU5iQWN3QmhORVZMNWN4cU5sRUlvaE1PSDNsYXpwX3dOQnRMUnJJREZZUW43Y0tzd9IBqgFBVV95cUxPdmxHZTJ5cmJDWkYwOXE0OHhJSEFRLVhFV3I2UE9UNXpnaV9EbWRYa2M2b0Utd2oxYnpKMTQtLUVmaXB2MXl5em4tczM4OEg4a2Y3R0JLMDNmbTBDUXZ4Z2ViWjBWRTJoOXJhbjNTTmRKNWtLLV9LZFZ1b3JNY0xGQUpKMGpXYkx2YnUzQlZ4ZEFSTTZZZGpVZ0VESGU0WHdPbFBmNExTeHN2UQ?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "when": "2026-12-21T02:58:45Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
    "link": "https://www.sci.news/archaeology/magdalenian-hunter-gatherers-15278.html",
    "source": "Sci.News",
@@ -87,6 +79,14 @@
    "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNcVRkOHhIRGFZa2FKMURpRDNnTk44V2hycUUycWtQTjlhYUhTdEZMMmR6eTdTbEN0VkpKZDFsMnZCM3BORHljN01ESFo2U2VPYkRXZHZTM1BjMTBka0xkem9nNW4zYjJmRmxLTG9xamlkQ0dzZ0h5T0NGVzZFWFN3TTJabFZsRnZNdURZanlKaWVqa2dveTdra2xfdUVFVzlmWXpPLVdSbkFZcW03OThDR0JDM3NPSXlhc0QydG9XdjRWZDRra2Y4VXFjOFJUM0E1eDFXVVVOdHh3WWNkb013TEN3Q3JpQ2F2ZEw1bnhiTEpVeWl4U1JrcFcydTZxR3dOdVVQT2ljbXJ1MDJYd3hHM2RNaUFvUUE0ckxWLTBaWV9rY25KeGU0N1dQbFlNTGp6Njg4TExTS1pYVjAtV052aHBma1c3d1JWZ1VvZVVXV2xEcDdYZUFyZ2RvaGJXYUxieGJlanNTQ0sxdjJp0gHyAkFVX3lxTFBBczd2UFRTMDBaclVUd01qZzhSUkdwakFyNk1Kb09INUNIOW1ZQkFJSWxIUnkteFhlVFZMV3dvUUY4LTBuM0p5Y3hTSDdBcDdfMDNFLVNwLVY5WTlMc3RpMUlOSXUyblVrSG1rb3VpbXRsREduZW5kdm5IX1pEdmNYUW42TW9ObDktTVBUVm9PSXhVdHRmNm4wR1NobGNaQkJXQkhHQWYxUW9ZdWxBYmFZbUtHNTNDOFY4QTZYMGxRTmZuTzd1SHBOVEtlZzlid09aMnJLeS11TDg2NEdya0x2YmZHRi1FZ1d6OXJwWUZkeTlWYm9yTFl1ZV80cmw3RFp4WjRvNFJuMTlWWG1kcnJMRHFDbFJZbmNJZi1hT18xNmNlN294RkhaR05PRHl5SDFUS3MtYjlDYmV5Zkd1Uk41VjRoWEtRemd6YVI0V2YxS0R2NHJtWnh0a2h4SHE4S2hMM3JiSEVfY0pXb0s5ZVZnR1E?oc=5",
    "source": "The Times of India",
    "when": "2026-12-15T20:30:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "UBTECH’s Walker S3 humanoids team up with humans in mock cave rescue",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjVyaEZXOVdzYzRaUTN2V21pa0ZoMm1BVkZfampsR0VCMldQNXJEM01uTXhwa05VLWVEa0VwaTBadHFWTnNHQkk2S01hQjc0WFZKcDRqZFVYYnJsclhBbnN5cEdRa1UzVGppbXRHQlBiNzRmWFpoUThwMzRUelBVcjFUWEZnSjR4a3Q4bGlsa29uWkNi?oc=5",
+   "source": "Interesting Engineering",
+   "when": "2026-12-15T10:44:00Z",
    "nss": false,
    "image": ""
   },
