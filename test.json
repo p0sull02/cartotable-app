@@ -1,8 +1,8 @@
 {
  "on": true,
- "id": "20261225-0751",
- "note": "Units show their user's name everywhere in the app. Rename is gone.",
- "until": "2026-12-26T13:51:38Z",
+ "id": "20261225-1649",
+ "note": "Bluetooth update offers firmware 1.17.77: one chirp at start-up. Also: units show their user's name.",
+ "until": "2026-12-26T22:49:46Z",
  "units": [
   "146i8wl",
   "1468mlp"
