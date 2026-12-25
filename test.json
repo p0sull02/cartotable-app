@@ -1,8 +1,8 @@
 {
  "on": true,
- "id": "20261225-1649",
- "note": "Bluetooth update offers firmware 1.17.77: one chirp at start-up. Also: units show their user's name.",
- "until": "2026-12-26T22:49:46Z",
+ "id": "20261225-1655",
+ "note": "Shots after a unit restarts are kept, and dropped units reconnect better. Still offers firmware 1.17.77 over Bluetooth.",
+ "until": "2026-12-26T22:55:59Z",
  "units": [
   "146i8wl",
   "1468mlp"
