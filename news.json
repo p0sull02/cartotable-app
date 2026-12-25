@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-25T01:19:42Z",
+ "updated": "2026-12-25T10:29:32Z",
  "items": [
   {
    "title": "Somebody dropped a Cheetos bag in Carlsbad Caverns, and it was 'world-changing' for the ecosystem",
@@ -11,10 +11,26 @@
    "image": ""
   },
   {
+   "title": "Cave rescue highlights plight of Thailand's stateless people",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemE1d3p6czBodlRqMmoxRVRWWXU1X2h0aHdrYVhsSHVYZHJUdjhKZ1R4aVlWY0RNbHM4VV9YY0FhQ0VocEFQTEJzUDBhNGQxM2FfNm5zTVQ4cXhUSkcxNHpzNHF4NVRkMTRsN3FMWjRzLUtrRlJicUtCZl9LeUhrU1lLRElIUmdaQnNjSW5JeFhuTTBvRXlpeEpKY1ZBb2M?oc=5",
+   "source": "Yeni Safak English",
+   "when": "2026-12-24T10:10:23Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "Thailand gave diplomatic immunity to Australian medical team in cave rescue",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQS1tNlVZTmFCX2ktTnZGb3dsOUNPU0oxbFF5Y09QU1Y5S2xIN2RPenZhLWFqaVg1VEVReEpxM0R6Zm1LazUzVlJwVEZFbWZjUkNmTXQzTFhHZnBDSVhPa0dpWnEzaW5JYVB3Sy1MMUdCVkRZbmNLSndjZm1xNHZqeWpXWEUteDhOZUFfb1FvZzlHUDZXSS10Zl9KdWhxb195UG0tWmVpT2pJVDlMWUJfYkl6YlU?oc=5",
    "source": "Yeni Safak English",
    "when": "2026-12-23T01:14:19Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "POV： Cave Divers Be Like #CaughtOnCamera #TooFunnyToScroll",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUZ5bHZKNzVWRlgzUWhlSGxxTEd1SlUwVm1lSDd1RXFUcmIxLUVyZHhLQzFMUnRIcXpZZWZib0VvOEdhZ1lGdU0welBLNm9DcEtIMDNPcDhucTJGOW11cjVOTzlPSWR4U1dRZnRIMks0c01VQ1ZYb1JMWFBLODZNSlVLUFNLNi1Md2RHZFlqanpSamdDdllXRWZ2NmE0bTg5V3hfUFFlaGE5ZE90aVhZMXBhRWYtcEQ0ck9TZUNR?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "when": "2026-12-22T08:51:05Z",
    "nss": false,
    "image": ""
   },
@@ -59,18 +75,10 @@
    "image": "https://cdn.sci.news/images/2026/12/image_15278f-La-Garma-Cave.jpg"
   },
   {
-   "title": "Congress clears bill to let Mammoth Cave National Park acquire 551 acres",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnJSdDhtQUc4aXQ2LUZKUkhIdkoxV2lnUlRhTkNSNHVfR1E2OUZ2VGFTWHFnUlBJWm80R3RKV2VidEtjTUI1Si1SNkFXZnhrU0RPekpmTEFNSUNUalhySjlxVWZCdk5zVHM4MklQUld2TndzT3I2TDF5NTNGWW1RWGdmTWg2NW1xeVJ1U3BEU0NudnhKMkdDcncwQ1ZweER1RnlYMzVDVVQyYkE2U1Nn?oc=5",
-   "source": "WCLU Radio",
-   "when": "2026-12-18T19:01:34Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "Bill allowing expansion of Mammoth Cave National Park gains approval, awaiting Trump’s approval",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS1pKVnJwX0NydkxWVFp5LTdVUWNIQkZzYTFFeFdpaGFfUFRzdENsMnBOLUN0cUFkNG5vSFNFQ2Z1UGVEQlNPSU9aVTZHMHhtNVE5bEpMRG5VelJ2dGlmeUZ0MlZMOVNnakJPVWI4ZVRaLS1EVlcwQklSNGpBeDk5bXVLYlVzTFRPS01LRWg3cjBsSnhOYTZQZW9ERGg1MmtMbVluTjVjem03OFZEX2F0OUo3cktIbWh0cG5TamYyak9kZTQ?oc=5",
-   "source": "Northern Kentucky Tribune",
-   "when": "2026-12-18T05:38:54Z",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNclVuNkZPNlBESC12bDROZFFLal9OTzFZaG9udThCLUs2T3AycjRHV2JaVkc5Q0hBVDI4Y0RCalE0b3ltR19IbmRTSmR3TllfeWUtVDZlS0F3dUU3M1l0SW00WV9qTi1ZdGxLcWllU0daQmtEa1dLZHc0OU8tVGNKUHA3bUpycllHWGRieDVaTlVENkdhVnZuMS1nNHVDeVdrOTdPc09oUnJfZ2V1a2tPY0hQa1E3VWgtVS1lUERta0ZoRnZHUkRDTnNybEY5UUxNbXVqendvRm13X0p4dUY4a1hnNm5JT1JzNGRuMGcwS0RTdi02dGVscDd5Mzk?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "when": "2026-12-18T14:40:14Z",
    "nss": false,
    "image": ""
   },
@@ -79,14 +87,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnFBN3Bod1hyaGRmdDBkNXpTTDZVczI4VE52STNNWk9HNHgyT3VJbGluZ3B4LXFVMXZLVG1aWUxZZVFqYzhBd0NjOGV0cVJTdFk0NXdqU040SEhjWGlzNk9xdUc0T010REhOSXdsR2tMTGZzN2NfYjN2ZURzcHFnNUk5ZmhHa055UWlJRktXNmxIaXhkbmxTWlJ3SWhoNW1ScTFlTmJReHFLTnB0ZUxROC1FeklSVU0?oc=5",
    "source": "Gadget Review",
    "when": "2026-12-16T08:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "In 2018, Elon Musk called a British cave rescuer a 'pedo guy' after a Thai cave rescue row; a year later,",
-   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNcVRkOHhIRGFZa2FKMURpRDNnTk44V2hycUUycWtQTjlhYUhTdEZMMmR6eTdTbEN0VkpKZDFsMnZCM3BORHljN01ESFo2U2VPYkRXZHZTM1BjMTBka0xkem9nNW4zYjJmRmxLTG9xamlkQ0dzZ0h5T0NGVzZFWFN3TTJabFZsRnZNdURZanlKaWVqa2dveTdra2xfdUVFVzlmWXpPLVdSbkFZcW03OThDR0JDM3NPSXlhc0QydG9XdjRWZDRra2Y4VXFjOFJUM0E1eDFXVVVOdHh3WWNkb013TEN3Q3JpQ2F2ZEw1bnhiTEpVeWl4U1JrcFcydTZxR3dOdVVQT2ljbXJ1MDJYd3hHM2RNaUFvUUE0ckxWLTBaWV9rY25KeGU0N1dQbFlNTGp6Njg4TExTS1pYVjAtV052aHBma1c3d1JWZ1VvZVVXV2xEcDdYZUFyZ2RvaGJXYUxieGJlanNTQ0sxdjJp0gHyAkFVX3lxTFBBczd2UFRTMDBaclVUd01qZzhSUkdwakFyNk1Kb09INUNIOW1ZQkFJSWxIUnkteFhlVFZMV3dvUUY4LTBuM0p5Y3hTSDdBcDdfMDNFLVNwLVY5WTlMc3RpMUlOSXUyblVrSG1rb3VpbXRsREduZW5kdm5IX1pEdmNYUW42TW9ObDktTVBUVm9PSXhVdHRmNm4wR1NobGNaQkJXQkhHQWYxUW9ZdWxBYmFZbUtHNTNDOFY4QTZYMGxRTmZuTzd1SHBOVEtlZzlid09aMnJLeS11TDg2NEdya0x2YmZHRi1FZ1d6OXJwWUZkeTlWYm9yTFl1ZV80cmw3RFp4WjRvNFJuMTlWWG1kcnJMRHFDbFJZbmNJZi1hT18xNmNlN294RkhaR05PRHl5SDFUS3MtYjlDYmV5Zkd1Uk41VjRoWEtRemd6YVI0V2YxS0R2NHJtWnh0a2h4SHE4S2hMM3JiSEVfY0pXb0s5ZVZnR1E?oc=5",
-   "source": "The Times of India",
-   "when": "2026-12-15T20:30:00Z",
    "nss": false,
    "image": ""
   },
