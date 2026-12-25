@@ -1,7 +1,55 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-24T18:43:50Z",
+ "updated": "2026-12-25T01:19:42Z",
  "items": [
+  {
+   "title": "Somebody dropped a Cheetos bag in Carlsbad Caverns, and it was 'world-changing' for the ecosystem",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3VhMnR0Y1ZSaXNjMzZDSHRudnFoVUoxTl9weUtMaUNDNVVMRjdNWDBxZ1pfTE1yYVhlZFlmbXdMdmdSWThPcC1JNElfYkRBLWhDcEVqVmJUMWlfY2RGb1YwZ29SRU5LUnE2cElGZ1l3d2RZekdGVV82bmxIZUh1LUJxcFpqMWNKMkJlNE1obEloa2pIMEF2Y1JMRlBrZThoYlg4TnZsdWJlSnl0REFXalZPSkFBQUdRVXk5UmdaQ1NCdw?oc=5",
+   "source": "Upworthy",
+   "when": "2026-12-24T20:56:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Thailand gave diplomatic immunity to Australian medical team in cave rescue",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQS1tNlVZTmFCX2ktTnZGb3dsOUNPU0oxbFF5Y09QU1Y5S2xIN2RPenZhLWFqaVg1VEVReEpxM0R6Zm1LazUzVlJwVEZFbWZjUkNmTXQzTFhHZnBDSVhPa0dpWnEzaW5JYVB3Sy1MMUdCVkRZbmNLSndjZm1xNHZqeWpXWEUteDhOZUFfb1FvZzlHUDZXSS10Zl9KdWhxb195UG0tWmVpT2pJVDlMWUJfYkl6YlU?oc=5",
+   "source": "Yeni Safak English",
+   "when": "2026-12-23T01:14:19Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "His farewell ceremony was cut short by a 110-meter cave rescue",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40UVNHQXhIYVdTanYxdjBCaFd0Sm1PRWY5SU41b092Mk80cnpyR2NHMjNnc0U4TEU1QUMwdFZWRnhZbkZ1dVcwR1hnZUxhb1BycThHQ2VaM25Wd1FNR3E1ZkRwZVVWUFVYNTZjLTN0bWl5N3VtdG9hYUQzVnI?oc=5",
+   "source": "Xinhua",
+   "when": "2026-12-22T07:55:16Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Kentucky’s Mammoth Cave Could Soon Add Two More Caves",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmZLd0lZbWZPQ1dkaGdUYVp5TVFKRlR1OXhFOG4wT2E4cmpKZTJrOHdXTDRkZWo3T3lYOXNSWEFaX1F5b01tT3RrSTFJbDRXT0R3MWZseEp0cXN3TzBEVzRTYzlDMkdsX1ZWWnN2cGZ4Ylg1OTN6S2dOc3RtTmc5Ykg5bDByR2RyT2t6SFlsNUxFaWNLU3p4emplUlcwemxRLTRWSHB5VVJDeWFsa2JzUHVtOA?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "when": "2026-12-22T00:07:45Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Faye Hinson Obituary (1932 - 2017) - Mammoth Cave, KY - Bowling Green Daily News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNS0tMUZ6SFBUaHRkNEc0ZGJxZmxhU2dKa2QzbjIzaXMwOS12Nzl4VUJSOTc0aTI4MFZEUW9WMmdHbHBOY044U0FfTmlsUUhlVzNJMmNuUHdzbGs5cmI0QkpYQy14a1VBOHRvYnFnTWFDZENaYzFoektCVGo5S3VQQWFEdzhhRjRzYjVVVWRscUZtUQ?oc=5",
+   "source": "Legacy | Obituary",
+   "when": "2026-12-21T15:29:39Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Mammoth Cave mixed-use development and data center Project Team and Factsheet",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSkdJWTlBdm1zbEV1aE1FNXU1YXBnaXdGT2tCUWp3MHBBOUstaGxnc0k2bUhkQWg4dUtDcmVCVE1BNTBrZGE3bkZoMExZQ2ZENkVESXY5QmptVDNtZVZ0M0s2TFpmN0ZlYWRBcmR3OVRfZDBnRjZSeFBydlNEX0huNjM5dHNYemtacHhfYWtfZDlBUkpFYTJfM0ZlNmlUNXc5cml4bE1QeGhydzNqVEpGWjlFMnR0OWdzakhlVDRzX2JnMlR3TGdOQndGZXFrSFpsWFZWcQ?oc=5",
+   "source": "Construction Review",
+   "when": "2026-12-21T12:35:53Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
    "link": "https://www.sci.news/archaeology/magdalenian-hunter-gatherers-15278.html",
@@ -9,6 +57,38 @@
    "when": "2026-12-19T23:42:41Z",
    "nss": false,
    "image": "https://cdn.sci.news/images/2026/12/image_15278f-La-Garma-Cave.jpg"
+  },
+  {
+   "title": "Congress clears bill to let Mammoth Cave National Park acquire 551 acres",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnJSdDhtQUc4aXQ2LUZKUkhIdkoxV2lnUlRhTkNSNHVfR1E2OUZ2VGFTWHFnUlBJWm80R3RKV2VidEtjTUI1Si1SNkFXZnhrU0RPekpmTEFNSUNUalhySjlxVWZCdk5zVHM4MklQUld2TndzT3I2TDF5NTNGWW1RWGdmTWg2NW1xeVJ1U3BEU0NudnhKMkdDcncwQ1ZweER1RnlYMzVDVVQyYkE2U1Nn?oc=5",
+   "source": "WCLU Radio",
+   "when": "2026-12-18T19:01:34Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Bill allowing expansion of Mammoth Cave National Park gains approval, awaiting Trump’s approval",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS1pKVnJwX0NydkxWVFp5LTdVUWNIQkZzYTFFeFdpaGFfUFRzdENsMnBOLUN0cUFkNG5vSFNFQ2Z1UGVEQlNPSU9aVTZHMHhtNVE5bEpMRG5VelJ2dGlmeUZ0MlZMOVNnakJPVWI4ZVRaLS1EVlcwQklSNGpBeDk5bXVLYlVzTFRPS01LRWg3cjBsSnhOYTZQZW9ERGg1MmtMbVluTjVjem03OFZEX2F0OUo3cktIbWh0cG5TamYyak9kZTQ?oc=5",
+   "source": "Northern Kentucky Tribune",
+   "when": "2026-12-18T05:38:54Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "China's 5.6-Foot Humanoid Robot Shows Off Cave Rescue Skills, Helping Miners Reach Safety",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnFBN3Bod1hyaGRmdDBkNXpTTDZVczI4VE52STNNWk9HNHgyT3VJbGluZ3B4LXFVMXZLVG1aWUxZZVFqYzhBd0NjOGV0cVJTdFk0NXdqU040SEhjWGlzNk9xdUc0T010REhOSXdsR2tMTGZzN2NfYjN2ZURzcHFnNUk5ZmhHa055UWlJRktXNmxIaXhkbmxTWlJ3SWhoNW1ScTFlTmJReHFLTnB0ZUxROC1FeklSVU0?oc=5",
+   "source": "Gadget Review",
+   "when": "2026-12-16T08:00:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "In 2018, Elon Musk called a British cave rescuer a 'pedo guy' after a Thai cave rescue row; a year later,",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNcVRkOHhIRGFZa2FKMURpRDNnTk44V2hycUUycWtQTjlhYUhTdEZMMmR6eTdTbEN0VkpKZDFsMnZCM3BORHljN01ESFo2U2VPYkRXZHZTM1BjMTBka0xkem9nNW4zYjJmRmxLTG9xamlkQ0dzZ0h5T0NGVzZFWFN3TTJabFZsRnZNdURZanlKaWVqa2dveTdra2xfdUVFVzlmWXpPLVdSbkFZcW03OThDR0JDM3NPSXlhc0QydG9XdjRWZDRra2Y4VXFjOFJUM0E1eDFXVVVOdHh3WWNkb013TEN3Q3JpQ2F2ZEw1bnhiTEpVeWl4U1JrcFcydTZxR3dOdVVQT2ljbXJ1MDJYd3hHM2RNaUFvUUE0ckxWLTBaWV9rY25KeGU0N1dQbFlNTGp6Njg4TExTS1pYVjAtV052aHBma1c3d1JWZ1VvZVVXV2xEcDdYZUFyZ2RvaGJXYUxieGJlanNTQ0sxdjJp0gHyAkFVX3lxTFBBczd2UFRTMDBaclVUd01qZzhSUkdwakFyNk1Kb09INUNIOW1ZQkFJSWxIUnkteFhlVFZMV3dvUUY4LTBuM0p5Y3hTSDdBcDdfMDNFLVNwLVY5WTlMc3RpMUlOSXUyblVrSG1rb3VpbXRsREduZW5kdm5IX1pEdmNYUW42TW9ObDktTVBUVm9PSXhVdHRmNm4wR1NobGNaQkJXQkhHQWYxUW9ZdWxBYmFZbUtHNTNDOFY4QTZYMGxRTmZuTzd1SHBOVEtlZzlid09aMnJLeS11TDg2NEdya0x2YmZHRi1FZ1d6OXJwWUZkeTlWYm9yTFl1ZV80cmw3RFp4WjRvNFJuMTlWWG1kcnJMRHFDbFJZbmNJZi1hT18xNmNlN294RkhaR05PRHl5SDFUS3MtYjlDYmV5Zkd1Uk41VjRoWEtRemd6YVI0V2YxS0R2NHJtWnh0a2h4SHE4S2hMM3JiSEVfY0pXb0s5ZVZnR1E?oc=5",
+   "source": "The Times of India",
+   "when": "2026-12-15T20:30:00Z",
+   "nss": false,
+   "image": ""
   },
   {
    "title": "Giving to the NSS Through Your IRA",
