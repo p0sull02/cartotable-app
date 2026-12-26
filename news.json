@@ -1,7 +1,31 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-26T01:10:39Z",
+ "updated": "2026-12-26T09:56:38Z",
  "items": [
+  {
+   "title": "Kentucky residents fight data center near Mammoth Cave, citing 37 sinkholes on site",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX0kzUUVXaEszWnAtUVFNLVdEUHU0ZTVDNmVGRHFhYXFEYWhJbV9HN0ZsY2Q4c21HOXc2OFZHOTVQS0YxVmEzOXBMNkRiM3RjaW8zblVQQkFqVzhmNXZuZElyVzF5c2ZUQWd0M0FocVM4dGs0cGR6NGJfSzRISUQ5dm1nY1pQanFrdkJ3QlR6YWdqYzJGX0JTZTU4eDJ6RC1XY1R0dDFuMXk4R1pEOVJmY3RiX3pGZmc4X0tLNFRMS2hkdzhVQ0RMSW1IYUNiMnU2MjJHM052cHk?oc=5",
+   "source": "Trending Now Sustainable Construction",
+   "when": "2026-12-26T08:58:22Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "One-Year Cave Survey Finds Stable Invertebrate Communities Across Seasons",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb1JBNTVDOFQtZURwbVpldVNvRTFQam9sZjUzWjh0WmdWZDhnaHBqRDJKV0pNVVhrUUROS0ZXMVZ0Qk1QRF9EZHloTmNQWTFRdTQxVE8yOExTZ3BaYmo0ZGpabGRSaXpqUWp3dFZ4UjJXUU5Db0p5MXU5bmtDdl9IVWJQeW9Sc3lpNjVsdVhYVkhBRTBOVFhSYnBadFYzRkU?oc=5",
+   "source": "Bioengineer.org",
+   "when": "2026-12-26T06:56:11Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Fresh Amish Donuts And A Ribeye Sandwich Make This I-65 Bakery Near Mammoth Cave A Must-Stop",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbDg4MF9PSlRUSGpWUjBiVUdCdDd6U1E0ZGNBRTNTZGVzWVFEeFU3a2ZfRUtFM0JHTkNILXpCNjVKY0o4Zm55cjdLaFVPUHFySnlpOWdENWVta3BNanR0ZUl5MXZpUktTeVFTbVhUNks5cklEbTJhbzBvR0dwcUZkS3ljYnBYRDlqcWx3Nk42elB4anRCMUo0MTZIeFZ6ektwNTN0b0JTazNOTy13VDczUFdtZlJ5YTZoYVp3Uw?oc=5",
+   "source": "Fast Food Club",
+   "when": "2026-12-26T01:24:00Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "Cheetos Bag in Carlsbad Caverns Briefly Reshaped a Cave Food Web",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1NJQlU5SFBOenA1WV93LUt5cnNvdE5sQTZBTi05MWxteWF4X0EyaVpBak9tNG5HVlk5eGdMQ1d3SEtKdDFOcHJNeGJDT3QzXzlnZnpSdkxMWkdRRmk0dVJSdXZVUzNoZnZEZVVCYW1nY0c3RVVMYVVrV0tlYWlaVERmM1QyQ0dP?oc=5",
@@ -23,14 +47,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemE1d3p6czBodlRqMmoxRVRWWXU1X2h0aHdrYVhsSHVYZHJUdjhKZ1R4aVlWY0RNbHM4VV9YY0FhQ0VocEFQTEJzUDBhNGQxM2FfNm5zTVQ4cXhUSkcxNHpzNHF4NVRkMTRsN3FMWjRzLUtrRlJicUtCZl9LeUhrU1lLRElIUmdaQnNjSW5JeFhuTTBvRXlpeEpKY1ZBb2M?oc=5",
    "source": "Yeni Safak English",
    "when": "2026-12-24T10:10:23Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Thailand gave diplomatic immunity to Australian medical team in cave rescue",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQS1tNlVZTmFCX2ktTnZGb3dsOUNPU0oxbFF5Y09QU1Y5S2xIN2RPenZhLWFqaVg1VEVReEpxM0R6Zm1LazUzVlJwVEZFbWZjUkNmTXQzTFhHZnBDSVhPa0dpWnEzaW5JYVB3Sy1MMUdCVkRZbmNLSndjZm1xNHZqeWpXWEUteDhOZUFfb1FvZzlHUDZXSS10Zl9KdWhxb195UG0tWmVpT2pJVDlMWUJfYkl6YlU?oc=5",
-   "source": "Yeni Safak English",
-   "when": "2026-12-23T01:14:19Z",
    "nss": false,
    "image": ""
   },
@@ -67,28 +83,12 @@
    "image": ""
   },
   {
-   "title": "Mammoth Cave mixed-use development and data center Project Team and Factsheet",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSkdJWTlBdm1zbEV1aE1FNXU1YXBnaXdGT2tCUWp3MHBBOUstaGxnc0k2bUhkQWg4dUtDcmVCVE1BNTBrZGE3bkZoMExZQ2ZENkVESXY5QmptVDNtZVZ0M0s2TFpmN0ZlYWRBcmR3OVRfZDBnRjZSeFBydlNEX0huNjM5dHNYemtacHhfYWtfZDlBUkpFYTJfM0ZlNmlUNXc5cml4bE1QeGhydzNqVEpGWjlFMnR0OWdzakhlVDRzX2JnMlR3TGdOQndGZXFrSFpsWFZWcQ?oc=5",
-   "source": "Construction Review",
-   "when": "2026-12-21T12:35:53Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
    "link": "https://www.sci.news/archaeology/magdalenian-hunter-gatherers-15278.html",
    "source": "Sci.News",
    "when": "2026-12-19T23:42:41Z",
    "nss": false,
    "image": "https://cdn.sci.news/images/2026/12/image_15278f-La-Garma-Cave.jpg"
-  },
-  {
-   "title": "Bill allowing expansion of Mammoth Cave National Park gains approval, awaiting Trump’s approval",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNclVuNkZPNlBESC12bDROZFFLal9OTzFZaG9udThCLUs2T3AycjRHV2JaVkc5Q0hBVDI4Y0RCalE0b3ltR19IbmRTSmR3TllfeWUtVDZlS0F3dUU3M1l0SW00WV9qTi1ZdGxLcWllU0daQmtEa1dLZHc0OU8tVGNKUHA3bUpycllHWGRieDVaTlVENkdhVnZuMS1nNHVDeVdrOTdPc09oUnJfZ2V1a2tPY0hQa1E3VWgtVS1lUERta0ZoRnZHUkRDTnNybEY5UUxNbXVqendvRm13X0p4dUY4a1hnNm5JT1JzNGRuMGcwS0RTdi02dGVscDd5Mzk?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-18T14:40:14Z",
-   "nss": false,
-   "image": ""
   },
   {
    "title": "Giving to the NSS Through Your IRA",
