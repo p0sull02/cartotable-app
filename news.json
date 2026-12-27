@@ -1,7 +1,15 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-27T05:43:45Z",
+ "updated": "2026-12-27T13:14:58Z",
  "items": [
+  {
+   "title": "Eddy | Desert, Carlsbad Caverns, Chihuahuan",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DWlh3amhjb3BOV1BBMHdRMEg4SWlsOXVPenVGYU50d1dvOG9uQVRBaFBFUzkxcmczbVYzM29yOVZEbFl2NnhMc3JLYzktOUFsYWJfd2JjaDlSUWwySmZKZHRoenhmUQ?oc=5",
+   "source": "Britannica",
+   "when": "2026-12-27T08:45:30Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "Wilson County, TN responders make cave rescue",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmN5em5JTXRtMFlGZlZwUkV1aE1heHVuSjA0WlZONHRtbldaaVdlNDdjQ0Q5bU5iMjVOZmVUNlNNTFh1VERFSVBaX2xYckRxN2pScWVGdk01MkNfMHdLSmFyM21pX3FyeDQyRUVxUEFCblZxcGlLdzRpZTFDTUtCMF9qQmJWeHk3?oc=5",
@@ -11,18 +19,18 @@
    "image": ""
   },
   {
-   "title": "This Underrated South Dakota National Park Has One of the World’s Longest Cave Systems and a Prairie Dog Town",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOGRic0FUOWMyaFdtQllCTllramJQVEJKXzEyQ2pKWHJOUjNmWl9OMXpjVHc0MlV3NXFhTWJYbnoxTWZfdnpSeVN3YThPcVBoalBONGJGRUx4azVxdXN1Q1hOdDNUZFJpcW1pbGRXSTZPQzA?oc=5",
-   "source": "Travel + Leisure",
-   "when": "2026-12-27T00:14:32Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "Kentucky residents fight data center near Mammoth Cave, citing 37 sinkholes on site",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX0kzUUVXaEszWnAtUVFNLVdEUHU0ZTVDNmVGRHFhYXFEYWhJbV9HN0ZsY2Q4c21HOXc2OFZHOTVQS0YxVmEzOXBMNkRiM3RjaW8zblVQQkFqVzhmNXZuZElyVzF5c2ZUQWd0M0FocVM4dGs0cGR6NGJfSzRISUQ5dm1nY1pQanFrdkJ3QlR6YWdqYzJGX0JTZTU4eDJ6RC1XY1R0dDFuMXk4R1pEOVJmY3RiX3pGZmc4X0tLNFRMS2hkdzhVQ0RMSW1IYUNiMnU2MjJHM052cHk?oc=5",
    "source": "Trending Now Sustainable Construction",
    "when": "2026-12-26T08:58:22Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "This Underrated South Dakota National Park Has One of the World’s Longest Cave Systems and a Prairie Dog Town",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOGRic0FUOWMyaFdtQllCTllramJQVEJKXzEyQ2pKWHJOUjNmWl9OMXpjVHc0MlV3NXFhTWJYbnoxTWZfdnpSeVN3YThPcVBoalBONGJGRUx4azVxdXN1Q1hOdDNUZFJpcW1pbGRXSTZPQzA?oc=5",
+   "source": "Travel + Leisure",
+   "when": "2026-12-26T08:00:00Z",
    "nss": false,
    "image": ""
   },
@@ -36,17 +44,9 @@
   },
   {
    "title": "Fresh Amish Donuts And A Ribeye Sandwich Make This I-65 Bakery Near Mammoth Cave A Must-Stop",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa2JHZUFjaG0tS1kwU2RWcmt4NDd5YnFYSGdOZFRrV2dXQ2pKSHpHcnBKSzF3Y2hQbkxPXzlGbXNiQW1qLXE1Z3M3VU16N2xGVkZ3RmJYVHNYSkZIYzdJR29VczhDVW9MUmxhYnhhd2V5VzVjMVJuVFVOczYxUTNTdy1ZcTJJbmp2czlTcjQ4Y0NBOVkxTzk0dngwYmdyVDcyS1k4M3pSV054NkdlZGw5dk0tSG5hNV9nb0kxVlVJd3RGbFZZTjhBNFUxVEcweGR0QjNr?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-26T02:06:34Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Cheetos Bag in Carlsbad Caverns Briefly Reshaped a Cave Food Web",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1NJQlU5SFBOenA1WV93LUt5cnNvdE5sQTZBTi05MWxteWF4X0EyaVpBak9tNG5HVlk5eGdMQ1d3SEtKdDFOcHJNeGJDT3QzXzlnZnpSdkxMWkdRRmk0dVJSdXZVUzNoZnZEZVVCYW1nY0c3RVVMYVVrV0tlYWlaVERmM1QyQ0dP?oc=5",
-   "source": "gadget.qoo10.co.id",
-   "when": "2026-12-24T21:07:36Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbDg4MF9PSlRUSGpWUjBiVUdCdDd6U1E0ZGNBRTNTZGVzWVFEeFU3a2ZfRUtFM0JHTkNILXpCNjVKY0o4Zm55cjdLaFVPUHFySnlpOWdENWVta3BNanR0ZUl5MXZpUktTeVFTbVhUNks5cklEbTJhbzBvR0dwcUZkS3ljYnBYRDlqcWx3Nk42elB4anRCMUo0MTZIeFZ6ektwNTN0b0JTazNOTy13VDczUFdtZlJ5YTZoYVp3Uw?oc=5",
+   "source": "Fast Food Club",
+   "when": "2026-12-26T01:24:00Z",
    "nss": false,
    "image": ""
   },
@@ -83,6 +83,14 @@
    "image": ""
   },
   {
+   "title": "Kentucky’s Mammoth Cave Could Soon Add Two More Caves",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmZLd0lZbWZPQ1dkaGdUYVp5TVFKRlR1OXhFOG4wT2E4cmpKZTJrOHdXTDRkZWo3T3lYOXNSWEFaX1F5b01tT3RrSTFJbDRXT0R3MWZseEp0cXN3TzBEVzRTYzlDMkdsX1ZWWnN2cGZ4Ylg1OTN6S2dOc3RtTmc5Ykg5bDByR2RyT2t6SFlsNUxFaWNLU3p4emplUlcwemxRLTRWSHB5VVJDeWFsa2JzUHVtOA?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "when": "2026-12-22T00:07:45Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
    "link": "https://www.sci.news/archaeology/magdalenian-hunter-gatherers-15278.html",
    "source": "Sci.News",
@@ -105,14 +113,6 @@
    "when": "2026-12-09T14:37:49Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/12/NSS-Investment-Review-Department-featured-v2.jpg"
-  },
-  {
-   "title": "Issue 313: behind the cover",
-   "link": "https://www.descentmagazine.co.uk/issue-313-behind-the-cover/",
-   "source": "Descent",
-   "when": "2026-12-01T08:59:57Z",
-   "nss": false,
-   "image": ""
   },
   {
    "title": "Meet the Slimy Salamanders: 2026 USA Cave Animal of the Year",
