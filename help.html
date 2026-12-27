@@ -244,10 +244,14 @@ footer{margin-top:40px;color:var(--mut);font-size:13px;border-top:1px solid var(
 
 <h2 id="pc">Connect to your computer</h2>
 <ol class="steps">
-<li>On the computer, open Topside and pick <b>Connect a phone</b> on its first screen. It shows a QR code and a 6-digit code.</li>
-<li>On the phone: <b>My computer → Connect to my computer</b>, then <b>Scan</b> the QR code (or <b>Type the code instead</b>). The code works for 15 minutes and pairs one phone.</li>
-<li>The phone and computer need the same Wi-Fi the first time. Topside has to be open on the computer (it can start with Windows - tick that in Connect a phone).</li>
+<li>On the computer, open Topside and pick <b>Connect a phone</b> on its first screen. Leave that window open. It shows a QR code, a 6-digit code and the computer's address.</li>
+<li>Put the phone on the <b>same Wi-Fi</b> as the computer. A guest network doesn't count. <b>You don't need Tailscale at home.</b></li>
+<li><b>iPhone:</b> open the <b>Camera</b> app, point it at the code, tap the link it shows, then <b>Continue</b>. There is nothing to type.</li>
+<li>Other phones: <b>My computer</b>, then <b>Scan the code on the computer</b>. Or <b>Type it instead</b> and fill in <b>both</b> boxes: the address and the code.</li>
+<li><b>Android app:</b> the easiest way is <b>Find it on this Wi-Fi</b>. Tap your computer in the list, then type the 6-digit code.</li>
 </ol>
+<p>The code lasts 15 minutes and pairs one phone. On an older Topside the address is under <b>CartoTable → File → Phone link settings → Addresses</b>.</p>
+<p><b>On iPhone</b> the page that opens comes from your computer itself. Tap Share → <b>Add to Home Screen</b> on it, and use that icon for your computer. If the new icon asks for a code, type the one showing in <b>Connect a phone</b>.</p>
 <p>Once paired, <b>My computer</b> shows the caves Topside knows, runs <b>Check</b> and <b>Reckon</b> on the computer and shows the findings, takes <b>files or a note</b> from the phone, and <b>Use its screen</b> shows the computer's Topside window on the phone to use with taps and typing.</p>
 <div class="tip">Away from home: install Tailscale on the computer and the phone and sign in to the same account on both. The app then reaches your computer from anywhere. <b>My computer → Tailscale help</b> walks through it. <b>Forget this computer</b> unpairs.</div>
 
@@ -317,11 +321,13 @@ footer{margin-top:40px;color:var(--mut);font-size:13px;border-top:1px solid var(
 <p>The app hides it once it's installed. Inside a message app's browser, use its menu → <b>Open in Chrome</b> (or Safari). The <a href="https://p0sull02.github.io/tacheo-site/download.html">downloads page</a> always has every download.</p>
 <h3>It can't find my computer</h3>
 <ul>
-<li>Topside is open on the computer and <b>Connect a phone</b> has been set up once.</li>
-<li>The phone is on the same Wi-Fi - or Tailscale is running on both.</li>
-<li>Windows asked whether to allow Topside on networks: allow it on private networks.</li>
+<li>Topside is open on the computer, which is awake.</li>
+<li>The phone is on the same Wi-Fi (or, away from home, Tailscale is running on both).</li>
+<li>Windows firewall: <b>Windows Security → Firewall &amp; network protection → Allow an app through firewall → Change settings → Topside</b>: tick Private <b>and</b> Public.</li>
+<li><b>Connect does nothing:</b> both boxes are needed, the address and the code. The reason shows under the button.</li>
 <li>Still not: <b>My computer → Forget this computer</b>, then pair again with a new code.</li>
 </ul>
+
 <h3>Android won't install it</h3>
 <p>Allow the browser to install apps when asked (Settings → Apps → <i>your browser</i> → Install unknown apps), and choose <b>Install anyway</b> if Play Protect asks.</p>
 <h3>The Tacheo isn't in the list</h3>
