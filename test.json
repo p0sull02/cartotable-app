@@ -1,8 +1,8 @@
 {
  "on": true,
- "id": "20261225-1655",
- "note": "Shots after a unit restarts are kept, and dropped units reconnect better. Still offers firmware 1.17.77 over Bluetooth.",
- "until": "2026-12-26T22:55:59Z",
+ "id": "20261227-0755",
+ "note": "Design update: station search in the Station tab, press and hold to delete, clearer camera and form messages, stronger outlines.",
+ "until": "2026-12-28T13:55:00Z",
  "units": [
   "146i8wl",
   "1468mlp"
