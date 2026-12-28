@@ -1,87 +1,7 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-27T19:45:59Z",
+ "updated": "2026-12-28T01:04:57Z",
  "items": [
-  {
-   "title": "Eddy | Desert, Carlsbad Caverns, Chihuahuan",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DWlh3amhjb3BOV1BBMHdRMEg4SWlsOXVPenVGYU50d1dvOG9uQVRBaFBFUzkxcmczbVYzM29yOVZEbFl2NnhMc3JLYzktOUFsYWJfd2JjaDlSUWwySmZKZHRoenhmUQ?oc=5",
-   "source": "Britannica",
-   "when": "2026-12-27T08:45:30Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Wilson County, TN responders make cave rescue",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmN5em5JTXRtMFlGZlZwUkV1aE1heHVuSjA0WlZONHRtbldaaVdlNDdjQ0Q5bU5iMjVOZmVUNlNNTFh1VERFSVBaX2xYckRxN2pScWVGdk01MkNfMHdLSmFyM21pX3FyeDQyRUVxUEFCblZxcGlLdzRpZTFDTUtCMF9qQmJWeHk3?oc=5",
-   "source": "WKRN News 2",
-   "when": "2026-12-27T04:29:59Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Kentucky residents fight data center near Mammoth Cave, citing 37 sinkholes on site",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWF5MVZUam1kZlRTSmdQR1piQ2MwbkdoUWdCQjlOajJUdHU4c2lzcGNmYnBUbmFjM0xpRDRoYnE3d0JwbkFHWW4wWklBcUJMRDJIazdmcnFtMGRvVTJCNFNaV0tpTGxQQl9OZEJEOHVYbGk1dU1qVmt6RE1QUGtJWng1N0pENHdKT1Jr?oc=5",
-   "source": "The Cool Down",
-   "when": "2026-12-26T08:13:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "This Underrated South Dakota National Park Has One of the World’s Longest Cave Systems and a Prairie Dog Town",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOGRic0FUOWMyaFdtQllCTllramJQVEJKXzEyQ2pKWHJOUjNmWl9OMXpjVHc0MlV3NXFhTWJYbnoxTWZfdnpSeVN3YThPcVBoalBONGJGRUx4azVxdXN1Q1hOdDNUZFJpcW1pbGRXSTZPQzA?oc=5",
-   "source": "Travel + Leisure",
-   "when": "2026-12-26T08:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "One-Year Cave Survey Finds Stable Invertebrate Communities Across Seasons",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb1JBNTVDOFQtZURwbVpldVNvRTFQam9sZjUzWjh0WmdWZDhnaHBqRDJKV0pNVVhrUUROS0ZXMVZ0Qk1QRF9EZHloTmNQWTFRdTQxVE8yOExTZ3BaYmo0ZGpabGRSaXpqUWp3dFZ4UjJXUU5Db0p5MXU5bmtDdl9IVWJQeW9Sc3lpNjVsdVhYVkhBRTBOVFhSYnBadFYzRkU?oc=5",
-   "source": "Bioengineer.org",
-   "when": "2026-12-26T06:56:11Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Somebody dropped a Cheetos bag in Carlsbad Caverns, and it was 'world-changing' for the ecosystem",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3VhMnR0Y1ZSaXNjMzZDSHRudnFoVUoxTl9weUtMaUNDNVVMRjdNWDBxZ1pfTE1yYVhlZFlmbXdMdmdSWThPcC1JNElfYkRBLWhDcEVqVmJUMWlfY2RGb1YwZ29SRU5LUnE2cElGZ1l3d2RZekdGVV82bmxIZUh1LUJxcFpqMWNKMkJlNE1obEloa2pIMEF2Y1JMRlBrZThoYlg4TnZsdWJlSnl0REFXalZPSkFBQUdRVXk5UmdaQ1NCdw?oc=5",
-   "source": "Upworthy",
-   "when": "2026-12-24T20:56:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Cave rescue highlights plight of Thailand's stateless people",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemE1d3p6czBodlRqMmoxRVRWWXU1X2h0aHdrYVhsSHVYZHJUdjhKZ1R4aVlWY0RNbHM4VV9YY0FhQ0VocEFQTEJzUDBhNGQxM2FfNm5zTVQ4cXhUSkcxNHpzNHF4NVRkMTRsN3FMWjRzLUtrRlJicUtCZl9LeUhrU1lLRElIUmdaQnNjSW5JeFhuTTBvRXlpeEpKY1ZBb2M?oc=5",
-   "source": "Yeni Safak English",
-   "when": "2026-12-24T10:10:23Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "His farewell ceremony was cut short by a 110-meter cave rescue",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40UVNHQXhIYVdTanYxdjBCaFd0Sm1PRWY5SU41b092Mk80cnpyR2NHMjNnc0U4TEU1QUMwdFZWRnhZbkZ1dVcwR1hnZUxhb1BycThHQ2VaM25Wd1FNR3E1ZkRwZVVWUFVYNTZjLTN0bWl5N3VtdG9hYUQzVnI?oc=5",
-   "source": "Xinhua",
-   "when": "2026-12-22T07:55:16Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Kentucky’s Mammoth Cave Could Soon Add Two More Caves",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmZLd0lZbWZPQ1dkaGdUYVp5TVFKRlR1OXhFOG4wT2E4cmpKZTJrOHdXTDRkZWo3T3lYOXNSWEFaX1F5b01tT3RrSTFJbDRXT0R3MWZseEp0cXN3TzBEVzRTYzlDMkdsX1ZWWnN2cGZ4Ylg1OTN6S2dOc3RtTmc5Ykg5bDByR2RyT2t6SFlsNUxFaWNLU3p4emplUlcwemxRLTRWSHB5VVJDeWFsa2JzUHVtOA?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-22T00:07:45Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Faye Hinson Obituary (1932 - 2017) - Mammoth Cave, KY - Bowling Green Daily News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNS0tMUZ6SFBUaHRkNEc0ZGJxZmxhU2dKa2QzbjIzaXMwOS12Nzl4VUJSOTc0aTI4MFZEUW9WMmdHbHBOY044U0FfTmlsUUhlVzNJMmNuUHdzbGs5cmI0QkpYQy14a1VBOHRvYnFnTWFDZENaYzFoektCVGo5S3VQQWFEdzhhRjRzYjVVVWRscUZtUQ?oc=5",
-   "source": "Legacy | Obituary",
-   "when": "2026-12-21T15:29:39Z",
-   "nss": false,
-   "image": ""
-  },
   {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
    "link": "https://www.sci.news/archaeology/magdalenian-hunter-gatherers-15278.html",
@@ -89,22 +9,6 @@
    "when": "2026-12-19T23:42:41Z",
    "nss": false,
    "image": "https://cdn.sci.news/images/2026/12/image_15278f-La-Garma-Cave.jpg"
-  },
-  {
-   "title": "Bill to expand Kentucky’s Mammoth Cave National Park passes through Congress",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWdqWm81dU9GdHdLS3QxMHctWlhhX3dreWlXX2VTT1RZVkpKSHZ6SFgtb3kwWmdOUmJtdjVBYWFYNWNlbi13dEYtbGw3bzNiUm9aMC1ORUdfUWs4eTczWHFGa2tkZ0FKVlo1NVl6QVNVbnZNSmJodnFNT29IOHROa0ZlZ2RWaGZTOF95Z3VCaHFlRmZTTm5KQVROOEt0YjVPT2pEYXdvbnTSAbwBQVVfeXFMT2ZSd1VxMVY2RWdhWW5ReDRVUkxQMnl4WUFZN0w5aEsxYzMzYkJ6Z1pFbVhETkNiS0ZlSzVZMkVKNXB3b2J6Y0wxY19mM3FMZEVKVWp1SmZ3aGdCNXU2Z2VGZXYyVmdXSjN4V25rdFFiSDdEalZMYkZUOHZJajJpTUNjYlV3OGxzRV9ZOW9Ldndpc09TQXc5aGhnN0lidFpnQjVTYUNlRmUtZUZsZ1U5ZGtsQ1FuOXRCTndBWDA?oc=5",
-   "source": "WKYT",
-   "when": "2026-12-18T08:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Tryon fifth graders take their reading underground at Linville Caverns",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDduUjZuVjVjNmgwVU5nY0QyVmhERXpJcHg1cDRDM1phV2d2TXZjN3U5RTNqTENWdVdKMDdyN2MyZnVmRndUVmJvTkZ0TGhNUXVNYkdFZG42QTh0cC1WNjhva19pTHNfcnJMcEdZSDJGbUNrSS05b2swLXZvOHJBNzFXRTQxVkdWRHBkTnpVXzU5blNjbUM1cVEzM2JJejlBZkN0UkIyWGdPVlpHZTZBVXBOOA?oc=5",
-   "source": "The Tryon Daily Bulletin",
-   "when": "2026-12-16T18:28:14Z",
-   "nss": false,
-   "image": ""
   },
   {
    "title": "Giving to the NSS Through Your IRA",
