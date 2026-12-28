@@ -1,27 +1,35 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-28T11:27:49Z",
+ "updated": "2026-12-28T22:26:50Z",
  "items": [
   {
-   "title": "Huntsville Cave Rescue Unit Gets New Truck | Dec. 27, 2026 | WHNT News 19 Sunday Evening",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWkxQkdTTGRlUWRZd2N4TmtOcmd5cThnQjhta2xCbFBtVHhTek1VakZsUjZBbGpNR2ZPTVFvRnA2X0dpdTFYS1NMMmFwbHlyZTF2bXEzTUc2eEF0bjM2bUpkaHdQM19UTDV0Y1ItUEI2OExFNnFNcUFCSEdpSGVPZFAxUXpCeFBm?oc=5",
-   "source": "Yahoo",
-   "when": "2026-12-27T23:59:02Z",
+   "title": "WEMA conducts Christmas rescue of man who fell in cave",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZTR5ZTB2MDhnbGNnOEE5MmdoWXhpZTVDR1B6YTA0cTZFTFZGT2tBQ1FoWE5jTGtLdTdXbFRHcE96ZFdEOF9HN0pJQjVlb2hrbXNlc3YyR0lYSGYtVVBDeEljcWtkYUV0Nl81NWYyLUpmdTBGV3g3OHdlNUpUeFU3V3RkM1RoTFRhWUtwSC1zbkdWWXR4SWttWHhkekg5RWVUelVHMm5GM0pzZmUxRnl1MmpRZDdEMUpIczIyaHJ6ZGIxM2RzZHFTMDdMeTlVQV9jNFBMeVpyYmE5aWt1?oc=5",
+   "source": "Lebanon Democrat",
+   "when": "2026-12-28T16:50:00Z",
    "nss": false,
    "image": ""
   },
   {
-   "title": "Eddy | Desert, Carlsbad Caverns, Chihuahuan",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DWlh3amhjb3BOV1BBMHdRMEg4SWlsOXVPenVGYU50d1dvOG9uQVRBaFBFUzkxcmczbVYzM29yOVZEbFl2NnhMc3JLYzktOUFsYWJfd2JjaDlSUWwySmZKZHRoenhmUQ?oc=5",
-   "source": "Britannica",
-   "when": "2026-12-27T08:45:30Z",
+   "title": "Restoration of Jesus’ birthplace grotto in Bethlehem reveals steps older than previously thought",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU1UY3lyUV8yYzdmQTRNY0FrVDFTNW03c1g1eHN2Wjc5U0pqYnY5SnJSSmNIekRjTEdSSk9WVElRdExlWHFWZGFKU3BvNjVmMEFMMklVU2VqWHhPaWJWOERTV08xNmxhMGJEQkVvR2F3N1FIT0J1a1VRZ0dNQmstSjJLRlFBMW5SWENlMTBjQ3o2NUFkekY0ZkxVS3VTek5U?oc=5",
+   "source": "Christian Post",
+   "when": "2026-12-28T16:28:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Huntsville Cave Rescue Unit gets new service truck",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU3BhUk92ZVZhMFI2aDRWeTB0V2xTMnNrRWtxM1p5bTEwZ2tuQzE5OUZnRHZ4dEsxNDcwTHFGZmVWMmRrUGZUa05UZ215QjZoQV9vRzlrUXJYeXA0a3NEdVJDTG5HUklhUGItX0MzYUlxVmhFZXRQUjZESGtuU3BMS1dR?oc=5",
+   "source": "AOL.com",
+   "when": "2026-12-27T23:59:14Z",
    "nss": false,
    "image": ""
   },
   {
    "title": "Wilson County, TN responders make cave rescue",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmN5em5JTXRtMFlGZlZwUkV1aE1heHVuSjA0WlZONHRtbldaaVdlNDdjQ0Q5bU5iMjVOZmVUNlNNTFh1VERFSVBaX2xYckRxN2pScWVGdk01MkNfMHdLSmFyM21pX3FyeDQyRUVxUEFCblZxcGlLdzRpZTFDTUtCMF9qQmJWeHk3?oc=5",
-   "source": "WKRN News 2",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVUVIZVdyV3NSdGdOVzgwRGpxcjgtUHptcGVHNTVnd2ZmTlNBOWZRcGt1eW4zSWQyb20wLVhzRllkUlgtM0dBR2RhRUExZWJPMXVzUG5tbGJDT19ndEVXZXI0NnBpdjdoTEU3c2oxZ3EwcUMxZ1ZHdVFRUncxbG1HeVdCVlc0NV9IcVVUVHM0V2txNG53aEVBMElDcTRRNVhRWk9NbUp5QQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
    "when": "2026-12-27T04:29:59Z",
    "nss": false,
    "image": ""
@@ -38,6 +46,14 @@
    "title": "This Underrated South Dakota National Park Has One of the World’s Longest Cave Systems and a Prairie Dog Town",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOGRic0FUOWMyaFdtQllCTllramJQVEJKXzEyQ2pKWHJOUjNmWl9OMXpjVHc0MlV3NXFhTWJYbnoxTWZfdnpSeVN3YThPcVBoalBONGJGRUx4azVxdXN1Q1hOdDNUZFJpcW1pbGRXSTZPQzA?oc=5",
    "source": "Travel + Leisure",
+   "when": "2026-12-26T08:00:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Eddy | Desert, Carlsbad Caverns, Chihuahuan",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DWlh3amhjb3BOV1BBMHdRMEg4SWlsOXVPenVGYU50d1dvOG9uQVRBaFBFUzkxcmczbVYzM29yOVZEbFl2NnhMc3JLYzktOUFsYWJfd2JjaDlSUWwySmZKZHRoenhmUQ?oc=5",
+   "source": "Britannica",
    "when": "2026-12-26T08:00:00Z",
    "nss": false,
    "image": ""
@@ -71,14 +87,6 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUZ5bHZKNzVWRlgzUWhlSGxxTEd1SlUwVm1lSDd1RXFUcmIxLUVyZHhLQzFMUnRIcXpZZWZib0VvOEdhZ1lGdU0welBLNm9DcEtIMDNPcDhucTJGOW11cjVOTzlPSWR4U1dRZnRIMks0c01VQ1ZYb1JMWFBLODZNSlVLUFNLNi1Md2RHZFlqanpSamdDdllXRWZ2NmE0bTg5V3hfUFFlaGE5ZE90aVhZMXBhRWYtcEQ0ck9TZUNR?oc=5",
    "source": "NewsBreak: Local News & Alerts",
    "when": "2026-12-22T08:51:05Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Kentucky’s Mammoth Cave National Park Could Soon Expand by 551 Acres and Add Two Caves",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yNG8tS2pJZ0ZnN3NiZ091eDRzZnIzM3RlaGgzbUp6STZJdk5CbGx5enNMRXVMdmx1RmplTFpUeTJicTlZUzU4dFRWUEppVXpTS3VKMFhGblZ2eGlSYUROOWtDR0JaOFdtai1jWGo5UDg?oc=5",
-   "source": "WKDQ 99.5",
-   "when": "2026-12-21T23:10:53Z",
    "nss": false,
    "image": ""
   },
@@ -121,14 +129,6 @@
    "when": "2026-11-30T20:50:38Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
-  },
-  {
-   "title": "What Makes Hot Caves Hot?",
-   "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
-   "source": "Bat Conservation International",
-   "when": "2026-11-18T20:39:07Z",
-   "nss": false,
-   "image": "https://www.batcon.org/wp-content/uploads/2026/11/Tonatia-bidens-new-gate-JB_Nmacrourus_Prubiginosus_Jacare_GOJennifer-Barros-1-150x150.jpg"
   }
  ]
 }
