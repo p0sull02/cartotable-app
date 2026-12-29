@@ -1,7 +1,15 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-28T22:26:50Z",
+ "updated": "2026-12-29T07:05:09Z",
  "items": [
+  {
+   "title": "The 86-year-old explorer rescuing cavers since the sixties",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OT214OHhpTE9oSktsa3diVVFqZ1F1ZktMQXoxUVdiT0NNaWdTeVh5NFpmLWowcHVweDRjTzQySlRSa1Rpdy1JRkwtbTJOa1JiTGFXNHFvWlJIMVpsRkgweUVrMk14UHhydHdDNEg3WXF5QS03THNhVjljbC0?oc=5",
+   "source": "Yahoo News New Zealand",
+   "when": "2026-12-29T06:29:00Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "WEMA conducts Christmas rescue of man who fell in cave",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZTR5ZTB2MDhnbGNnOEE5MmdoWXhpZTVDR1B6YTA0cTZFTFZGT2tBQ1FoWE5jTGtLdTdXbFRHcE96ZFdEOF9HN0pJQjVlb2hrbXNlc3YyR0lYSGYtVVBDeEljcWtkYUV0Nl81NWYyLUpmdTBGV3g3OHdlNUpUeFU3V3RkM1RoTFRhWUtwSC1zbkdWWXR4SWttWHhkekg5RWVUelVHMm5GM0pzZmUxRnl1MmpRZDdEMUpIczIyaHJ6ZGIxM2RzZHFTMDdMeTlVQV9jNFBMeVpyYmE5aWt1?oc=5",
@@ -23,6 +31,14 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU3BhUk92ZVZhMFI2aDRWeTB0V2xTMnNrRWtxM1p5bTEwZ2tuQzE5OUZnRHZ4dEsxNDcwTHFGZmVWMmRrUGZUa05UZ215QjZoQV9vRzlrUXJYeXA0a3NEdVJDTG5HUklhUGItX0MzYUlxVmhFZXRQUjZESGtuU3BMS1dR?oc=5",
    "source": "AOL.com",
    "when": "2026-12-27T23:59:14Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Kentucky Has Its Own Native Bat That Hibernates in Caves Alongside Mammoth Cave’s Tourists, and Winter Is When It’s Most Fragile",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdWJyd2FSSmpCdVVPaVpBeWZyZENUMU5RTVpxV3U4LTczX05pOVh4VGczdTY4Q0JGYXItaEdIS2w5V1lsSEppRmpyQUdzaThRUzc4eG5DSG90NXFlemZhaW8xZ0NxWVh3Mlkzb0NjeTlZRy12Z2pxeGV4b2tDM0FVdEdqMVVJZWhGbGF3Ykp5LUVSVmdtMHRQYmliWWNZdkdNWWxPSVcyMlE5WEY2clhRY3MxSHhCNFFCM2xzdW16TjFjeUZJMUtkUlZZcjJrOVdTZFh6ZXFwTW1UcXR3ZjBDdnE5eW14aXNkd0VKdWJDQWJ4N0x5cGhiS1RkaXNnWlhYNEE?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "when": "2026-12-27T23:11:41Z",
    "nss": false,
    "image": ""
   },
@@ -83,14 +99,6 @@
    "image": ""
   },
   {
-   "title": "POV： Cave Divers Be Like #CaughtOnCamera #TooFunnyToScroll",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUZ5bHZKNzVWRlgzUWhlSGxxTEd1SlUwVm1lSDd1RXFUcmIxLUVyZHhLQzFMUnRIcXpZZWZib0VvOEdhZ1lGdU0welBLNm9DcEtIMDNPcDhucTJGOW11cjVOTzlPSWR4U1dRZnRIMks0c01VQ1ZYb1JMWFBLODZNSlVLUFNLNi1Md2RHZFlqanpSamdDdllXRWZ2NmE0bTg5V3hfUFFlaGE5ZE90aVhZMXBhRWYtcEQ0ck9TZUNR?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-22T08:51:05Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
    "link": "https://www.sci.news/archaeology/magdalenian-hunter-gatherers-15278.html",
    "source": "Sci.News",
@@ -113,14 +121,6 @@
    "when": "2026-12-09T14:37:49Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/12/NSS-Investment-Review-Department-featured-v2.jpg"
-  },
-  {
-   "title": "Issue 313: behind the cover",
-   "link": "https://www.descentmagazine.co.uk/issue-313-behind-the-cover/",
-   "source": "Descent",
-   "when": "2026-12-01T08:59:57Z",
-   "nss": false,
-   "image": ""
   },
   {
    "title": "Meet the Slimy Salamanders: 2026 USA Cave Animal of the Year",
