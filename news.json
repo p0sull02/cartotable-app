@@ -1,20 +1,12 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-29T07:05:09Z",
+ "updated": "2026-12-29T17:15:04Z",
  "items": [
   {
-   "title": "The 86-year-old explorer rescuing cavers since the sixties",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OT214OHhpTE9oSktsa3diVVFqZ1F1ZktMQXoxUVdiT0NNaWdTeVh5NFpmLWowcHVweDRjTzQySlRSa1Rpdy1JRkwtbTJOa1JiTGFXNHFvWlJIMVpsRkgweUVrMk14UHhydHdDNEg3WXF5QS03THNhVjljbC0?oc=5",
-   "source": "Yahoo News New Zealand",
-   "when": "2026-12-29T06:29:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "WEMA conducts Christmas rescue of man who fell in cave",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZTR5ZTB2MDhnbGNnOEE5MmdoWXhpZTVDR1B6YTA0cTZFTFZGT2tBQ1FoWE5jTGtLdTdXbFRHcE96ZFdEOF9HN0pJQjVlb2hrbXNlc3YyR0lYSGYtVVBDeEljcWtkYUV0Nl81NWYyLUpmdTBGV3g3OHdlNUpUeFU3V3RkM1RoTFRhWUtwSC1zbkdWWXR4SWttWHhkekg5RWVUelVHMm5GM0pzZmUxRnl1MmpRZDdEMUpIczIyaHJ6ZGIxM2RzZHFTMDdMeTlVQV9jNFBMeVpyYmE5aWt1?oc=5",
-   "source": "Lebanon Democrat",
-   "when": "2026-12-28T16:50:00Z",
+   "title": "The 86-year-old explorer rescuing cavers since the 1960s",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTzVleFZJZ2liVkYzekZNTEZVQkNhRFI1OGtTcGg0STRoUVZDeG9PQ3VTQ3hYbXhidG1FWTZaWWdpWW9JSmNwX0tzWjh5eExXVExQU3JLcEU2aTQ?oc=5",
+   "source": "BBC",
+   "when": "2026-12-29T06:29:22Z",
    "nss": false,
    "image": ""
   },
@@ -27,14 +19,6 @@
    "image": ""
   },
   {
-   "title": "Huntsville Cave Rescue Unit gets new service truck",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU3BhUk92ZVZhMFI2aDRWeTB0V2xTMnNrRWtxM1p5bTEwZ2tuQzE5OUZnRHZ4dEsxNDcwTHFGZmVWMmRrUGZUa05UZ215QjZoQV9vRzlrUXJYeXA0a3NEdVJDTG5HUklhUGItX0MzYUlxVmhFZXRQUjZESGtuU3BMS1dR?oc=5",
-   "source": "AOL.com",
-   "when": "2026-12-27T23:59:14Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "Kentucky Has Its Own Native Bat That Hibernates in Caves Alongside Mammoth Cave’s Tourists, and Winter Is When It’s Most Fragile",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdWJyd2FSSmpCdVVPaVpBeWZyZENUMU5RTVpxV3U4LTczX05pOVh4VGczdTY4Q0JGYXItaEdIS2w5V1lsSEppRmpyQUdzaThRUzc4eG5DSG90NXFlemZhaW8xZ0NxWVh3Mlkzb0NjeTlZRy12Z2pxeGV4b2tDM0FVdEdqMVVJZWhGbGF3Ykp5LUVSVmdtMHRQYmliWWNZdkdNWWxPSVcyMlE5WEY2clhRY3MxSHhCNFFCM2xzdW16TjFjeUZJMUtkUlZZcjJrOVdTZFh6ZXFwTW1UcXR3ZjBDdnE5eW14aXNkd0VKdWJDQWJ4N0x5cGhiS1RkaXNnWlhYNEE?oc=5",
    "source": "NewsBreak: Local News & Alerts",
@@ -43,18 +27,18 @@
    "image": ""
   },
   {
-   "title": "Wilson County, TN responders make cave rescue",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVUVIZVdyV3NSdGdOVzgwRGpxcjgtUHptcGVHNTVnd2ZmTlNBOWZRcGt1eW4zSWQyb20wLVhzRllkUlgtM0dBR2RhRUExZWJPMXVzUG5tbGJDT19ndEVXZXI0NnBpdjdoTEU3c2oxZ3EwcUMxZ1ZHdVFRUncxbG1HeVdCVlc0NV9IcVVUVHM0V2txNG53aEVBMElDcTRRNVhRWk9NbUp5QQ?oc=5",
+   "title": "Between Louisville & Evansville Is Indiana's Longest Cave System With Underground Boat Rides & Ice Age Bones",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMnlyU1FFc1loY2JtYWc5SFpkbHZNMTRJMk9FYnBpN3FWcXM3cmhyb3l3WTVhZGhXajZMTlVWODVpTVJuS19qSlFKWEYzWi1WMmtVNFA1d2Z5UHpGbmhkcDNVRWxKc2RBcDRsR2VDS2RKVGF1R0RXR3ctMVNvdnZVbi10b08xeGdfdng3Ujc1dXF2VDFjaGFycFpkTnB2ZFAxeXdxNzJvUVBOYzZYTmZFbU5mNTRfak8xLU44LTZQYUptWmhDeXZxYjNfUjBpa0VSQzlybC1jNUJDbVBWRTc2dGZ3QUEtU2dSbi1fLXQ2bFJHUXduYnhWcg?oc=5",
    "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-27T04:29:59Z",
+   "when": "2026-12-27T02:52:16Z",
    "nss": false,
    "image": ""
   },
   {
    "title": "Kentucky residents fight data center near Mammoth Cave, citing 37 sinkholes on site",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX0kzUUVXaEszWnAtUVFNLVdEUHU0ZTVDNmVGRHFhYXFEYWhJbV9HN0ZsY2Q4c21HOXc2OFZHOTVQS0YxVmEzOXBMNkRiM3RjaW8zblVQQkFqVzhmNXZuZElyVzF5c2ZUQWd0M0FocVM4dGs0cGR6NGJfSzRISUQ5dm1nY1pQanFrdkJ3QlR6YWdqYzJGX0JTZTU4eDJ6RC1XY1R0dDFuMXk4R1pEOVJmY3RiX3pGZmc4X0tLNFRMS2hkdzhVQ0RMSW1IYUNiMnU2MjJHM052cHk?oc=5",
-   "source": "Trending Now Sustainable Construction",
-   "when": "2026-12-26T08:58:22Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOHZOUWF1XzVCR3ZZNy1YMjR6YzdhaVlzdWdibnhaYXJ6WGpEX3YzV1VmQ1hyVWw4NVNSd0lPWVNLVExwX0xYTXY5NTMxYV9aMEJCLW9aUkhTTkQ3NzhZdnpBR3FmUVlwZUpjMGNDSU1qd3JYRW53RjNYT25SUlRMTU9zOV9PMldHVUF5MTc0VlI?oc=5",
+   "source": "Yahoo",
+   "when": "2026-12-26T08:13:00Z",
    "nss": false,
    "image": ""
   },
@@ -83,18 +67,18 @@
    "image": ""
   },
   {
-   "title": "Laos cave operation locates 5 people, search group says, with 2 still missing",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajhJcTJkaTlyLWJFamFqX01IVU1ka3h5WmtrWHNETXkwcENFd1dubVlTa2ZUYWptdzdVYUlwUmF6OEVRQmhKbWJNZjVxdjV3dG9wejNzNTNKSUJtZVVpbVZ4RVdTN1dTamIwTUx4VkpMa3VSdU5iQWN3QmhORVZMNWN4cU5sRUlvaE1PSDNsYXpwX3dOQnRMUnJJREZZUW43Y0tzd9IBqgFBVV95cUxPdmxHZTJ5cmJDWkYwOXE0OHhJSEFRLVhFV3I2UE9UNXpnaV9EbWRYa2M2b0Utd2oxYnpKMTQtLUVmaXB2MXl5em4tczM4OEg4a2Y3R0JLMDNmbTBDUXZ4Z2ViWjBWRTJoOXJhbjNTTmRKNWtLLV9LZFZ1b3JNY0xGQUpKMGpXYkx2YnUzQlZ4ZEFSTTZZZGpVZ0VESGU0WHdPbFBmNExTeHN2UQ?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "when": "2026-12-25T19:32:09Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "Somebody dropped a Cheetos bag in Carlsbad Caverns, and it was 'world-changing' for the ecosystem",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3VhMnR0Y1ZSaXNjMzZDSHRudnFoVUoxTl9weUtMaUNDNVVMRjdNWDBxZ1pfTE1yYVhlZFlmbXdMdmdSWThPcC1JNElfYkRBLWhDcEVqVmJUMWlfY2RGb1YwZ29SRU5LUnE2cElGZ1l3d2RZekdGVV82bmxIZUh1LUJxcFpqMWNKMkJlNE1obEloa2pIMEF2Y1JMRlBrZThoYlg4TnZsdWJlSnl0REFXalZPSkFBQUdRVXk5UmdaQ1NCdw?oc=5",
    "source": "Upworthy",
    "when": "2026-12-24T20:56:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Faye Hinson Obituary (1932 - 2017) - Mammoth Cave, KY - Bowling Green Daily News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNS0tMUZ6SFBUaHRkNEc0ZGJxZmxhU2dKa2QzbjIzaXMwOS12Nzl4VUJSOTc0aTI4MFZEUW9WMmdHbHBOY044U0FfTmlsUUhlVzNJMmNuUHdzbGs5cmI0QkpYQy14a1VBOHRvYnFnTWFDZENaYzFoektCVGo5S3VQQWFEdzhhRjRzYjVVVWRscUZtUQ?oc=5",
+   "source": "Legacy | Obituary",
+   "when": "2026-12-21T15:29:39Z",
    "nss": false,
    "image": ""
   },
@@ -123,12 +107,28 @@
    "image": "https://caves.org/wp-content/uploads/2026/12/NSS-Investment-Review-Department-featured-v2.jpg"
   },
   {
+   "title": "Issue 313: behind the cover",
+   "link": "https://www.descentmagazine.co.uk/issue-313-behind-the-cover/",
+   "source": "Descent",
+   "when": "2026-12-01T08:59:57Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "Meet the Slimy Salamanders: 2026 USA Cave Animal of the Year",
    "link": "https://caves.org/caves/meet-the-slimy-salamanders-2026-usa-cave-animal-of-the-year/",
    "source": "NSS",
    "when": "2026-11-30T20:50:38Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
+  },
+  {
+   "title": "What Makes Hot Caves Hot?",
+   "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
+   "source": "Bat Conservation International",
+   "when": "2026-11-18T20:39:07Z",
+   "nss": false,
+   "image": "https://www.batcon.org/wp-content/uploads/2026/11/Tonatia-bidens-new-gate-JB_Nmacrourus_Prubiginosus_Jacare_GOJennifer-Barros-1-150x150.jpg"
   }
  ]
 }
