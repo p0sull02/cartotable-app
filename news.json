@@ -1,7 +1,23 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-29T17:15:04Z",
+ "updated": "2026-12-29T23:36:55Z",
  "items": [
+  {
+   "title": "Press Release: Brett Guthrie, Kentucky Delegation Mark Mammoth Cave National Park Expansion Bill Signing",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY1k5WW1QTzNxWnNva0ZOT2ZaR1g4U0UtNE1hUEJ3SXhiV0M0SjBrd1VUalV4TGZHSmdyN1Y1QmJmYlJMWU5ZYlBHd2Q5eEdGc3BvU3JWTkhjeXJ4R0FyQlF1SE5KaE0xeHAxdkFmaFpfSnp3ZDJmYWJlLVBXMUlqQWtkX3BqRG9mb0Q5UFdRZTd0VHpReGNzRUQtTFYtUWg2WTJRTHl2N0FSMy12ZXpENXN1bG1oQjJsb1NRSTdDNl8zbElrMDhHOTNKU0ZKRVVLa3d1RUhKSlo?oc=5",
+   "source": "Quiver Quantitative",
+   "when": "2026-12-29T22:20:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "New law allows Mammoth Cave National Park to add 551 acres",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXIxRVZYREdYeUNSLU03TzZvQnBwbl9ZU2RNWlNtYy1EOFhISmlsMGREekJMaDlVajJreno3TUhlZGtTWjRjV0c5WEZUaEVRVmFjR3VnT010UUsyVld2bWYteUtLR09sYXhzTFpvSzRhOUU4cmtsZEtHaFhia244bW1MbU1vei03YVl1bUt1aWp3WVlRdUE1c0U4cEY?oc=5",
+   "source": "WCLU Radio",
+   "when": "2026-12-29T21:54:02Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "The 86-year-old explorer rescuing cavers since the 1960s",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTzVleFZJZ2liVkYzekZNTEZVQkNhRFI1OGtTcGg0STRoUVZDeG9PQ3VTQ3hYbXhidG1FWTZaWWdpWW9JSmNwX0tzWjh5eExXVExQU3JLcEU2aTQ?oc=5",
@@ -36,8 +52,8 @@
   },
   {
    "title": "Kentucky residents fight data center near Mammoth Cave, citing 37 sinkholes on site",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOHZOUWF1XzVCR3ZZNy1YMjR6YzdhaVlzdWdibnhaYXJ6WGpEX3YzV1VmQ1hyVWw4NVNSd0lPWVNLVExwX0xYTXY5NTMxYV9aMEJCLW9aUkhTTkQ3NzhZdnpBR3FmUVlwZUpjMGNDSU1qd3JYRW53RjNYT25SUlRMTU9zOV9PMldHVUF5MTc0VlI?oc=5",
-   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWF5MVZUam1kZlRTSmdQR1piQ2MwbkdoUWdCQjlOajJUdHU4c2lzcGNmYnBUbmFjM0xpRDRoYnE3d0JwbkFHWW4wWklBcUJMRDJIazdmcnFtMGRvVTJCNFNaV0tpTGxQQl9OZEJEOHVYbGk1dU1qVmt6RE1QUGtJWng1N0pENHdKT1Jr?oc=5",
+   "source": "The Cool Down",
    "when": "2026-12-26T08:13:00Z",
    "nss": false,
    "image": ""
@@ -46,14 +62,6 @@
    "title": "This Underrated South Dakota National Park Has One of the World’s Longest Cave Systems and a Prairie Dog Town",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOGRic0FUOWMyaFdtQllCTllramJQVEJKXzEyQ2pKWHJOUjNmWl9OMXpjVHc0MlV3NXFhTWJYbnoxTWZfdnpSeVN3YThPcVBoalBONGJGRUx4azVxdXN1Q1hOdDNUZFJpcW1pbGRXSTZPQzA?oc=5",
    "source": "Travel + Leisure",
-   "when": "2026-12-26T08:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Eddy | Desert, Carlsbad Caverns, Chihuahuan",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DWlh3amhjb3BOV1BBMHdRMEg4SWlsOXVPenVGYU50d1dvOG9uQVRBaFBFUzkxcmczbVYzM29yOVZEbFl2NnhMc3JLYzktOUFsYWJfd2JjaDlSUWwySmZKZHRoenhmUQ?oc=5",
-   "source": "Britannica",
    "when": "2026-12-26T08:00:00Z",
    "nss": false,
    "image": ""
@@ -71,14 +79,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3VhMnR0Y1ZSaXNjMzZDSHRudnFoVUoxTl9weUtMaUNDNVVMRjdNWDBxZ1pfTE1yYVhlZFlmbXdMdmdSWThPcC1JNElfYkRBLWhDcEVqVmJUMWlfY2RGb1YwZ29SRU5LUnE2cElGZ1l3d2RZekdGVV82bmxIZUh1LUJxcFpqMWNKMkJlNE1obEloa2pIMEF2Y1JMRlBrZThoYlg4TnZsdWJlSnl0REFXalZPSkFBQUdRVXk5UmdaQ1NCdw?oc=5",
    "source": "Upworthy",
    "when": "2026-12-24T20:56:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Faye Hinson Obituary (1932 - 2017) - Mammoth Cave, KY - Bowling Green Daily News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNS0tMUZ6SFBUaHRkNEc0ZGJxZmxhU2dKa2QzbjIzaXMwOS12Nzl4VUJSOTc0aTI4MFZEUW9WMmdHbHBOY044U0FfTmlsUUhlVzNJMmNuUHdzbGs5cmI0QkpYQy14a1VBOHRvYnFnTWFDZENaYzFoektCVGo5S3VQQWFEdzhhRjRzYjVVVWRscUZtUQ?oc=5",
-   "source": "Legacy | Obituary",
-   "when": "2026-12-21T15:29:39Z",
    "nss": false,
    "image": ""
   },
