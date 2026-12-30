@@ -1,7 +1,15 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-29T23:36:55Z",
+ "updated": "2026-12-30T06:23:09Z",
  "items": [
+  {
+   "title": "President Trump signs Mammoth Cave National Park Boundary Adjustment Act into law",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXo4X1lpdHUtTWN0dlhvRlJuVURlLXBXZ28tWGxFdU8tQjlyd1RCQmlpQ2NMMGpVTTJVdEwyVG8xQk5EZk5Xak1ETU1CODlvUVhiWGd5YVhzTHNLYU5kQjR4ZHBWVTlBdE1yMUVzV19WX0d5OU9MU2lDQUJaTzVfcWJFZ2NTNV9KT0dZVTNSdmhRMlIyUko3eUMxVzEtUWduU1lkT3d6OXIxTGU0Z3RN?oc=5",
+   "source": "WLKY",
+   "when": "2026-12-30T04:14:00Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "Press Release: Brett Guthrie, Kentucky Delegation Mark Mammoth Cave National Park Expansion Bill Signing",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY1k5WW1QTzNxWnNva0ZOT2ZaR1g4U0UtNE1hUEJ3SXhiV0M0SjBrd1VUalV4TGZHSmdyN1Y1QmJmYlJMWU5ZYlBHd2Q5eEdGc3BvU3JWTkhjeXJ4R0FyQlF1SE5KaE0xeHAxdkFmaFpfSnp3ZDJmYWJlLVBXMUlqQWtkX3BqRG9mb0Q5UFdRZTd0VHpReGNzRUQtTFYtUWg2WTJRTHl2N0FSMy12ZXpENXN1bG1oQjJsb1NRSTdDNl8zbElrMDhHOTNKU0ZKRVVLa3d1RUhKSlo?oc=5",
@@ -11,10 +19,10 @@
    "image": ""
   },
   {
-   "title": "New law allows Mammoth Cave National Park to add 551 acres",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXIxRVZYREdYeUNSLU03TzZvQnBwbl9ZU2RNWlNtYy1EOFhISmlsMGREekJMaDlVajJreno3TUhlZGtTWjRjV0c5WEZUaEVRVmFjR3VnT010UUsyVld2bWYteUtLR09sYXhzTFpvSzRhOUU4cmtsZEtHaFhia244bW1MbU1vei03YVl1bUt1aWp3WVlRdUE1c0U4cEY?oc=5",
-   "source": "WCLU Radio",
-   "when": "2026-12-29T21:54:02Z",
+   "title": "Cave rescue helps injured woman after she fell in Yorkshire Dales",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUo3bkpzZUI0QVN6ZVd2WGpTRlZRY2QtZUpvR0J3bGtVVjRUVmY1ZF8weHA1RFNDdlJyS2lrLThlNi1nZE5laGRCZ0ZYeVVqRGZtYjhJLVRsTE9RLWZXRXpxbVZBbnd2WlJXUGswcE1HYXotZ2J2SndmYm80azhUMGgxa2VCOHdLaHVlUHh3TlVXbEl0YzB3SDl3TXlLeG5VczJxcGpR?oc=5",
+   "source": "Telegraph and Argus",
+   "when": "2026-12-29T08:55:41Z",
    "nss": false,
    "image": ""
   },
@@ -27,10 +35,26 @@
    "image": ""
   },
   {
+   "title": "WEMA conducts Christmas rescue of man who fell in cave",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZTR5ZTB2MDhnbGNnOEE5MmdoWXhpZTVDR1B6YTA0cTZFTFZGT2tBQ1FoWE5jTGtLdTdXbFRHcE96ZFdEOF9HN0pJQjVlb2hrbXNlc3YyR0lYSGYtVVBDeEljcWtkYUV0Nl81NWYyLUpmdTBGV3g3OHdlNUpUeFU3V3RkM1RoTFRhWUtwSC1zbkdWWXR4SWttWHhkekg5RWVUelVHMm5GM0pzZmUxRnl1MmpRZDdEMUpIczIyaHJ6ZGIxM2RzZHFTMDdMeTlVQV9jNFBMeVpyYmE5aWt1?oc=5",
+   "source": "Lebanon Democrat",
+   "when": "2026-12-28T16:50:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "Restoration of Jesus’ birthplace grotto in Bethlehem reveals steps older than previously thought",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU1UY3lyUV8yYzdmQTRNY0FrVDFTNW03c1g1eHN2Wjc5U0pqYnY5SnJSSmNIekRjTEdSSk9WVElRdExlWHFWZGFKU3BvNjVmMEFMMklVU2VqWHhPaWJWOERTV08xNmxhMGJEQkVvR2F3N1FIT0J1a1VRZ0dNQmstSjJLRlFBMW5SWENlMTBjQ3o2NUFkekY0ZkxVS3VTek5U?oc=5",
    "source": "Christian Post",
    "when": "2026-12-28T16:28:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Huntsville Cave Rescue Unit gets new service truck",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU3BhUk92ZVZhMFI2aDRWeTB0V2xTMnNrRWtxM1p5bTEwZ2tuQzE5OUZnRHZ4dEsxNDcwTHFGZmVWMmRrUGZUa05UZ215QjZoQV9vRzlrUXJYeXA0a3NEdVJDTG5HUklhUGItX0MzYUlxVmhFZXRQUjZESGtuU3BMS1dR?oc=5",
+   "source": "AOL.com",
+   "when": "2026-12-27T23:59:14Z",
    "nss": false,
    "image": ""
   },
@@ -43,42 +67,18 @@
    "image": ""
   },
   {
+   "title": "Wilson County, TN responders make cave rescue",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVUVIZVdyV3NSdGdOVzgwRGpxcjgtUHptcGVHNTVnd2ZmTlNBOWZRcGt1eW4zSWQyb20wLVhzRllkUlgtM0dBR2RhRUExZWJPMXVzUG5tbGJDT19ndEVXZXI0NnBpdjdoTEU3c2oxZ3EwcUMxZ1ZHdVFRUncxbG1HeVdCVlc0NV9IcVVUVHM0V2txNG53aEVBMElDcTRRNVhRWk9NbUp5QQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "when": "2026-12-27T04:29:59Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "Between Louisville & Evansville Is Indiana's Longest Cave System With Underground Boat Rides & Ice Age Bones",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMnlyU1FFc1loY2JtYWc5SFpkbHZNMTRJMk9FYnBpN3FWcXM3cmhyb3l3WTVhZGhXajZMTlVWODVpTVJuS19qSlFKWEYzWi1WMmtVNFA1d2Z5UHpGbmhkcDNVRWxKc2RBcDRsR2VDS2RKVGF1R0RXR3ctMVNvdnZVbi10b08xeGdfdng3Ujc1dXF2VDFjaGFycFpkTnB2ZFAxeXdxNzJvUVBOYzZYTmZFbU5mNTRfak8xLU44LTZQYUptWmhDeXZxYjNfUjBpa0VSQzlybC1jNUJDbVBWRTc2dGZ3QUEtU2dSbi1fLXQ2bFJHUXduYnhWcg?oc=5",
    "source": "NewsBreak: Local News & Alerts",
    "when": "2026-12-27T02:52:16Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Kentucky residents fight data center near Mammoth Cave, citing 37 sinkholes on site",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWF5MVZUam1kZlRTSmdQR1piQ2MwbkdoUWdCQjlOajJUdHU4c2lzcGNmYnBUbmFjM0xpRDRoYnE3d0JwbkFHWW4wWklBcUJMRDJIazdmcnFtMGRvVTJCNFNaV0tpTGxQQl9OZEJEOHVYbGk1dU1qVmt6RE1QUGtJWng1N0pENHdKT1Jr?oc=5",
-   "source": "The Cool Down",
-   "when": "2026-12-26T08:13:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "This Underrated South Dakota National Park Has One of the World’s Longest Cave Systems and a Prairie Dog Town",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOGRic0FUOWMyaFdtQllCTllramJQVEJKXzEyQ2pKWHJOUjNmWl9OMXpjVHc0MlV3NXFhTWJYbnoxTWZfdnpSeVN3YThPcVBoalBONGJGRUx4azVxdXN1Q1hOdDNUZFJpcW1pbGRXSTZPQzA?oc=5",
-   "source": "Travel + Leisure",
-   "when": "2026-12-26T08:00:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "One-Year Cave Survey Finds Stable Invertebrate Communities Across Seasons",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb1JBNTVDOFQtZURwbVpldVNvRTFQam9sZjUzWjh0WmdWZDhnaHBqRDJKV0pNVVhrUUROS0ZXMVZ0Qk1QRF9EZHloTmNQWTFRdTQxVE8yOExTZ3BaYmo0ZGpabGRSaXpqUWp3dFZ4UjJXUU5Db0p5MXU5bmtDdl9IVWJQeW9Sc3lpNjVsdVhYVkhBRTBOVFhSYnBadFYzRkU?oc=5",
-   "source": "Bioengineer.org",
-   "when": "2026-12-26T06:56:11Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Somebody dropped a Cheetos bag in Carlsbad Caverns, and it was 'world-changing' for the ecosystem",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3VhMnR0Y1ZSaXNjMzZDSHRudnFoVUoxTl9weUtMaUNDNVVMRjdNWDBxZ1pfTE1yYVhlZFlmbXdMdmdSWThPcC1JNElfYkRBLWhDcEVqVmJUMWlfY2RGb1YwZ29SRU5LUnE2cElGZ1l3d2RZekdGVV82bmxIZUh1LUJxcFpqMWNKMkJlNE1obEloa2pIMEF2Y1JMRlBrZThoYlg4TnZsdWJlSnl0REFXalZPSkFBQUdRVXk5UmdaQ1NCdw?oc=5",
-   "source": "Upworthy",
-   "when": "2026-12-24T20:56:00Z",
    "nss": false,
    "image": ""
   },
