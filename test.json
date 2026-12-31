@@ -1,10 +1,12 @@
 {
  "on": true,
- "id": "20261231-0440",
- "note": "Station sync: connect a Tacheo and the app offers to load its survey in progress and carries on at its station.",
- "until": "2027-01-01T10:40:16Z",
+ "id": "20261231-1100",
+ "note": "Station sync: connect a Tacheo and the app offers to load its survey in progress and carries on at its station. Also offers test firmware 1.17.92 (Iron Invaders refines the calibration).",
+ "until": "2027-01-01T17:00:14Z",
  "units": [
   "146i8wl",
-  "1468mlp"
+  "1468mlp",
+  "kvd28n",
+  "kvd28r"
  ]
 }
