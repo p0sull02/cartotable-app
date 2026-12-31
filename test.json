@@ -1,8 +1,8 @@
 {
- "on": false,
- "id": "20261227-0755",
- "note": "Design update: station search in the Station tab, press and hold to delete, clearer camera and form messages, stronger outlines.",
- "until": "2026-12-28T13:55:00Z",
+ "on": true,
+ "id": "20261231-0440",
+ "note": "Station sync: connect a Tacheo and the app offers to load its survey in progress and carries on at its station.",
+ "until": "2027-01-01T10:40:16Z",
  "units": [
   "146i8wl",
   "1468mlp"
