@@ -1,12 +1,28 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-30T23:37:52Z",
+ "updated": "2026-12-31T17:11:04Z",
  "items": [
   {
-   "title": "Llanarthne cave rescue volunteer honoured with MBE for decades of service",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNEVrd3NkRFRJanRxNS1WVWxISkg1QjFXNW5mcjFlYlFjT1hZcVlvUklFVFFieXdlWGowamNaYjI3QjlWYjBXV01aczRtMnF3ZWo2cGpEODl5WExRSEVNYndLQlh6VXZiTDNPTWRQeTRSRW1xYmVGMk1neTVRTzQ1VEtsSWwxa0UzZHhRT0ZrbEhMMGZKRnNUVURnbVZicXRJRlVsTG83OFVfOFZH?oc=5",
-   "source": "southwalesguardian.co.uk",
-   "when": "2026-12-30T23:30:00Z",
+   "title": "Llanarthne cave rescue volunteer made an MBE after 30 years",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2VUMG9qTmFneGJlQzZXMF9OemtpZjhPR3c4ZXp1OFlfb1dMSU5WU2V5ekFZOENEWHZDQVBKUGxkQVVUV2tMQ1dkbkYzNG1KZjVmZFJlZjVfZ0pIYTFxUWtFc0Fvd3RnMm1Ga3hSNS1aR21XQUlmTFRBNVdzc0xpM0NXeVZOM1JDYVF6enU5OA?oc=5",
+   "source": "Swansea Bay News",
+   "when": "2026-12-31T15:00:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Researchers left a bat detector in Mammoth Cave hoping to find a nursery roost. Then bats poured in and out chasing one another in the dark.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbTdVQTVkTXZuTTBYSURsV3hSNGJEZVpla1gzaTlhQWxidjNtYlAxc2p3c19zMTNGdDlUU0RMd3FVMGw3OUpXY001UThBV2RJWGNQeEhNTzJWNlhwMXlkZmI1MV9kZGZRdkN3SnlIMWc0aG9yYktCcmF2WS04QmEzM3FKQTg?oc=5",
+   "source": "Yahoo News Singapore",
+   "when": "2026-12-31T14:50:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "mammoth cave national park boundary act Archives",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yamxmeXJBeUVMQTR0S284RjYxLUd3QlFFWEtCRW9vX2VUUWdGQkx2TzhLeDZERUpISlB4eHFkSmtLQ2JGeG9ESi1UbVlfcF9IeWdEMmZXUm1hWWdNZUd0S191LW55SHdjNFE0aXBzOUJkb28?oc=5",
+   "source": "WNKY",
+   "when": "2026-12-31T07:37:09Z",
    "nss": false,
    "image": ""
   },
@@ -27,22 +43,6 @@
    "image": ""
   },
   {
-   "title": "What A Cave Diver Does First When Something Goes Wrong",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVlNBazExelVRVHBYZ3VzWE1YTk9iXzY0SThkWVlEV1dSbnFTcHNJR1lSSmc1T2l5andLWHp0MDN1bkhYc3d4STVsS3B3VzVrMUhYVWw3OFpUZDBndDJQcEtuOWhoM3FqeFV4cFJRYW1iQVRGV1dkMERSSzZPd3JIa200ektWY2hLWXZ1aUZHOWZGcVk3SklVbkVVNko0SC1xVGZvS2RiZjlOenpBTkE?oc=5",
-   "source": "Forbes",
-   "when": "2026-12-30T20:30:02Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "President Trump signs bill to expand Kentucky's Mammoth Cave National Park",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSDRJb0pGRFJfdXpwS0ljUkI0Q29PWGpMQmxIWVhjX1NEZUl0cG4zMm5EYm9reXM5aFQwUXlyYy1ZZlJ6X0lpTmRwT3V6ZlhmR25TWlFuOEF5NFZKVmhaLWU1QTA4VEJiSnlVMEQzc1d4WlVQcy1adEdXQ180T09CaDhZajJ4ZE52RzQwY294QTEzcFJVSjM1RTZOMEkwZHJJQkZXeFdTdUY4RUZNcEhKVzRMUThOcFdhVW1yd3BUWjJlNzZRbWxhQjJMbkJMaXp4cURKWFk3R1RlWmJXVDh1blUxeXV5QXBlRThj?oc=5",
-   "source": "WHAS11",
-   "when": "2026-12-30T15:12:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "You Might Know Rupert Holmes for Sunny Hits, but He Once Wrote a Song About a Cave-In",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOakRaTXlnYWJPeWxoLXFjX2ZQYW9ldF90YTZHZGEwUXQxeVpuenFOY0l4dUNVWkpBUEdQSnZYejlvWE53MmNzTDdqQ2pTV2JrQVFPT2Z2bFluY1g1WGxDX3Yyc1daRGxSczBBVzRWTFBvLW0teV9NSzJlSUprZHVrckJR?oc=5",
    "source": "AOL.co.uk",
@@ -51,18 +51,18 @@
    "image": ""
   },
   {
-   "title": "Mammoth Cave National Park Boundary Adjustment Act signed into law",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBwcUtlQTJKaEd0VGUzMzcwVUFrNzQ5cTcxbnc2ZlY1TWp1VGFUVmZ0bS1ja3hDVVYzVk01LXRsT1E1ZkV4MGNrWTVsZzB0ZUZMN2xwc2tGRWpwNm9KX0ZNR1duUmJLRjk0OWlvUVJMUzd5enppeHVEdlBjd2VFeFpaSzlKeWs3TkVsU25qZEItZw?oc=5",
-   "source": "WNKY",
-   "when": "2026-12-30T00:07:21Z",
+   "title": "President Trump signs bill to expand Mammoth Cave",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNzQ0THdLcC05X3pJcnphc2s4X3EyMjZwcEhWVUhneTh3WTBsVVVVbURuRVRRem9zbWJ2R01QQ3psN0Zvb1ItS1F4MzNlOEN5Z09hT3UzbkQ5V21tQUZ5UDl0UTRXOEhZa0dFSm1mQzF6NmJ4VlJBTmNUQmR1VkxBMmdxbk1LaEFiSS1MWDRqdElLZ9IBlwFBVV95cUxNaEdVUkNtV0hEN2EySVg3eUh6dzBBN0Nzc1hYRnVlaXBoWXp6NWpwU1BKTTBiRE1fNS1qV19WZV96VjlEQnk1a1RqaTRQSjJ4a1RWUU9RdDRxTkplVGJRRDBpcHRSR2FYSjNmSXlxZHl6WVN1bmJxYk5telZSeTYzYVg5cXRWaVBEUG9GVjV3Q2NIQUwzdlJB?oc=5",
+   "source": "Eyewitness News (WEHT/WTVW)",
+   "when": "2026-12-30T11:54:33Z",
    "nss": false,
    "image": ""
   },
   {
-   "title": "Cave rescue helps injured woman after she fell in Yorkshire Dales",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUo3bkpzZUI0QVN6ZVd2WGpTRlZRY2QtZUpvR0J3bGtVVjRUVmY1ZF8weHA1RFNDdlJyS2lrLThlNi1nZE5laGRCZ0ZYeVVqRGZtYjhJLVRsTE9RLWZXRXpxbVZBbnd2WlJXUGswcE1HYXotZ2J2SndmYm80azhUMGgxa2VCOHdLaHVlUHh3TlVXbEl0YzB3SDl3TXlLeG5VczJxcGpR?oc=5",
-   "source": "Telegraph and Argus",
-   "when": "2026-12-29T08:55:41Z",
+   "title": "Cave rescue helps injured woman near Horton-in-Ribblesdale on Boxing Day",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQam92WjlGMmNWUzRXRzlMTVhHU2dVWndLQzctUllDMXBVMVZCYUJkSkdjb0F1RzBnLW9QaXNabVZhNGptVThLN0VhMDVWNHdLc1hPU2loYl9POWNTMXRNZTlHZW5rYWRlaHFVLUFqcUstY3FpdUFoUFlzdUdjbUtFT1N3dUpGb0RxX1BOTXZibml5N0ZObzM5R242VQ?oc=5",
+   "source": "Craven Herald",
+   "when": "2026-12-29T08:47:04Z",
    "nss": false,
    "image": ""
   },
