@@ -1,6 +1,6 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2027-01-01T17:23:19Z",
+ "updated": "2027-01-01T23:36:07Z",
  "items": [
   {
    "title": "Visitors to South Idaho’s Mammoth Cave Experience Adventure and Natural History",
@@ -23,6 +23,14 @@
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSDh3WV8tVlBFV1BzOGhSbVd0Wk9CTmFSV0ZTQkVxRm8wc19wb2pQVFNMTkwwMGJrYXlLVTlkMmxZM2EzNGRmRmR1eFNSVzhVY0xGcmNXYlVETGdkZ0EzVkdQVktNRTFWYUdwZVV1T3Y4WHBNVVJQV283a25qU3Iyb21xR2NqZFNfdi1WRE5uemYxa2psbnhjbDdFQkRsRUo1Q0UxdlNDOHpjNHRUWGplVnNlelR5SEhrSklGYkQ1SzlxaW1qUDFEYXNVeXB5Y2MzX2VVb0sxMHlVTzBORjNKNlI2Q1VGRVA0X0tBeVhyalhYWGJOZWJaVXZ2WUhSOHZHSlE?oc=5",
    "source": "A-Z Animals",
    "when": "2026-12-31T14:50:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Eddy | Desert, Carlsbad Caverns, Chihuahuan",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DWlh3amhjb3BOV1BBMHdRMEg4SWlsOXVPenVGYU50d1dvOG9uQVRBaFBFUzkxcmczbVYzM29yOVZEbFl2NnhMc3JLYzktOUFsYWJfd2JjaDlSUWwySmZKZHRoenhmUQ?oc=5",
+   "source": "Britannica",
+   "when": "2026-12-31T08:00:00Z",
    "nss": false,
    "image": ""
   },
@@ -59,26 +67,18 @@
    "image": ""
   },
   {
-   "title": "What A Cave Diver Does First When Something Goes Wrong",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVlNBazExelVRVHBYZ3VzWE1YTk9iXzY0SThkWVlEV1dSbnFTcHNJR1lSSmc1T2l5andLWHp0MDN1bkhYc3d4STVsS3B3VzVrMUhYVWw3OFpUZDBndDJQcEtuOWhoM3FqeFV4cFJRYW1iQVRGV1dkMERSSzZPd3JIa200ektWY2hLWXZ1aUZHOWZGcVk3SklVbkVVNko0SC1xVGZvS2RiZjlOenpBTkE?oc=5",
-   "source": "Forbes",
-   "when": "2026-12-30T20:30:02Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "You Might Know Rupert Holmes for Sunny Hits, but He Once Wrote a Song About a Cave-In",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yNngxY3kxQWVIZWVpZ1ZYLW1xcDVMRVBPbkdzYjN5NVlqNEpzdU1FX2lYZUVlSnlnMVE3c0ZHUU9vVTEtZnBCN2ZMOVJUSnB3Vl80aVY5d1hoNExEX2NmWU5MWlhYVE1wY3BNZGx6ZGVXbDNwRjNjQ2pqUXdjUQ?oc=5",
-   "source": "AOL.ca",
-   "when": "2026-12-30T12:07:00Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "President Trump signs bill to expand Mammoth Cave",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNzQ0THdLcC05X3pJcnphc2s4X3EyMjZwcEhWVUhneTh3WTBsVVVVbURuRVRRem9zbWJ2R01QQ3psN0Zvb1ItS1F4MzNlOEN5Z09hT3UzbkQ5V21tQUZ5UDl0UTRXOEhZa0dFSm1mQzF6NmJ4VlJBTmNUQmR1VkxBMmdxbk1LaEFiSS1MWDRqdElLZ9IBlwFBVV95cUxNaEdVUkNtV0hEN2EySVg3eUh6dzBBN0Nzc1hYRnVlaXBoWXp6NWpwU1BKTTBiRE1fNS1qV19WZV96VjlEQnk1a1RqaTRQSjJ4a1RWUU9RdDRxTkplVGJRRDBpcHRSR2FYSjNmSXlxZHl6WVN1bmJxYk5telZSeTYzYVg5cXRWaVBEUG9GVjV3Q2NIQUwzdlJB?oc=5",
    "source": "Eyewitness News (WEHT/WTVW)",
    "when": "2026-12-30T11:54:33Z",
+   "nss": false,
+   "image": ""
+  },
+  {
+   "title": "Cave rescue helps injured woman after she fell in Yorkshire Dales",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUo3bkpzZUI0QVN6ZVd2WGpTRlZRY2QtZUpvR0J3bGtVVjRUVmY1ZF8weHA1RFNDdlJyS2lrLThlNi1nZE5laGRCZ0ZYeVVqRGZtYjhJLVRsTE9RLWZXRXpxbVZBbnd2WlJXUGswcE1HYXotZ2J2SndmYm80azhUMGgxa2VCOHdLaHVlUHh3TlVXbEl0YzB3SDl3TXlLeG5VczJxcGpR?oc=5",
+   "source": "Telegraph and Argus",
+   "when": "2026-12-29T08:55:41Z",
    "nss": false,
    "image": ""
   },
