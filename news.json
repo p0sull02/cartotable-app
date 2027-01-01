@@ -1,10 +1,10 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2027-01-01T06:53:09Z",
+ "updated": "2027-01-01T17:23:19Z",
  "items": [
   {
    "title": "Visitors to South Idaho’s Mammoth Cave Experience Adventure and Natural History",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXlGa2xGSzcwYldOaVNkQXFXRzVIWW54MWV0M1QwMFppQ1lyaVJlREdTTUdOdW42MURGVU8xZ3VWM2lRaW5RQWFQWkU4Q3FKWnF0UVFuT25UUDhPNlRrZ1VFbTlrbHBDU19Da2hhVGZFbURiLUtobFJycUpsWUk2c3Ryc1YwRnJhMWhVU0NUQXdHT1FhY1ZNTTMxdmNrVExiOVJIaUpIdjJBYy1Bam16LXVvUnJ0RHpUeUhkTkNMLWM0b0QxMVdVdXU3Rjl3d3R1OE5VWmp3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYXFMQU5IRkp0S3BvM2tZLWlkS2VNTWFYOXRTWV9hbEdCSFBYcGFtd3MwMno3Y3RFUkJFQnZNTnNNM2FiYnd3ekdSVFJyZE5xV1NGOHRBajlKX08zUDU0dnZ3Mng1VUtqZ1UyNGhMSWhsSEQya0NvV251UllSY3JmbmR3dVltTGFZOFZSb0VzSllfZnRuNnZKVkM3WWczaW5DeHRkVEgtNzdTTFdCRk1pVXNrTGZkWVY4THVLc0tteHREUTNyZGVCUVo1Sk5VT0FrRWFtcA?oc=5",
    "source": "Livability.com",
    "when": "2026-12-31T23:49:36Z",
    "nss": false,
@@ -67,34 +67,18 @@
    "image": ""
   },
   {
+   "title": "You Might Know Rupert Holmes for Sunny Hits, but He Once Wrote a Song About a Cave-In",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yNngxY3kxQWVIZWVpZ1ZYLW1xcDVMRVBPbkdzYjN5NVlqNEpzdU1FX2lYZUVlSnlnMVE3c0ZHUU9vVTEtZnBCN2ZMOVJUSnB3Vl80aVY5d1hoNExEX2NmWU5MWlhYVE1wY3BNZGx6ZGVXbDNwRjNjQ2pqUXdjUQ?oc=5",
+   "source": "AOL.ca",
+   "when": "2026-12-30T12:07:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "President Trump signs bill to expand Mammoth Cave",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNzQ0THdLcC05X3pJcnphc2s4X3EyMjZwcEhWVUhneTh3WTBsVVVVbURuRVRRem9zbWJ2R01QQ3psN0Zvb1ItS1F4MzNlOEN5Z09hT3UzbkQ5V21tQUZ5UDl0UTRXOEhZa0dFSm1mQzF6NmJ4VlJBTmNUQmR1VkxBMmdxbk1LaEFiSS1MWDRqdElLZ9IBlwFBVV95cUxNaEdVUkNtV0hEN2EySVg3eUh6dzBBN0Nzc1hYRnVlaXBoWXp6NWpwU1BKTTBiRE1fNS1qV19WZV96VjlEQnk1a1RqaTRQSjJ4a1RWUU9RdDRxTkplVGJRRDBpcHRSR2FYSjNmSXlxZHl6WVN1bmJxYk5telZSeTYzYVg5cXRWaVBEUG9GVjV3Q2NIQUwzdlJB?oc=5",
    "source": "Eyewitness News (WEHT/WTVW)",
    "when": "2026-12-30T11:54:33Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Cave rescue helps injured woman after she fell in Yorkshire Dales",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUo3bkpzZUI0QVN6ZVd2WGpTRlZRY2QtZUpvR0J3bGtVVjRUVmY1ZF8weHA1RFNDdlJyS2lrLThlNi1nZE5laGRCZ0ZYeVVqRGZtYjhJLVRsTE9RLWZXRXpxbVZBbnd2WlJXUGswcE1HYXotZ2J2SndmYm80azhUMGgxa2VCOHdLaHVlUHh3TlVXbEl0YzB3SDl3TXlLeG5VczJxcGpR?oc=5",
-   "source": "Telegraph and Argus",
-   "when": "2026-12-29T08:55:41Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "The 86-year-old explorer rescuing cavers since the 1960s",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTzVleFZJZ2liVkYzekZNTEZVQkNhRFI1OGtTcGg0STRoUVZDeG9PQ3VTQ3hYbXhidG1FWTZaWWdpWW9JSmNwX0tzWjh5eExXVExQU3JLcEU2aTQ?oc=5",
-   "source": "BBC",
-   "when": "2026-12-29T06:29:22Z",
-   "nss": false,
-   "image": ""
-  },
-  {
-   "title": "Restoration of Jesus’ birthplace grotto in Bethlehem reveals steps older than previously thought",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU1UY3lyUV8yYzdmQTRNY0FrVDFTNW03c1g1eHN2Wjc5U0pqYnY5SnJSSmNIekRjTEdSSk9WVElRdExlWHFWZGFKU3BvNjVmMEFMMklVU2VqWHhPaWJWOERTV08xNmxhMGJEQkVvR2F3N1FIT0J1a1VRZ0dNQmstSjJLRlFBMW5SWENlMTBjQ3o2NUFkekY0ZkxVS3VTek5U?oc=5",
-   "source": "Christian Post",
-   "when": "2026-12-28T16:28:00Z",
    "nss": false,
    "image": ""
   },
@@ -123,12 +107,28 @@
    "image": "https://caves.org/wp-content/uploads/2026/12/NSS-Investment-Review-Department-featured-v2.jpg"
   },
   {
+   "title": "Issue 313: behind the cover",
+   "link": "https://www.descentmagazine.co.uk/issue-313-behind-the-cover/",
+   "source": "Descent",
+   "when": "2026-12-01T08:59:57Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "Meet the Slimy Salamanders: 2026 USA Cave Animal of the Year",
    "link": "https://caves.org/caves/meet-the-slimy-salamanders-2026-usa-cave-animal-of-the-year/",
    "source": "NSS",
    "when": "2026-11-30T20:50:38Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
+  },
+  {
+   "title": "What Makes Hot Caves Hot?",
+   "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
+   "source": "Bat Conservation International",
+   "when": "2026-11-18T20:39:07Z",
+   "nss": false,
+   "image": "https://www.batcon.org/wp-content/uploads/2026/11/Tonatia-bidens-new-gate-JB_Nmacrourus_Prubiginosus_Jacare_GOJennifer-Barros-1-150x150.jpg"
   }
  ]
 }
