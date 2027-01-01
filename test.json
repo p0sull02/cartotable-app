@@ -1,12 +1,10 @@
 {
  "on": true,
- "id": "20261231-1100",
- "note": "Station sync: connect a Tacheo and the app offers to load its survey in progress and carries on at its station. Also offers test firmware 1.17.92 (Iron Invaders refines the calibration).",
- "until": "2027-01-01T17:00:14Z",
+ "id": "20270101-1737",
+ "note": "Map Viewer: Line plot and 3-D views, and + Note / + Lead by tap, on drafted maps too. Station sync still in.",
+ "until": "2027-01-02T23:37:36Z",
  "units": [
   "146i8wl",
-  "1468mlp",
-  "kvd28n",
-  "kvd28r"
+  "1468mlp"
  ]
 }
