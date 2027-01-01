@@ -1,7 +1,15 @@
 {
  "about": "Caver News for the Tacheo app: headlines and links from the NSS, caving bodies and the press. Built by tools/news/build_news.py.",
- "updated": "2026-12-31T23:36:34Z",
+ "updated": "2027-01-01T06:53:09Z",
  "items": [
+  {
+   "title": "Visitors to South Idaho’s Mammoth Cave Experience Adventure and Natural History",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXlGa2xGSzcwYldOaVNkQXFXRzVIWW54MWV0M1QwMFppQ1lyaVJlREdTTUdOdW42MURGVU8xZ3VWM2lRaW5RQWFQWkU4Q3FKWnF0UVFuT25UUDhPNlRrZ1VFbTlrbHBDU19Da2hhVGZFbURiLUtobFJycUpsWUk2c3Ryc1YwRnJhMWhVU0NUQXdHT1FhY1ZNTTMxdmNrVExiOVJIaUpIdjJBYy1Bam16LXVvUnJ0RHpUeUhkTkNMLWM0b0QxMVdVdXU3Rjl3d3R1OE5VWmp3?oc=5",
+   "source": "Livability.com",
+   "when": "2026-12-31T23:49:36Z",
+   "nss": false,
+   "image": ""
+  },
   {
    "title": "LLANARTHNE: Cave rescuer Gary, 64, made an MBE after 30 years",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2VUMG9qTmFneGJlQzZXMF9OemtpZjhPR3c4ZXp1OFlfb1dMSU5WU2V5ekFZOENEWHZDQVBKUGxkQVVUV2tMQ1dkbkYzNG1KZjVmZFJlZjVfZ0pIYTFxUWtFc0Fvd3RnMm1Ga3hSNS1aR21XQUlmTFRBNVdzc0xpM0NXeVZOM1JDYVF6enU5OA?oc=5",
@@ -12,8 +20,8 @@
   },
   {
    "title": "Researchers left a bat detector in Mammoth Cave hoping to find a nursery roost. Then bats poured in and out chasing one another in the dark.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbTdVQTVkTXZuTTBYSURsV3hSNGJEZVpla1gzaTlhQWxidjNtYlAxc2p3c19zMTNGdDlUU0RMd3FVMGw3OUpXY001UThBV2RJWGNQeEhNTzJWNlhwMXlkZmI1MV9kZGZRdkN3SnlIMWc0aG9yYktCcmF2WS04QmEzM3FKQTg?oc=5",
-   "source": "Yahoo News Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSDh3WV8tVlBFV1BzOGhSbVd0Wk9CTmFSV0ZTQkVxRm8wc19wb2pQVFNMTkwwMGJrYXlLVTlkMmxZM2EzNGRmRmR1eFNSVzhVY0xGcmNXYlVETGdkZ0EzVkdQVktNRTFWYUdwZVV1T3Y4WHBNVVJQV283a25qU3Iyb21xR2NqZFNfdi1WRE5uemYxa2psbnhjbDdFQkRsRUo1Q0UxdlNDOHpjNHRUWGplVnNlelR5SEhrSklGYkQ1SzlxaW1qUDFEYXNVeXB5Y2MzX2VVb0sxMHlVTzBORjNKNlI2Q1VGRVA0X0tBeVhyalhYWGJOZWJaVXZ2WUhSOHZHSlE?oc=5",
+   "source": "A-Z Animals",
    "when": "2026-12-31T14:50:00Z",
    "nss": false,
    "image": ""
@@ -83,6 +91,14 @@
    "image": ""
   },
   {
+   "title": "Restoration of Jesus’ birthplace grotto in Bethlehem reveals steps older than previously thought",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU1UY3lyUV8yYzdmQTRNY0FrVDFTNW03c1g1eHN2Wjc5U0pqYnY5SnJSSmNIekRjTEdSSk9WVElRdExlWHFWZGFKU3BvNjVmMEFMMklVU2VqWHhPaWJWOERTV08xNmxhMGJEQkVvR2F3N1FIT0J1a1VRZ0dNQmstSjJLRlFBMW5SWENlMTBjQ3o2NUFkekY0ZkxVS3VTek5U?oc=5",
+   "source": "Christian Post",
+   "when": "2026-12-28T16:28:00Z",
+   "nss": false,
+   "image": ""
+  },
+  {
    "title": "17,000-Year-Old Cave Dwelling Reveals How Ice Age Hunters Lived",
    "link": "https://www.sci.news/archaeology/magdalenian-hunter-gatherers-15278.html",
    "source": "Sci.News",
@@ -107,28 +123,12 @@
    "image": "https://caves.org/wp-content/uploads/2026/12/NSS-Investment-Review-Department-featured-v2.jpg"
   },
   {
-   "title": "Issue 313: behind the cover",
-   "link": "https://www.descentmagazine.co.uk/issue-313-behind-the-cover/",
-   "source": "Descent",
-   "when": "2026-12-01T08:59:57Z",
-   "nss": false,
-   "image": ""
-  },
-  {
    "title": "Meet the Slimy Salamanders: 2026 USA Cave Animal of the Year",
    "link": "https://caves.org/caves/meet-the-slimy-salamanders-2026-usa-cave-animal-of-the-year/",
    "source": "NSS",
    "when": "2026-11-30T20:50:38Z",
    "nss": true,
    "image": "https://caves.org/wp-content/uploads/2026/11/2026-USA-Cave-Animal-of-the-Year-Slimy-Salamanders-sticker.jpg"
-  },
-  {
-   "title": "What Makes Hot Caves Hot?",
-   "link": "https://www.batcon.org/what-makes-hot-caves-hot/",
-   "source": "Bat Conservation International",
-   "when": "2026-11-18T20:39:07Z",
-   "nss": false,
-   "image": "https://www.batcon.org/wp-content/uploads/2026/11/Tonatia-bidens-new-gate-JB_Nmacrourus_Prubiginosus_Jacare_GOJennifer-Barros-1-150x150.jpg"
   }
  ]
 }
